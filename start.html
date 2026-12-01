@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Get started | Posted Weekly</title>
-<meta name="description" content="Request Posted Weekly for your business: one SEO blog post a week for $199 a month, or $249 with Facebook and Google Business posts. First post free.">
+<meta name="description" content="Request Posted Weekly for your business: one SEO blog post a week for $99 a month, or $149 with Facebook and Google Business posts. First month half off.">
 <link rel="canonical" href="https://postedweekly.com/start.html">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.png" sizes="32x32" type="image/png">
@@ -13,14 +13,14 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Posted Weekly">
 <meta property="og:title" content="Get started | Posted Weekly">
-<meta property="og:description" content="Request Posted Weekly for your business: one SEO blog post a week for $199 a month, or $249 with Facebook and Google Business posts. First post free.">
+<meta property="og:description" content="Request Posted Weekly for your business: one SEO blog post a week for $99 a month, or $149 with Facebook and Google Business posts. First month half off.">
 <meta property="og:url" content="https://postedweekly.com/start.html">
 <meta property="og:image" content="https://postedweekly.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Get started | Posted Weekly">
-<meta name="twitter:description" content="Request Posted Weekly for your business: one SEO blog post a week for $199 a month, or $249 with Facebook and Google Business posts. First post free.">
+<meta name="twitter:description" content="Request Posted Weekly for your business: one SEO blog post a week for $99 a month, or $149 with Facebook and Google Business posts. First month half off.">
 <meta name="twitter:image" content="https://postedweekly.com/og-image.png">
 <link rel="stylesheet" href="/styles.css">
 </head>
@@ -40,7 +40,7 @@
 <main id="main">
 <div class="wrap hero">
   <h1>Get started</h1>
-  <p>Tell us a little about your business and which plan you want. This form opens an email to intake@postedweekly.com — nothing is charged and no third-party form service is used. We’ll follow up to get your first free post underway.</p>
+  <p>Tell us a little about your business and which plan you want. This form opens an email to intake@postedweekly.com — nothing is charged and no third-party form service is used. We’ll follow up to get you started, with the first month half off.</p>
 </div>
 <section><div class="wrap">
 <form class="form" id="intake" action="mailto:intake@postedweekly.com" method="get" enctype="text/plain">
@@ -72,8 +72,8 @@
   <fieldset class="field">
     <legend>Plan</legend>
     <div class="radios">
-      <label><input type="radio" name="plan" value="blog" id="plan-blog"> Blog — $199 a month, one SEO post a week on your website</label>
-      <label><input type="radio" name="plan" value="social" id="plan-social"> Blog + Social — $249 a month, plus Facebook and Google Business posts</label>
+      <label><input type="radio" name="plan" value="blog" id="plan-blog"> Blog — $99 a month (first month $49.50), one SEO post a week on your website</label>
+      <label><input type="radio" name="plan" value="social" id="plan-social"> Blog + Social — $149 a month (first month $74.50), plus Facebook and Google Business posts</label>
     </div>
   </fieldset>
   <div class="actions">
@@ -81,7 +81,7 @@
     <a class="btn ghost" href="mailto:hello@postedweekly.com">Or just email hello@postedweekly.com</a>
   </div>
   <p class="status note" id="form-status" role="status"></p>
-  <p class="note">If a mail window doesn’t open, copy your answers and send them to <a href="mailto:intake@postedweekly.com">intake@postedweekly.com</a>. Online payment will be added later; nothing is billed from this form.</p>
+  <p class="note">If a mail window doesn’t open, copy your answers and send them to <a href="mailto:intake@postedweekly.com">intake@postedweekly.com</a>. Online payment will be added later; nothing is billed from this form. Your first month is half off.</p>
 </form>
 </div></section>
 </main>
@@ -99,7 +99,7 @@
     e.preventDefault();
     if (!form.reportValidity()) return;
     var planInput = form.querySelector('input[name="plan"]:checked');
-    var planLabel = planInput ? (planInput.value === "social" ? "Blog + Social ($249/mo)" : "Blog ($199/mo)") : "Not chosen yet";
+    var planLabel = planInput ? (planInput.value === "social" ? "Blog + Social ($149/mo, first month $74.50)" : "Blog ($99/mo, first month $49.50)") : "Not chosen yet";
     var subject = "Posted Weekly signup: " + (planInput ? (planInput.value === "social" ? "Blog + Social plan" : "Blog plan") : "new inquiry");
     var body = [
       "Name: " + val("name"),

@@ -36,6 +36,7 @@ h2{font-size:28px;letter-spacing:-.01em;margin:0 0 20px}
 .plan h3{margin:0;font-size:16px;text-transform:uppercase;letter-spacing:.06em;color:var(--green)}
 .price{font-size:44px;font-weight:800;margin:6px 0 2px}
 .price span{font-size:17px;font-weight:500;color:var(--muted)}
+.price-note{font-size:14px;font-weight:600;color:var(--green);margin:0 0 8px}
 .plan ul{padding-left:20px;margin:12px 0 20px;flex:1}
 .plan li{margin:6px 0}
 .small{font-size:14px;color:var(--muted)}
