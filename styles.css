@@ -81,3 +81,8 @@ article.post td,article.post th{border:1px solid var(--line);padding:6px 10px;te
 .post-cta h2{margin:0 0 8px;font-size:22px}
 .post-cta p{margin:0 0 16px;color:var(--muted)}
 .post-back{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;font-size:15px;margin:0}
+
+.callout{border:2px dashed var(--green);border-radius:12px;padding:16px 20px;margin:20px 0;background:#f7fbf9}
+.callout h3{margin:0 0 6px}
+.callout p{margin:8px 0}
+.callout .btn{margin:4px 8px 4px 0}
