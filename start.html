@@ -40,8 +40,8 @@
 </div></header>
 <main id="main">
 <div class="wrap hero">
-  <h1>Get started</h1>
-  <p>Have questions first? Tell us a little about your business and which plan you want. This form opens an email to intake@postedweekly.com — nothing is charged and no third-party form service is used. If you’re ready to subscribe, you can pay through Stripe checkout now. First month half off with code FIRSTHALF at checkout.</p>
+  <h1 id="start-title">Get started</h1>
+  <p id="start-intro">Have questions first? Tell us a little about your business and which plan you want. This form opens an email to intake@postedweekly.com — nothing is charged and no third-party form service is used. If you’re ready to subscribe, you can pay through Stripe checkout now. First month half off with code FIRSTHALF at checkout.</p>
   <div class="cta">
     <a class="btn" href="https://buy.stripe.com/3cI14p2Rl9UpenI7Xa9IQ00">Get the Blog plan</a>
     <a class="btn" href="https://buy.stripe.com/00wfZjgIb0jPfrMb9m9IQ01">Get Blog + Social</a>
@@ -67,12 +67,24 @@
     <input id="website" name="website" type="url" inputmode="url" placeholder="https://">
   </div>
   <div class="field">
+    <label for="platform">Website platform <span class="hint">Optional, e.g. WordPress, Wix, Squarespace</span></label>
+    <input id="platform" name="platform" type="text">
+  </div>
+  <div class="field">
+    <label for="checkout-email">Email used at Stripe checkout <span class="hint">Optional, if different from above</span></label>
+    <input id="checkout-email" name="checkout_email" type="email" autocomplete="email">
+  </div>
+  <div class="field">
     <label for="area">Service area</label>
     <input id="area" name="area" type="text" placeholder="City or region you serve" required>
   </div>
   <div class="field">
     <label for="services">Services you offer</label>
     <textarea id="services" name="services" required placeholder="A short list is fine"></textarea>
+  </div>
+  <div class="field">
+    <label for="notes">Anything you’d like us to mention or avoid <span class="hint">Optional</span></label>
+    <textarea id="notes" name="notes"></textarea>
   </div>
   <fieldset class="field">
     <legend>Plan</legend>
@@ -83,11 +95,12 @@
   </fieldset>
   <div class="actions">
     <button class="btn" type="submit">Email this to Posted Weekly</button>
+    <button class="btn ghost" type="button" id="copy-answers">Copy my answers</button>
     <a class="btn ghost" href="mailto:hello@postedweekly.com">Or just email hello@postedweekly.com</a>
   </div>
   <p class="status note" id="form-status" role="status"></p>
   <p class="note"><strong>Want to see one first?</strong> Skip the signup and email <a href="mailto:hello@postedweekly.com?subject=Free%20sample%20post">hello@postedweekly.com</a> for a free sample post written for your business. Refer another business and you both get a month free.</p>
-  <p class="note">If a mail window doesn’t open, copy your answers and send them to <a href="mailto:intake@postedweekly.com">intake@postedweekly.com</a>. Nothing is billed from this form. To start a plan now, use Stripe checkout and enter code FIRSTHALF for the first month half off.</p>
+  <p class="note">If a mail window doesn’t open, use “Copy my answers” and send them to <a href="mailto:intake@postedweekly.com">intake@postedweekly.com</a> or <a href="mailto:sgllegado@gmail.com">sgllegado@gmail.com</a>. Nothing is billed from this form. To start a plan now, use Stripe checkout and enter code FIRSTHALF for the first month half off.</p>
 </form>
 </div></section>
 </main>
@@ -100,32 +113,59 @@
   if (plan === "social") document.getElementById("plan-social").checked = true;
   else if (plan === "blog") document.getElementById("plan-blog").checked = true;
 
+  var welcome = params.get("welcome") === "1";
+  if (welcome) {
+    document.getElementById("start-title").textContent = "Welcome to Posted Weekly";
+    document.getElementById("start-intro").textContent = "Thanks for subscribing. Tell us about your business below so we can start your first post. This form opens an email to intake@postedweekly.com. If a mail window doesn’t open, use “Copy my answers” and email them to us, or reply to your welcome email.";
+  }
+
   function val(id) { return (document.getElementById(id).value || "").trim(); }
+  function buildMessage() {
+    var planInput = form.querySelector('input[name="plan"]:checked');
+    var planLabel = planInput ? (planInput.value === "social" ? "Blog + Social ($149/mo, first month $74.50)" : "Blog ($99/mo, first month $49.50)") : "Not chosen yet";
+    var subject = "Posted Weekly " + (welcome ? "intake (paid customer): " : "signup: ") + (planInput ? (planInput.value === "social" ? "Blog + Social plan" : "Blog plan") : "new inquiry");
+    var lines = [];
+    if (welcome) lines.push("Customer: paid (came from welcome email or checkout)");
+    lines = lines.concat([
+      "Name: " + val("name"),
+      "Email: " + val("email"),
+      "Checkout email: " + (val("checkout-email") || "(same or not provided)"),
+      "Business: " + val("business"),
+      "Website: " + (val("website") || "(not provided)"),
+      "Website platform: " + (val("platform") || "(not provided)"),
+      "Service area: " + val("area"),
+      "Services: " + val("services"),
+      "Mention or avoid: " + (val("notes") || "(none)"),
+      "Plan: " + planLabel
+    ]);
+    return { subject: subject, body: lines.join("\r\n") };
+  }
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     if (!form.reportValidity()) return;
-    var planInput = form.querySelector('input[name="plan"]:checked');
-    var planLabel = planInput ? (planInput.value === "social" ? "Blog + Social ($149/mo, first month $74.50)" : "Blog ($99/mo, first month $49.50)") : "Not chosen yet";
-    var subject = "Posted Weekly signup: " + (planInput ? (planInput.value === "social" ? "Blog + Social plan" : "Blog plan") : "new inquiry");
-    var body = [
-      "Name: " + val("name"),
-      "Email: " + val("email"),
-      "Business: " + val("business"),
-      "Website: " + (val("website") || "(not provided)"),
-      "Service area: " + val("area"),
-      "Services: " + val("services"),
-      "Plan: " + planLabel
-    ].join("\r\n");
+    var msg = buildMessage();
+    var subject = msg.subject, body = msg.body;
     var href = "mailto:intake@postedweekly.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
     status.textContent = "Opening your email app with a message to intake@postedweekly.com. If nothing opens, email us those details directly.";
     window.location.href = href;
+  });
+  document.getElementById("copy-answers").addEventListener("click", function () {
+    if (!form.reportValidity()) return;
+    var msg = buildMessage();
+    var text = "To: intake@postedweekly.com\nSubject: " + msg.subject + "\n\n" + msg.body.replace(/\r\n/g, "\n");
+    function done(ok) {
+      status.textContent = ok ? "Copied. Paste it into an email to intake@postedweekly.com or sgllegado@gmail.com and send it." : "Couldn’t copy automatically. Select your answers and copy them, then email them to intake@postedweekly.com.";
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+    } else { done(false); }
   });
 })();
 </script>
 
 <footer><div class="wrap">
   <span>© 2026 Posted Weekly</span>
-  <span><a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a> · <a href="/#plans">Get started</a> · <a href="/blog/">Blog</a> · <a href="/samples.html">Sample posts</a></span>
+  <span><a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a> · <a href="/#plans">Get started</a> · <a href="/blog/">Blog</a> · <a href="/samples.html">Sample posts</a> · <a href="/cancel-refund.html">Cancellation &amp; refunds</a></span>
 </div></footer>
 </body>
 </html>
