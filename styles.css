@@ -86,3 +86,31 @@ article.post td,article.post th{border:1px solid var(--line);padding:6px 10px;te
 .callout h3{margin:0 0 6px}
 .callout p{margin:8px 0}
 .callout .btn{margin:4px 8px 4px 0}
+
+/* Blog-first homepage, plans page and compact nav */
+header.top nav[aria-label="Primary"]{min-width:0;max-width:100%}
+nav[aria-label="Primary"] a{white-space:nowrap}
+.hero-home{padding:44px 0 32px}
+.hero-home h1{font-size:clamp(28px,4.2vw,40px)}
+main > section#blog{border-top:0;padding-top:8px}
+.section-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.section-head h2{margin:0}
+.section-head a{font-weight:600;font-size:15px}
+.section-intro{color:var(--muted);margin:-8px 0 20px;max-width:680px}
+.post-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.post-grid .card .meta,.showcase .meta{display:block;margin-top:10px;font-size:14px;color:var(--muted)}
+.showcase{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.showcase > div{border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.showcase h3{margin:0 0 8px;font-size:17px;color:var(--green)}
+.showcase ul{list-style:none;padding:0;margin:0}
+.showcase li{padding:10px 0;border-top:1px solid var(--line)}
+.showcase li a{font-weight:600;text-decoration:none}
+.showcase li a:hover{text-decoration:underline}
+.showcase .meta{margin-top:4px}
+.cta-banner{padding:40px 0}
+.cta-box{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:22px 24px}
+.cta-box p{margin:0;font-size:18px;font-weight:600}
+@media (max-width:720px){
+  .post-grid,.showcase{grid-template-columns:1fr}
+  .hero-home{padding:32px 0 24px}
+}
