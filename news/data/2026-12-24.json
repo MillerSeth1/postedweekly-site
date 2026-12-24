@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-24",
+  "articles": [
+    {
+      "slug": "2026-12-24-irs-refundable-tax-credits-rule",
+      "beat": "economy",
+      "headline": "IRS final rule restricts refunded portions of four tax credits under 1996 welfare law",
+      "deck": "The regulation takes effect Feb. 22, 2027, applies to 2026 tax returns filed next year, and adds a new Schedule 3-A attestation for filers claiming refunded credit amounts.",
+      "summary": "Treasury and the IRS published final regulations in the Federal Register on Dec. 23 classifying the refunded portion of four major individual tax credits as a federal public benefit under the 1996 welfare law. The rule affects 2026 returns filed in 2027 and narrows eligibility for cash refunds beyond tax liability, including for some taxpayers who live and work lawfully in the United States.",
+      "date": "2026-12-24",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "The U.S. Department of the Treasury and the Internal Revenue Service published final regulations (Treasury Decision 10064, 91 FR 85190) in the Federal Register on Dec. 23, 2026, classifying the refunded portion of four individual federal income tax credits as a \"federal public benefit\" under the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 (PRWORA). The regulations take effect Feb. 22, 2027, and will apply to taxpayers filing their 2026 federal income tax returns in 2027.",
+            "The four covered credits are the Earned Income Tax Credit, the Child Tax Credit, the American Opportunity Tax Credit, and the Adoption Tax Credit. Under the final rule, individuals who are not U.S. citizens, U.S. nationals, or \"qualified aliens\" as defined under PRWORA are ineligible to receive the refunded portion of those credits.",
+            "Secretary of the Treasury Scott Bessent said the regulations enforce existing federal law and reserve taxpayer-funded benefits for eligible taxpayers, while IRS Chief Executive Officer Frank J. Bisignano said the rule protects the integrity of programs enacted for eligible low- to middle-income workers and families. The final regulation follows Justice Department Office of Legal Counsel opinions issued in December 2020 and November 2025 concluding that the refundable portions of these credits fall within PRWORA."
+          ]
+        },
+        {
+          "heading": "How the new eligibility layer works",
+          "paragraphs": [
+            "The four credits already carried statutory identification and residency requirements, including Social Security number rules expanded in 2025 and 2026 under the One Big Beautiful Bill Act. The new regulations add a separate citizenship and immigration-status test on top of those rules.",
+            "For married couples filing jointly, only one spouse must be a U.S. citizen, U.S. national, or qualified alien under PRWORA to satisfy the status requirement. Qualified aliens under the 1996 statute generally include lawful permanent residents, refugees, individuals granted asylum, and certain other specified categories."
+          ]
+        },
+        {
+          "heading": "What most coverage is missing",
+          "paragraphs": [
+            "First, the rule does not eliminate the nonrefundable portion of the four credits. It applies only to the refunded portion—the amount by which the combined covered credits exceed a filer's remaining federal income tax liability after nonrefundable credits. For example, a filer who qualifies for a $3,000 credit and owes $1,000 in federal income tax can still use $1,000 to zero out that tax bill, even if they are barred from receiving the remaining $2,000 as a cash payout or applying it against other debts. Taxpayers who do not meet PRWORA status requirements also remain eligible to receive refunds of their own tax overpayments, such as excess paycheck withholding.",
+            "Second, the rule reaches some taxpayers who are lawfully present and working in the United States. Tax-law residency is not the same as PRWORA qualified-alien status: a worker on an H-1B visa, for instance, may be a resident alien for federal income tax purposes and meet every other credit requirement yet still fall outside PRWORA's qualified-alien categories.",
+            "Third, filing timing is decisive. Eligibility is measured on the date a taxpayer first files a return claiming an affected credit, not on the last day of the tax year or the return's original due date. A filer who lacks qualifying status when first claiming the credit cannot amend the return later if their status changes, though someone who waits and first claims the credit on an amended return after obtaining qualifying status may still qualify."
+          ]
+        },
+        {
+          "heading": "What it means for 2026 tax returns",
+          "paragraphs": [
+            "Beginning with 2026 returns, taxpayers who claim the refundable portion of any of the four covered credits will need to attach a new form, Schedule 3-A (Federal Public Benefit), to calculate the affected amount and attest to their eligibility under penalty of perjury. Filers claiming only the nonrefundable portion of a credit do not need to file the schedule.",
+            "Treasury stated that the regulations do not create a new independent requirement for paid tax preparers to authenticate immigration documents or determine a client's immigration classification, leaving the attestation responsibility with the taxpayer."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Federal Register",
+          "title": "Application of the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 to the Refunded Portion of Certain Federal Refundable Tax Credits (91 FR 85190, Dec. 23, 2026)",
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26208/application-of-the-personal-responsibility-and-work-opportunity-reconciliation-act-of-1996-to-the"
+        },
+        {
+          "name": "U.S. Department of the Treasury",
+          "title": "Treasury, IRS Issue Final Rules to Protect Refundable Tax Credits from Abuse by Illegal Aliens (Dec. 21, 2026)",
+          "url": "https://home.treasury.gov/news/press-releases/sb0720"
+        },
+        {
+          "name": "Taxgirl",
+          "title": "Treasury And IRS Finalize New Eligibility Rules For Refundable Tax Credits (Dec. 21, 2026)",
+          "url": "https://www.taxgirl.com/2026/12/21/new-refundable-tax-credit-eligibility-rules/"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-24-fincen-whistleblower-final-rule",
+      "beat": "national",
+      "headline": "FinCEN finalizes anti-money laundering and sanctions whistleblower program, with awards expected by June 2027",
+      "deck": "The rule takes effect Jan. 22, 2027, setting formal procedures for tips, anti-retaliation protections, and awards of 10% to 30% of collected monetary penalties.",
+      "summary": "Treasury's Financial Crimes Enforcement Network published its final whistleblower rule in the Federal Register on Dec. 23, putting in place the legal machinery to pay cash awards for tips on money laundering, fraud, and sanctions evasion. The rule takes effect Jan. 22, 2027, with the first payouts expected in June 2027.",
+      "date": "2026-12-24",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "The Financial Crimes Enforcement Network (FinCEN), a bureau of the U.S. Department of the Treasury, published a final rule (31 CFR Part 1010, 91 FR 85902) in the Federal Register on Dec. 23, 2026, establishing the formal procedures for its federal whistleblower program under 31 U.S.C. 5323. The rule takes effect Jan. 22, 2027, thirty days after publication.",
+            "Under the regulation, eligible individuals who voluntarily submit original information leading to a successful enforcement action by Treasury or the Department of Justice can receive cash awards ranging from 10% to 30% of the monetary penalties collected. Treasury announced that FinCEN expects to begin issuing its first payouts in June 2027.",
+            "Secretary of the Treasury Scott Bessent said the rule marks the final step needed to pay rewards to individuals who report fraud, sanctions violations, and illicit finance networks, adding that whistleblower information helps protect the financial system and national security."
+          ]
+        },
+        {
+          "heading": "Which laws and tips are covered",
+          "paragraphs": [
+            "Unlike narrower single-agency tip programs, FinCEN's final rule spans four major federal statutes: the Bank Secrecy Act, the International Emergency Economic Powers Act, the Trading With the Enemy Act of 1917, and the Foreign Narcotics Kingpin Designation Act.",
+            "That scope covers anti-money laundering compliance failures at banks and financial institutions as well as violations of economic sanctions administered by Treasury's Office of Foreign Assets Control, terrorist financing, proliferation financing, and related illicit-finance schemes. Treasury specifically noted that tips may involve overseas sanctions-evasion facilitators and proxy networks operating outside sanctioned countries."
+          ]
+        },
+        {
+          "heading": "What most coverage is missing",
+          "paragraphs": [
+            "First, the Jan. 22 effective date and the June 2027 payout timeline are separate milestones. Whistleblowers do not need to wait until either date to report suspected violations: Treasury stated that FinCEN is already encouraging individuals to submit detailed, specific documentation at any time.",
+            "Second, the rule's real operational change is adjudicative certainty. Congress authorized the statutory framework under 31 U.S.C. 5323 earlier, but without finalized regulations governing how to submit information securely, how to file an award application, what criteria FinCEN uses to evaluate competing claims, and how whistleblower protections apply, potential insiders faced ambiguity over whether and how tips would translate into payouts.",
+            "Third, because awards are calculated as a percentage of collected monetary penalties rather than announced fines alone, the size and timing of any payout depend directly on whether Treasury or the Department of Justice completes an enforcement action and actually collects the penalties. The rule formalizes the application and review track for those determinations while setting out protections for covered whistleblowers."
+          ]
+        },
+        {
+          "heading": "What it means going forward",
+          "paragraphs": [
+            "For banks, payment processors, cryptocurrency intermediaries, and companies involved in cross-border trade, the final rule raises the likelihood that internal compliance lapses or sanctions workarounds will be reported directly to federal investigators. Financial-crime compliance teams now face an active federal incentive structure comparable in design to existing securities and commodities whistleblower programs.",
+            "For Treasury and Justice Department enforcement attorneys, the formal launch of the program—paired with expected initial payouts in June 2027—creates a standardized channel for gathering insider documentation on complex money-laundering and sanctions-evasion networks."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Federal Register",
+          "title": "Whistleblower Incentives and Protections (91 FR 85902, 31 CFR Part 1010, Dec. 23, 2026)",
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections"
+        },
+        {
+          "name": "U.S. Department of the Treasury",
+          "title": "Treasury Takes Final Step to Begin Whistleblower Awards (Dec. 21, 2026)",
+          "url": "https://home.treasury.gov/news/press-releases/sb0719"
+        },
+        {
+          "name": "FinTech Global",
+          "title": "FinCEN whistleblower payouts raise stakes for violators (Dec. 24, 2026)",
+          "url": "https://fintech.global/2026/12/24/fincen-whistleblower-payouts-raise-stakes-for-violators/"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-24-arizona-appeals-court-solar-rates",
+      "beat": "arizona-southwest",
+      "headline": "Arizona Court of Appeals overturns a second Corporation Commission solar rate decision",
+      "deck": "A three-judge panel ruled regulators violated their own 2009 net-metering rules by letting a southern Arizona utility alter how it credits non-residential solar customers.",
+      "summary": "For the second time in 2026, the Arizona Court of Appeals rejected an Arizona Corporation Commission rate decision affecting solar customers. The latest ruling sends Sulphur Springs Valley Electric Cooperative's rate case back to regulators because the commission never formally repealed its 2009 net-metering rules.",
+      "date": "2026-12-24",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "A three-judge panel of the Arizona Court of Appeals overturned an Arizona Corporation Commission decision that had allowed Sulphur Springs Valley Electric Cooperative to change how it bills new, non-residential customers with rooftop solar or other distributed generation systems, KJZZ reported on Dec. 23, 2026. The court sent the rate case back to the commission to amend its order.",
+            "Sulphur Springs Valley Electric Cooperative serves about 50,000 customers in southern Arizona. During a rate-increase proceeding last year, commissioners approved a change allowing the utility to bill new non-residential distributed generation customers at a standard rate for electricity drawn from the grid while crediting them at a lower rate for excess power sent back.",
+            "In an opinion written by Judge Jeffrey Sklar, the appellate panel concluded that regulators could not approve that billing structure because it conflicted with the commission's own 2009 net-metering rules, which remain legally binding."
+          ]
+        },
+        {
+          "heading": "Why the court rejected the rate change",
+          "paragraphs": [
+            "Under the rules adopted by the Arizona Corporation Commission in 2009, utilities must apply net metering to distributed generation customers—billing them only for the net difference between the electricity they draw from the utility and the power they return to the grid.",
+            "Both the commission and Sulphur Springs argued that the newer export-credit structure is necessary to recover fixed grid and infrastructure costs, contending that traditional net metering forces non-solar ratepayers to subsidize distributed generation customers. The appeals court did not dispute the policy debate, but ruled that the commission had skipped the required rulemaking process. Although regulators previously signaled an intent to move away from net metering in their Value of Solar decision, they never formally amended or repealed the 2009 rules. \"The net-metering rules remain in effect today, despite their conflict with the policy adopted in the Value of Solar decision,\" Judge Sklar wrote."
+          ]
+        },
+        {
+          "heading": "What most coverage is missing",
+          "paragraphs": [
+            "The Sulphur Springs ruling is not an isolated procedural setback—it is the second major appellate reversal of an Arizona Corporation Commission solar rate decision in 2026, and both cases turned on administrative process rather than whether solar customers should pay more.",
+            "Earlier this year, the Court of Appeals twice blocked a separate commission order that allowed Arizona Public Service, the state's largest electric utility, to charge residential rooftop solar customers an extra $2 to $3 per month. In June, following a challenge backed by Attorney General Kris Mayes and solar and consumer advocates, the court vacated that surcharge because it had been adopted without proper public notice.",
+            "Even after those rulings, commissioners voted in December to keep the court-blocked solar fee inside a new Arizona Public Service rate order while the utility pursues a Dec. 14 appeal to the Arizona Supreme Court. Together, the two cases underscore a growing friction between how the commission approves utility rate designs and the procedural guardrails enforced by Arizona's appellate courts."
+          ]
+        },
+        {
+          "heading": "What it means for Arizona utility customers",
+          "paragraphs": [
+            "For businesses and other non-residential customers in Sulphur Springs' southern Arizona territory considering rooftop solar, the remand pauses the lower export-credit model unless and until the commission revisits the case or formally changes its underlying rules. Neither the commission nor Sulphur Springs had announced whether they would appeal the ruling to the Arizona Supreme Court.",
+            "More broadly, the decision signals to Arizona utilities and ratepayers that policy statements alone cannot override codified Corporation Commission regulations. Until regulators complete formal rulemaking or the state Supreme Court weighs in on the parallel Arizona Public Service appeal, solar billing rules in Arizona remain subject to court scrutiny."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "KJZZ",
+          "title": "AZ Court of Appeals reverses another decision by utility regulators over solar customers (Dec. 23, 2026)",
+          "url": "https://www.kjzz.org/politics/2026-12-23/az-court-of-appeals-reverses-another-decision-by-utility-regulators-over-solar-customers"
+        },
+        {
+          "name": "KJZZ",
+          "title": "Regulators keep extra fee on APS solar customers that's blocked by court order (Dec. 21, 2026)",
+          "url": "https://www.kjzz.org/politics/2026-12-21/regulators-keep-extra-fee-on-aps-solar-customers-thats-blocked-by-court-order"
+        },
+        {
+          "name": "Arizona Attorney General's Office",
+          "title": "Court of Appeals Sides with Attorney General Mayes, Vacates Corporation Commission's Solar Surcharge on APS Customers (June 16, 2026)",
+          "url": "https://www.azag.gov/press-release/court-appeals-sides-attorney-general-mayes-vacates-corporation-commissions-solar"
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "beat": "national",
+      "title": "Federal executive departments and agencies close Dec. 24 under presidential order",
+      "summary": "President Trump issued an executive order closing federal executive departments and agencies and excusing employees from duty on Thursday, Dec. 24, 2026. Department heads retain authority to keep specific offices and personnel operating when required for national security, defense, or other essential public needs.",
+      "date": "2026-12-24",
+      "source": "The White House",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/"
+    },
+    {
+      "beat": "economy",
+      "title": "U.S. weekly jobless claims hold steady at 181,000 heading into Christmas",
+      "summary": "Initial applications for state unemployment benefits remained unchanged at 181,000 for the week ending Dec. 19 in a Labor Department report released a day early for the holiday. The four-week moving average edged down to 184,500 from 187,000, and continuing claims also declined.",
+      "date": "2026-12-23",
+      "source": "STL.News",
+      "url": "https://www.stl.news/us-jobless-claims-december-23-2026/"
+    },
+    {
+      "beat": "defense-aviation",
+      "title": "FAA pauses scheduled maintenance and construction projects through Dec. 28 for holiday travel",
+      "summary": "The Federal Aviation Administration suspended all scheduled maintenance and FAA-managed construction, installation, and renovation work from Dec. 23 through Dec. 28 during what officials project as the busiest holiday air travel period in 20 years. The pause includes telecommunications upgrades of the kind linked to a Nov. 13 outage that disrupted roughly 1.5 million passengers nationwide.",
+      "date": "2026-12-22",
+      "source": "The Washington Sun",
+      "url": "https://www.washingtonsun.com/agencies/faa-pauses-maintenance-holiday-travel-season"
+    },
+    {
+      "beat": "science-tech",
+      "title": "NRC reports three advanced reactor construction permits in 2026 nuclear licensing summary",
+      "summary": "The U.S. Nuclear Regulatory Commission said in a Dec. 23 year-end summary that it issued construction permits for three advanced reactor projects and licensed new domestic nuclear fuel capabilities during 2026. NRC Chairman Ho K. Nieh said the agency also modernized licensing and safety oversight processes while working to preserve existing generating capacity.",
+      "date": "2026-12-23",
+      "source": "U.S. Nuclear Regulatory Commission",
+      "url": "https://www.nrc.gov/about-nrc/news-releases/2026/26-086"
+    },
+    {
+      "beat": "arizona-southwest",
+      "title": "California water agencies back $5.14 billion Arizona tribal settlement and two-year Colorado River pact",
+      "summary": "The Colorado River Board of California unanimously endorsed the proposed Northeastern Arizona Indian Water Rights Settlement Act, which would fund $5.14 billion in water infrastructure for the Navajo Nation, Hopi Tribe, and San Juan Southern Paiute Tribe if passed by Congress. Hours earlier, the Metropolitan Water District of Southern California approved a temporary water-sharing pact with Arizona and Nevada to absorb mandatory federal reductions in 2027 and 2028.",
+      "date": "2026-12-23",
+      "source": "Lake Powell Chronicle",
+      "url": "https://lakepowellchronicle.com/stories/new-colorado-river-deals-bring-514b-tribal-water-push-temporary-cuts-and-new-rules-for-lake,134530"
+    }
+  ]
+}

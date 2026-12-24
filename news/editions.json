@@ -1,5 +1,5 @@
 {
-  "latest": "2026-12-23",
+  "latest": "2026-12-24",
   "editions": [
     {
       "date": "2026-12-23",
@@ -12,6 +12,19 @@
         "news/2026-12-23-sec-trade-through-rule.html",
         "news/2026-12-23-aca-2027-enrollment-premiums.html",
         "news/2026-12-23-mq25-stingray-ferry-flight.html"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "file": "news/2026-12-24.html",
+      "data": "news/data/2026-12-24.json",
+      "article_count": 3,
+      "brief_count": 5,
+      "headline_count": 8,
+      "articles": [
+        "news/2026-12-24-irs-refundable-tax-credits-rule.html",
+        "news/2026-12-24-fincen-whistleblower-final-rule.html",
+        "news/2026-12-24-arizona-appeals-court-solar-rates.html"
       ]
     }
   ]
