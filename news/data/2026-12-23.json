@@ -1,13 +1,188 @@
 {
   "date": "2026-12-23",
-  "underreported": [
+  "articles": [
     {
-      "beat": "arizona-southwest",
-      "title": "Homeland Security waives more laws to push border wall along Tohono O'odham land",
-      "summary": "Homeland Security Secretary Markwayne Mullin issued a new waiver covering a planned 30-foot wall along 62 miles of the Tohono O'odham Nation's southern border, this time also overriding laws that block access to the project area. Construction is paused while the tribe challenges the project in federal court, and Tohono O'odham Chairman Verlon Jose says the tribe will continue to oppose it, making this a test of how far federal waiver authority extends onto tribal land.",
+      "slug": "2026-12-23-sec-trade-through-rule",
+      "beat": "economy",
+      "headline": "SEC repeals the trade-through rule that has shaped U.S. stock trading since 2005",
+      "deck": "The repeal is final, but it does not take effect until June 21, 2027, and brokers still owe customers a duty of best execution.",
+      "summary": "The Securities and Exchange Commission has rescinded Rule 611 of Regulation NMS, the trade-through rule, along with the rule on locked and crossed quotes. The change was published in the Federal Register on Dec. 23 and takes effect June 21, 2027. Much of the coverage focuses on the repeal itself; the less-noticed details are the six-month transition and the SEC's changes to how the national best bid and offer is defined.",
       "date": "2026-12-23",
-      "source": "Arizona Capitol Times (Capitol Media Services)",
-      "url": "https://azcapitoltimes.com/news/2026/12/23/dhs-waives-rules-for-border-wall-on-tohono-oodham-land/"
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "The Securities and Exchange Commission voted on Dec. 18 to rescind two core pieces of Regulation NMS, the 2005 rulebook that governs how stock orders are routed and executed across U.S. trading venues. The final rule was published in the Federal Register on Dec. 23 and takes effect on June 21, 2027, 180 days after publication.",
+            "The first provision, Rule 611, is known as the trade-through rule. A trade-through happens when a trading venue executes an order at a price worse than a protected quote displayed on another venue. Under Rule 611, trading centers had to maintain written policies and procedures reasonably designed to prevent that. The second, Rule 610(e), restricted exchanges and securities associations from allowing members to display quotes that lock or cross protected quotes, meaning a bid that equals or exceeds the best offer.",
+            "The amendments also remove related definitions and revise the definitions of the \"national best bid and national best offer,\" or NBBO, and the \"order size benchmark.\" The rulemaking began with a proposal on June 11. The commission received public comments, held two public roundtables and met with market participants before adopting the final version."
+          ]
+        },
+        {
+          "heading": "Why the SEC says the rules are no longer needed",
+          "paragraphs": [
+            "The SEC's fact sheet says U.S. equity markets have changed dramatically since 2005, with more intermarket links, more automation and easier investor access to liquidity, market data and execution-quality information. In the agency's view, rescinding Rule 611 gives investors more choice and gives broker-dealers more flexibility in handling customer orders while meeting their duty of best execution. The SEC expects the change to improve execution quality, promote competition and innovation, and reduce complexity and compliance costs."
+          ]
+        },
+        {
+          "heading": "What most coverage is missing",
+          "paragraphs": [
+            "Much of the coverage treats the repeal as a done deal. Two details deserve more attention.",
+            "First, the timing. Nothing changes for investors on the day the rule is published. The old requirements stay in place until June 21, 2027, which gives exchanges, brokers and trading firms about six months to adjust their systems and procedures.",
+            "Second, the NBBO. The NBBO is the benchmark that shows the best displayed bid and offer across the market, and it is widely used to judge whether a customer got a good price. In August comments on the proposal, the Securities Industry and Financial Markets Association and its asset-management affiliate warned that removing Rule 611 could weaken the quality of the NBBO if quotes from different venues are not equally accessible. The SEC's fact sheet says its amendments to the NBBO and order size benchmark definitions are designed to address commenters' concerns about the continued integrity and accessibility of the NBBO. Only immediately and automatically executable quotes that meet the remaining requirements will be eligible for inclusion.",
+            "The SEC also says that, on average, it expects little change in execution quality for retail investors, and that retail customers should continue to receive price improvement relative to the NBBO. Those are the agency's expectations, not measured results."
+          ]
+        },
+        {
+          "heading": "What it means going forward",
+          "paragraphs": [
+            "For everyday investors, the most important point is that the duty of best execution does not go away. Brokers will still be responsible for seeking favorable terms for customer orders; the SEC argues they will have more flexibility in how they do it. Whether the repeal leads to lower costs and better prices, as the SEC expects, or raises new questions about the reliability of the NBBO, as some industry commenters warned, will only become clear after the changes take effect next summer.",
+            "Bottom line: The trade-through rule is on its way out, but not until June 21, 2027. Between now and then, the practical questions are how brokers adjust their order handling and whether the revised NBBO definition keeps the benchmark reliable."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Federal Register",
+          "title": "The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation NMS (final rule, published Dec. 23, 2026)",
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms"
+        },
+        {
+          "name": "U.S. Securities and Exchange Commission",
+          "title": "Fact Sheet: Regulation NMS Reforms",
+          "url": "https://www.sec.gov/file/34-107265-fact-sheet"
+        },
+        {
+          "name": "FindArticles",
+          "title": "SEC Finalizes Repeal of Trade-Through and Locked-Market Rules, Dec. 20, 2026",
+          "url": "https://www.findarticles.com/sec-finalizes-repeal-trade-through-locked-market-rules/"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-23-aca-2027-enrollment-premiums",
+      "beat": "national",
+      "headline": "ACA marketplace sign-ups are sliding for 2027, and price is only part of the story",
+      "deck": "Higher premiums, expired extra subsidies, new identity checks and a cyberattack are all shaping a difficult open enrollment season.",
+      "summary": "Fewer people appear to be signing up for Affordable Care Act marketplace coverage for 2027, and several state-run marketplaces report double-digit drops from a year earlier. Cost is the main reason, but deadline extensions, new identity-verification rules and a December cyberattack have also complicated enrollment. People in most states can still sign up into January for coverage that starts later.",
+      "date": "2026-12-23",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "Open enrollment for 2027 Affordable Care Act marketplace plans began Nov. 1 in most states, and early signs point to fewer people signing up. NPR reported on Dec. 23 that a lot fewer people seem to be enrolling on HealthCare.gov for 2027 plans, with high costs the main reason.",
+            "State figures show the same pattern, with some exceptions. Citing data reported by healthinsurance.org, the Healthcare Financial Management Association (HFMA) reported double-digit year-over-year drops among several state-run marketplaces, including Pennsylvania (19%), California (15%), Maryland (14%), Nevada (14%), Maine (13%) and Colorado (12%). New York went the other way, with enrollment up 25%, and New Mexico stayed flat or rose slightly.",
+            "The decline did not start this fall. According to KFF, marketplace plan selections fell by 1.2 million during the 2026 open enrollment period compared with 2025. By February 2026, enrollment among people who paid their premiums was down 12%, or 2.6 million people, to 19.2 million."
+          ]
+        },
+        {
+          "heading": "Why costs rose",
+          "paragraphs": [
+            "The enhanced federal premium tax credits that lowered costs for marketplace customers from 2021 through 2025 expired at the end of 2025. KFF found that average benchmark silver premiums rose 26% from 2025 to 2026 and are rising another 13% for 2027, the second straight year of double-digit increases. Insurers cited the rising cost of care and changes in the mix of people buying coverage after the extra subsidies ended.",
+            "Most enrollees still receive a subsidy that cushions premium increases. People with incomes above 400% of the federal poverty level no longer qualify for premium tax credits and pay the full price. HFMA, citing healthinsurance.org analyst Louise Norris, put nonsubsidized enrollees at roughly 13% of enrollment and said some of them will likely drop coverage."
+          ]
+        },
+        {
+          "heading": "What most coverage is missing",
+          "paragraphs": [
+            "Price is the headline, but the sign-up process itself has been harder this year.",
+            "Deadlines moved. HFMA reported that consumers in the 29 states that use HealthCare.gov were given until Dec. 22, a week past the original deadline, to pick coverage starting Jan. 1, after technical issues and backlogs tied to stricter identity verification. CMS also moved the deadline for coverage starting Feb. 1 from Jan. 15 to Jan. 31. At least four state-run marketplaces extended deadlines after outages linked to a Dec. 10 cybersecurity incident on a technology platform they use. NPR reported that a cyberattack took nine state marketplaces offline for a few days.",
+            "Verification rules are new. For 2027, CMS rules for HealthCare.gov states require some applicants to answer security questions generated from their credit file, and those who cannot must take steps such as uploading a photo ID with a live selfie. The rules apply to first-time applicants, people moving to a new state, people switching agents or brokers, and enrollees whose premium after subsidies is $30 a month or less.",
+            "Eligibility is changing for some immigrants. HFMA reported that provisions of the 2025 budget reconciliation law will make fewer categories of lawfully present immigrants eligible for subsidies in 2027, affecting an estimated 900,000 people. NPR also noted confusion around the changed rules for immigrants.",
+            "State policy matters too. Eleven states now provide their own subsidies, which helps explain why enrollment trends differ so much from one state to another."
+          ]
+        },
+        {
+          "heading": "What it means going forward",
+          "paragraphs": [
+            "Looking ahead, the Congressional Budget Office projected that marketplace enrollment would fall from a peak of 22.4 million in 2025 to 13.1 million in 2027, according to KFF. KFF also noted that the number of insurers in the marketplaces is expected to decrease again in 2027.",
+            "For people who have not enrolled yet, the key dates are the extended deadlines for coverage starting Feb. 1. State-run marketplaces set their own deadlines, so residents should check their state's marketplace.",
+            "Bottom line: Enrollment is falling mainly because coverage costs more after the extra subsidies expired, but technical problems, new verification steps and eligibility changes are adding friction. The full 2027 enrollment picture will not be clear until open enrollment closes and people pay their first premiums."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "NPR",
+          "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment, Dec. 23, 2026",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment"
+        },
+        {
+          "name": "HFMA",
+          "title": "ACA marketplace enrollment faces further constraints as 2027 premiums rise, Dec. 18, 2026 (updated Dec. 22)",
+          "url": "https://www.hfma.org/payment-reimbursement-and-managed-care/aca-marketplace-enrollment-2027/"
+        },
+        {
+          "name": "KFF",
+          "title": "9 Things to Watch for the 2027 ACA Open Enrollment Period, Nov. 6, 2026",
+          "url": "https://www.kff.org/affordable-care-act/9-things-to-watch-for-the-2027-aca-open-enrollment-period/"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-23-mq25-stingray-ferry-flight",
+      "beat": "defense-aviation",
+      "headline": "Navy's first carrier-based drone tanker reaches its test base, with carrier trials next",
+      "deck": "The MQ-25A Stingray's 875-mile flight tested remote control across long distances, but the harder test is landing on an aircraft carrier.",
+      "summary": "The Navy's MQ-25A Stingray unmanned tanker flew 875 miles nonstop from Illinois to Naval Air Station Patuxent River, Maryland, on Dec. 20. The flight showed that pilots on the ground could hand off and control the aircraft from far away. The next steps are landing-system tests and an at-sea event on an aircraft carrier planned for spring 2027.",
+      "date": "2026-12-23",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "The Navy's first carrier-based unmanned aerial refueler, the Boeing MQ-25A Stingray, completed its first ferry flight on Dec. 20. The aircraft flew 875 miles nonstop from Boeing's production facility at MidAmerica Airport in Mascoutah, Illinois, to Naval Air Station Patuxent River, Maryland. The trip took 3 hours and 10 minutes, reached 19,000 feet and hit a ground speed of 358 mph.",
+            "Before takeoff, air vehicle pilots from Boeing and the Navy's Air Test and Evaluation Squadron 23 transferred control from the ground control station in Illinois to the test team's station at Patuxent River. Pilots there flew the aircraft using beyond-line-of-sight command and control links, and the aircraft followed a preprogrammed flight plan while pilots at both locations monitored it. The aircraft, Bureau Number 170662, first flew on April 25, 2026.",
+            "MQ-25 chief test engineer David Roberts said the mission required the aircraft, ground control stations, communications links and test team to operate as one integrated system across multiple locations."
+          ]
+        },
+        {
+          "heading": "Why the Navy wants it",
+          "paragraphs": [
+            "Today, Navy fighters often refuel other aircraft in the air, a job known as buddy tanking. FlightGlobal reports that the MQ-25 is seen as a way to free F/A-18E/F Super Hornets from that duty, returning strike aircraft to their main mission and extending the reach of carrier air wings.",
+            "The Navy has already been preparing carriers for the drone. FlightGlobal reports that the USS Ronald Reagan became the second carrier fitted with the MD-5C ground control system in October, after the Theodore Roosevelt received it in March. In October, the control station on the Reagan also made a preliminary beyond-line-of-sight connection with an MQ-25 in Illinois through a low Earth orbit satellite network. FlightGlobal reports the planned fleet is 76 aircraft, including 67 operational and nine test aircraft, with initial operational capability expected in 2029. The Aviationist reports that Boeing received the contract for the first low-rate initial production lot in September, with first deliveries planned for 2029."
+          ]
+        },
+        {
+          "heading": "What most coverage is missing",
+          "paragraphs": [
+            "The ferry flight is a real milestone, but it was a transit flight along a preprogrammed route, not a test of the aircraft's core job. The Stingray has not yet shown it can land on a moving carrier deck.",
+            "That is the next hurdle. At Patuxent River, the test team will run tests of the Joint Precision Approach and Landing System, which FlightGlobal describes as essential for arrested landings on carriers, and expand the aircraft's flight envelope. The Navy says the aircraft will then go to an aircraft carrier for an at-sea risk reduction event in spring 2027."
+          ]
+        },
+        {
+          "heading": "What it means going forward",
+          "paragraphs": [
+            "For the Navy, the ferry flight moves the Stingray from the factory to the base where its carrier-related testing happens. For taxpayers and Congress, the schedule matters: production deliveries are planned for 2029, and the carrier event next spring is one of the checkpoints along the way.",
+            "Bottom line: The MQ-25A has shown it can be flown long distances under remote control and delivered to its test base. Whether it can operate from a carrier deck, and on what timeline, depends on the landing-system tests and the at-sea event planned for spring 2027."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "U.S. Department of Defense (war.gov)",
+          "title": "Navy's MQ-25A Stingray Aircraft Makes Historic Flight, Dec. 22, 2026",
+          "url": "https://www.war.gov/News/News-Stories/Article/Article/4684489/navys-mq-25a-stingray-aircraft-makes-historic-flight/"
+        },
+        {
+          "name": "FlightGlobal",
+          "title": "MQ-25 Stingray makes 3h ferry flight to Pax River test location, Dec. 22, 2026",
+          "url": "https://www.flightglobal.com/defence/2026/12/mq-25-stingray-makes-3h-ferry-flight-to-pax-river-test-location/"
+        },
+        {
+          "name": "The Aviationist",
+          "title": "MQ-25A Stingray Arrives at NAS Patuxent River, Dec. 21, 2026",
+          "url": "https://theaviationist.com/2026/12/21/mq-25a-stingray-arrives-at-nas-patuxent-river/"
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "beat": "national",
+      "title": "Snow, heavy rain and high winds disrupt Christmas holiday travel across the U.S.",
+      "summary": "More than 7,000 flights had been delayed nationwide by late afternoon Wednesday, and blowing snow closed roads in the Midwest on the season's expected busiest travel day.",
+      "date": "2026-12-23",
+      "source": "NPR (AP)",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel"
     },
     {
       "beat": "national",
@@ -18,36 +193,12 @@
       "url": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census"
     },
     {
-      "beat": "national",
-      "title": "ACA marketplace sign-ups appear to be down for 2027 as premiums stay high",
-      "summary": "NPR reports that fewer people appear to be enrolling in Affordable Care Act marketplace plans for 2027 on HealthCare.gov, with higher costs the main reason after extra federal premium subsidies expired last year. The report also cites cyberattacks and confusing new rules as problems for people trying to sign up during open enrollment.",
-      "date": "2026-12-23",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment"
-    },
-    {
       "beat": "economy",
-      "title": "SEC rescinds the trade-through rule at the heart of U.S. stock market structure",
-      "summary": "The Securities and Exchange Commission adopted final amendments to Regulation NMS that rescind the trade-through rule for NMS stocks, the provision on locked and crossed quotations, and certain related definitions. The trade-through rule has long required orders to be routed to the best displayed price, so removing it reshapes how brokers and exchanges handle stock orders when the changes take effect on June 21, 2027.",
+      "title": "Core inflation hits a three-year high of 3.4% in the Fed's preferred gauge",
+      "summary": "Headline PCE inflation ran at 3.8% in November, above forecasts, adding pressure on the Federal Reserve.",
       "date": "2026-12-23",
-      "source": "Federal Register (SEC)",
-      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms"
-    },
-    {
-      "beat": "economy",
-      "title": "FinCEN finalizes whistleblower rewards and protections for tips on financial crime",
-      "summary": "The Treasury Department's Financial Crimes Enforcement Network issued a final rule creating a whistleblower program with incentives and protections for people who report possible violations of the Bank Secrecy Act, sanctions laws and related statutes. The rule sets out how tips are submitted, how award claims are decided and what protections whistleblowers receive, and it takes effect January 22, 2027.",
-      "date": "2026-12-23",
-      "source": "Federal Register (FinCEN)",
-      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections"
-    },
-    {
-      "beat": "defense-aviation",
-      "title": "Navy's MQ-25A Stingray unmanned tanker completes its first ferry flight",
-      "summary": "The Navy's first carrier-based unmanned aerial refueler flew 875 miles nonstop from its production site in Mascoutah, Illinois, to Naval Air Station Patuxent River, Maryland, on December 20, with control handed between ground stations at both ends. At Patuxent River the aircraft will expand its flight testing before a planned at-sea event on an aircraft carrier in spring 2027.",
-      "date": "2026-12-22",
-      "source": "U.S. Department of Defense (war.gov)",
-      "url": "https://www.war.gov/News/News-Stories/Article/Article/4684489/navys-mq-25a-stingray-aircraft-makes-historic-flight/"
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
     },
     {
       "beat": "defense-aviation",
@@ -67,45 +218,11 @@
     },
     {
       "beat": "arizona-southwest",
-      "title": "Arizona's Medicaid work requirements delayed; April 1 is the earliest start",
-      "summary": "Federal officials approved Arizona's request for more time, so AHCCCS members will not have to meet new Medicaid work requirements before April 1, 2027, and no official start date has been set. The state asked for the delay over concerns that computer problems could disrupt coverage, and the rules will apply only to some adults ages 19 through 64.",
+      "title": "Homeland Security waives more laws to push border wall along Tohono O'odham land",
+      "summary": "Homeland Security Secretary Markwayne Mullin issued a new waiver covering a planned 30-foot wall along 62 miles of the Tohono O'odham Nation's southern border, this time also overriding laws that block access to the project area. Construction is paused while the tribe challenges the project in federal court, and Tohono O'odham Chairman Verlon Jose says the tribe will continue to oppose it, making this a test of how far federal waiver authority extends onto tribal land.",
       "date": "2026-12-23",
-      "source": "ABC15 Arizona",
-      "url": "https://www.abc15.com/news/local-news/arizona-medicaid-work-requirements-delayed-april-1-is-earliest-start-date"
-    }
-  ],
-  "major": [
-    {
-      "beat": "economy",
-      "title": "U.S. and China extend trade truce by six months, to July 10, 2027",
-      "summary": "The truce keeps tariff rates low between the two countries and eases export restrictions, including on China's rare earth products.",
-      "date": "2026-12-23",
-      "source": "PBS NewsHour (AP)",
-      "url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months"
-    },
-    {
-      "beat": "economy",
-      "title": "Core inflation hits a three-year high of 3.4% in the Fed's preferred gauge",
-      "summary": "Headline PCE inflation ran at 3.8% in November, above forecasts, adding pressure on the Federal Reserve.",
-      "date": "2026-12-23",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
-    },
-    {
-      "beat": "national",
-      "title": "President Trump signs five-year farm bill expanding ethanol use and delaying SNAP changes",
-      "summary": "The bill passed the Senate 88-9 and shores up support for farmers and food assistance.",
-      "date": "2026-12-23",
-      "source": "PBS NewsHour (AP)",
-      "url": "https://www.pbs.org/newshour/politics/watch-live-trump-expected-to-sign-farm-bill-at-mar-a-lago"
-    },
-    {
-      "beat": "national",
-      "title": "Snow, heavy rain and high winds disrupt Christmas holiday travel across the U.S.",
-      "summary": "More than 7,000 flights had been delayed nationwide by late afternoon Wednesday, and blowing snow closed roads in the Midwest on the season's expected busiest travel day.",
-      "date": "2026-12-23",
-      "source": "NPR (AP)",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel"
+      "source": "Arizona Capitol Times (Capitol Media Services)",
+      "url": "https://azcapitoltimes.com/news/2026/12/23/dhs-waives-rules-for-border-wall-on-tohono-oodham-land/"
     }
   ]
 }

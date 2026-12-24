@@ -5,9 +5,14 @@
       "date": "2026-12-23",
       "file": "news/2026-12-23.html",
       "data": "news/data/2026-12-23.json",
-      "underreported_count": 9,
-      "major_count": 4,
-      "headline_count": 13
+      "article_count": 3,
+      "brief_count": 6,
+      "headline_count": 9,
+      "articles": [
+        "news/2026-12-23-sec-trade-through-rule.html",
+        "news/2026-12-23-aca-2027-enrollment-premiums.html",
+        "news/2026-12-23-mq25-stingray-ferry-flight.html"
+      ]
     }
   ]
 }

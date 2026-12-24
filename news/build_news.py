@@ -1,12 +1,23 @@
 #!/usr/bin/env python3
-"""Build the Posted Weekly News edition pages.
+"""Build the Posted Weekly News edition pages and full original news articles.
 
 Usage: python3 news/build_news.py news/data/2026-12-23.json
-Reads one edition data file, writes news/<date>.html, and (if the date is the
-newest in news/editions.json) rewrites news/index.html with the same edition.
-Then updates news/editions.json.
+
+Edition data format (news/data/<date>.json):
+  date      "YYYY-MM-DD"
+  articles  full original Posted Weekly articles:
+            slug, beat, headline, deck, summary, date, sections [{heading, paragraphs[]}],
+            sources [{name, title, url}]
+  briefs    compact Daily U.S. Brief items: beat, title, summary, date, source, url
+
+Writes news/<slug>.html for every article, news/<date>.html for the edition, and
+(if the date is the newest in news/editions.json) rewrites news/index.html with
+the same edition. Then updates news/editions.json.
+
+Older editions that use "underreported" / "major" arrays are still rendered in
+the original layout.
 """
-import html, json, os, sys, datetime
+import html, json, os, re, sys, datetime
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(HERE)
@@ -46,14 +57,19 @@ SCRIPT = """<script>
   var bar=document.querySelector(".news-filters"); if(!bar) return;
   bar.hidden=false;
   var btns=[].slice.call(bar.querySelectorAll(".filter"));
-  var items=[].slice.call(document.querySelectorAll(".news-feed [data-beat]"));
+  var items=[].slice.call(document.querySelectorAll("[data-beat]"));
   var empty=document.getElementById("news-empty");
   var count=document.getElementById("news-count");
+  var groups=[].slice.call(document.querySelectorAll("[data-group]"));
   var valid=["all","national","economy","defense-aviation","science-tech","arizona-southwest"];
   function apply(b){
     if(valid.indexOf(b)<0) b="all";
     var shown=0;
     items.forEach(function(el){ var show=b==="all"||el.getAttribute("data-beat")===b; el.hidden=!show; if(show) shown++; });
+    groups.forEach(function(g){
+      var any=[].slice.call(g.querySelectorAll("[data-beat]")).some(function(el){ return !el.hidden; });
+      g.hidden=!any;
+    });
     btns.forEach(function(x){ x.setAttribute("aria-pressed", x.getAttribute("data-filter")===b?"true":"false"); });
     if(empty) empty.hidden=shown>0;
     if(count) count.textContent=shown+(shown===1?" story":" stories");
@@ -83,6 +99,238 @@ def beat_pill(beat):
     return f'<span class="beat beat-{beat}">{BEAT_NAMES[beat]}</span>'
 
 
+def read_time(a):
+    words = sum(len(p.split()) for s in a["sections"] for p in s["paragraphs"])
+    return f"{max(1, round(words / 230))} min read"
+
+
+def head(title, desc, canon, ld, og_type="website"):
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+{GA}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{E(title)}</title>
+<meta name="description" content="{E(desc)}">
+<link rel="canonical" href="{canon}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#2f6f5e">
+<meta property="og:type" content="{og_type}">
+<meta property="og:site_name" content="Posted Weekly">
+<meta property="og:title" content="{E(title)}">
+<meta property="og:description" content="{E(desc)}">
+<meta property="og:url" content="{canon}">
+<meta property="og:image" content="{BASE}/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{E(title)}">
+<meta name="twitter:description" content="{E(desc)}">
+<meta name="twitter:image" content="{BASE}/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">
+{json.dumps(ld, indent=2, ensure_ascii=False)}
+</script>
+</head>"""
+
+
+def archive(editions, current):
+    rows = []
+    for e in sorted(editions, key=lambda x: x["date"], reverse=True):
+        label = long_date(e["date"]).split(", ", 1)[1]
+        n = e.get("headline_count", e.get("underreported_count", 0) + e.get("major_count", 0))
+        cur = ' <span class="cur">(this edition)</span>' if e["date"] == current else ""
+        rows.append(f'      <li><a href="/{e["file"]}">{label}</a>{cur}<span class="arch-n">{n} stories</span></li>')
+    return "\n".join(rows)
+
+
+def filter_pills():
+    pills = ['<button type="button" class="filter" data-filter="all" aria-pressed="true">All</button>']
+    for k, name in BEATS:
+        pills.append(f'<button type="button" class="filter" data-filter="{k}" aria-pressed="false">{name}</button>')
+    return " ".join(pills)
+
+
+# ---------------- Full-article edition layout ----------------
+
+def feature_card(a, lead=False):
+    n = len(a["sources"])
+    cls = "feature-card feature-lead" if lead else "feature-card"
+    h = "h2" if lead else "h3"
+    href = f"/news/{a['slug']}.html"
+    return f"""      <article class="{cls}" data-beat="{a['beat']}">
+        <p class="news-meta">{beat_pill(a['beat'])}<span class="orig-label">Posted Weekly original</span><time datetime="{a['date']}">{short_date(a['date'])}</time><span class="dot" aria-hidden="true">&middot;</span><span>{read_time(a)}</span></p>
+        <{h} class="feature-title"><a href="{href}">{E(a['headline'])}</a></{h}>
+        <p class="feature-deck">{E(a['deck'])}</p>
+        <p class="feature-sum">{E(a['summary'])}</p>
+        <p class="feature-foot"><span class="src-count">Based on {n} source{"s" if n != 1 else ""}</span><a class="read-full" href="{href}">Read full article <span aria-hidden="true">&rarr;</span></a></p>
+      </article>"""
+
+
+def brief_card(s):
+    return f"""      <article class="news-card brief-card" data-beat="{s['beat']}">
+        <p class="news-meta">{beat_pill(s['beat'])}<time datetime="{s['date']}">{short_date(s['date'])}</time></p>
+        <h3 class="news-title"><a href="{E(s['url'])}" target="_blank" rel="noopener">{E(s['title'])}</a></h3>
+        <p class="news-sum">{E(s['summary'])}</p>
+        <p class="news-src"><span>Source: {E(s['source'])}</span> <a href="{E(s['url'])}" target="_blank" rel="noopener">Read the original <span aria-hidden="true">&nearr;</span></a></p>
+      </article>"""
+
+
+def render_v2(ed, editions, canonical_path):
+    d = ed["date"]
+    arts, briefs = ed["articles"], ed["briefs"]
+    title = f"News: {long_date(d).split(', ', 1)[1]} | Posted Weekly"
+    desc = ("Posted Weekly News: original, multi-source U.S. news articles plus a daily U.S. brief. "
+            "Real news, no fluff, politically neutral, and zero celebrity or lifestyle clickbait.")
+    canon = BASE + canonical_path
+    lead = feature_card(arts[0], lead=True)
+    rest = "\n".join(feature_card(a) for a in arts[1:])
+    brief_html = "\n".join(brief_card(b) for b in briefs)
+    total = len(arts) + len(briefs)
+    ld = {
+        "@context": "https://schema.org", "@type": "CollectionPage",
+        "name": title.replace(" | Posted Weekly", ""), "url": canon,
+        "datePublished": d, "isAccessibleForFree": True,
+        "publisher": {"@type": "Organization", "name": "Posted Weekly", "url": BASE + "/"},
+        "hasPart": [{"@type": "NewsArticle", "headline": a["headline"], "url": f"{BASE}/news/{a['slug']}.html", "datePublished": a["date"]} for a in arts]
+                   + [{"@type": "NewsArticle", "headline": b["title"], "url": b["url"], "datePublished": b["date"]} for b in briefs],
+    }
+    return f"""{head(title, desc, canon, ld)}
+<body class="news-page">
+<a class="skip" href="#main">Skip to content</a>
+{NAV}
+<main id="main">
+<div class="wrap">
+  <div class="news-mast">
+    <div class="news-mast-row">
+      <h1 class="news-name">News</h1>
+      <p class="news-edition"><time datetime="{d}">{long_date(d)}</time> edition</p>
+    </div>
+    <p class="news-standard">Real news, no fluff. Original U.S. reporting first, a short daily brief below, and zero celebrity or lifestyle clickbait.</p>
+  </div>
+
+  <div class="filters news-filters news-filters-top" role="group" aria-label="Filter stories by beat" hidden>
+    {filter_pills()}
+  </div>
+
+  <section class="news-feed feature-feed" aria-labelledby="feature-title" data-group>
+    <div class="news-feed-head">
+      <div>
+        <p class="eyebrow">Front and center</p>
+        <h2 id="feature-title">Full original articles</h2>
+        <p class="section-intro">Posted Weekly articles written from two or three verified sources, focused on U.S. developments and the angles most coverage misses.</p>
+      </div>
+      <p class="news-count" id="news-count" aria-live="polite">{total} stories</p>
+    </div>
+{lead}
+    <div class="feature-grid">
+{rest}
+    </div>
+  </section>
+
+  <section class="news-feed brief-feed" aria-labelledby="brief-title" data-group>
+    <div class="news-feed-head">
+      <div>
+        <p class="eyebrow">Also today</p>
+        <h2 id="brief-title">Daily U.S. Brief</h2>
+        <p class="section-intro">Other notable U.S. stories from this edition, in brief. Each item links to the original reporting.</p>
+      </div>
+    </div>
+    <div class="news-grid brief-grid">
+{brief_html}
+    </div>
+  </section>
+  <p class="news-empty" id="news-empty" hidden>No stories in this beat in today's edition.</p>
+
+  <section class="news-archive" aria-labelledby="archive-title">
+    <h2 id="archive-title">Past editions</h2>
+    <ul class="archive-list">
+{archive(editions, d)}
+    </ul>
+  </section>
+</div>
+</main>
+{FOOTER}
+{SCRIPT}
+</body>
+</html>
+"""
+
+
+def render_article(a, ed, editions):
+    d = ed["date"]
+    canon = f"{BASE}/news/{a['slug']}.html"
+    title = f"{a['headline']} | Posted Weekly News"
+    src_items = "\n".join(
+        f'      <li><a href="{E(s["url"])}" target="_blank" rel="noopener">{E(s["title"])}</a> <span class="src-name">{E(s["name"])}</span></li>'
+        for s in a["sources"])
+    body = []
+    for s in a["sections"]:
+        body.append(f'    <h2>{E(s["heading"])}</h2>')
+        for p in s["paragraphs"]:
+            if p.startswith("Bottom line:"):
+                body.append(f'    <p class="bottom-line"><strong>Bottom line:</strong>{E(p[len("Bottom line:"):])}</p>')
+            else:
+                body.append(f"    <p>{E(p)}</p>")
+    others = [o for o in ed["articles"] if o["slug"] != a["slug"]]
+    more = "\n".join(
+        f'      <li><a href="/news/{o["slug"]}.html"><span class="news-meta">{beat_pill(o["beat"])}</span><span class="more-title">{E(o["headline"])}</span></a></li>'
+        for o in others)
+    ld = {
+        "@context": "https://schema.org", "@type": "NewsArticle",
+        "headline": a["headline"], "description": a["deck"],
+        "datePublished": a["date"], "dateModified": a["date"],
+        "mainEntityOfPage": canon, "url": canon, "isAccessibleForFree": True,
+        "articleSection": html.unescape(BEAT_NAMES[a["beat"]]),
+        "author": {"@type": "Organization", "name": "Posted Weekly", "url": BASE + "/"},
+        "publisher": {"@type": "Organization", "name": "Posted Weekly", "url": BASE + "/",
+                      "logo": {"@type": "ImageObject", "url": BASE + "/apple-touch-icon.png"}},
+        "citation": [s["url"] for s in a["sources"]],
+    }
+    return f"""{head(title, a["deck"], canon, ld, "article")}
+<body class="news-page news-article-page">
+<a class="skip" href="#main">Skip to content</a>
+{NAV}
+<main id="main">
+<article class="news-article">
+  <p class="news-back"><a href="/news/">&larr; Back to News</a></p>
+  <header class="news-article-head">
+    <p class="news-meta">{beat_pill(a['beat'])}<span class="orig-label">Posted Weekly original</span><time datetime="{a['date']}">{short_date(a['date'])}</time><span class="dot" aria-hidden="true">&middot;</span><span>{read_time(a)}</span></p>
+    <h1>{E(a['headline'])}</h1>
+    <p class="news-deck">{E(a['deck'])}</p>
+    <p class="news-byline">By Posted Weekly &middot; {long_date(d).split(", ", 1)[1]} edition &middot; Based on {len(a['sources'])} sources</p>
+  </header>
+  <div class="news-article-body">
+{chr(10).join(body)}
+  </div>
+  <aside class="news-sources" aria-labelledby="sources-title">
+    <h2 id="sources-title">Sources</h2>
+    <p class="sources-note">This article was written by Posted Weekly from the reporting and documents below.</p>
+    <ol>
+{src_items}
+    </ol>
+  </aside>
+  <nav class="news-more" aria-labelledby="more-title">
+    <h2 id="more-title">More from this edition</h2>
+    <ul>
+{more}
+    </ul>
+    <p class="news-back"><a href="/news/{d}.html">&larr; Back to the {long_date(d).split(", ", 1)[1]} edition</a></p>
+  </nav>
+</article>
+</main>
+{FOOTER}
+</body>
+</html>
+"""
+
+
+# ---------------- Legacy layout (underreported / major) ----------------
+
 def major_item(s):
     return f"""      <li class="brief">
         <a class="brief-link" href="{E(s['url'])}" target="_blank" rel="noopener">{E(s['title'])}</a>
@@ -102,18 +350,7 @@ def story_card(s, lead=False):
       </article>"""
 
 
-def archive(editions, current):
-    rows = []
-    for e in sorted(editions, key=lambda x: x["date"], reverse=True):
-        label = long_date(e["date"]).split(", ", 1)[1]
-        n = e.get("underreported_count", 0) + e.get("major_count", 0)
-        cur = ' <span class="cur">(this edition)</span>' if e["date"] == current else ""
-        href = "/" + e["file"]
-        rows.append(f'      <li><a href="{href}">{label}</a>{cur}<span class="arch-n">{n} stories</span></li>')
-    return "\n".join(rows)
-
-
-def render(ed, editions, canonical_path):
+def render_v1(ed, editions, canonical_path):
     d = ed["date"]
     title = f"News: {long_date(d).split(', ', 1)[1]} | Posted Weekly"
     desc = ("Posted Weekly News: real news, no fluff. Underreported stories first, major headlines kept brief, "
@@ -123,95 +360,23 @@ def render(ed, editions, canonical_path):
     ups = ed["underreported"]
     lead = story_card(ups[0], lead=True)
     rest = "\n".join(story_card(s) for s in ups[1:])
-    pills = ['<button type="button" class="filter" data-filter="all" aria-pressed="true">All</button>']
-    for k, name in BEATS:
-        pills.append(f'<button type="button" class="filter" data-filter="{k}" aria-pressed="false">{name}</button>')
-    ld = {
-        "@context": "https://schema.org", "@type": "CollectionPage",
-        "name": title.replace(" | Posted Weekly", ""), "url": canon,
-        "datePublished": d, "isAccessibleForFree": True,
-        "publisher": {"@type": "Organization", "name": "Posted Weekly", "url": BASE + "/"},
-        "hasPart": [{"@type": "NewsArticle", "headline": s["title"], "url": s["url"], "datePublished": s["date"]}
-                    for s in ups + ed["major"]],
-    }
-    return f"""<!doctype html>
-<html lang="en">
-<head>
-{GA}
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{E(title)}</title>
-<meta name="description" content="{E(desc)}">
-<link rel="canonical" href="{canon}">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/favicon.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#2f6f5e">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Posted Weekly">
-<meta property="og:title" content="{E(title)}">
-<meta property="og:description" content="{E(desc)}">
-<meta property="og:url" content="{canon}">
-<meta property="og:image" content="{BASE}/og-image.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{E(title)}">
-<meta name="twitter:description" content="{E(desc)}">
-<meta name="twitter:image" content="{BASE}/og-image.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/styles.css">
-<script type="application/ld+json">
-{json.dumps(ld, indent=2, ensure_ascii=False)}
-</script>
-</head>
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": canon, "datePublished": d}
+    return f"""{head(title, desc, canon, ld)}
 <body class="news-page">
 <a class="skip" href="#main">Skip to content</a>
 {NAV}
-<main id="main">
-<div class="wrap">
-  <div class="news-mast">
-    <div class="news-mast-row">
-      <h1 class="news-name">News</h1>
-      <p class="news-edition"><time datetime="{d}">{long_date(d)}</time> edition</p>
-    </div>
-    <p class="news-standard">Real news, no fluff. Underreported stories first, major headlines kept brief, and zero celebrity or lifestyle clickbait.</p>
-  </div>
-
-  <section class="brief-strip" aria-labelledby="brief-title">
-    <h2 id="brief-title" class="brief-head">Major headlines <span>&mdash; in brief</span></h2>
-    <ol class="brief-list">
+<main id="main"><div class="wrap">
+  <section class="brief-strip"><ol class="brief-list">
 {major}
-    </ol>
-  </section>
-
-  <section class="news-feed" aria-labelledby="under-title">
-    <div class="news-feed-head">
-      <div>
-        <p class="eyebrow">Front and center</p>
-        <h2 id="under-title">Underreported stories</h2>
-        <p class="section-intro">Developments worth knowing that got less attention than they deserve, across five beats. Each summary links to the original reporting.</p>
-      </div>
-      <p class="news-count" id="news-count" aria-live="polite">{len(ups)} stories</p>
-    </div>
-    <div class="filters news-filters" role="group" aria-label="Filter stories by beat" hidden>
-      {' '.join(pills)}
-    </div>
+  </ol></section>
+  <section class="news-feed">
+    <div class="filters news-filters" role="group" aria-label="Filter stories by beat" hidden>{filter_pills()}</div>
 {lead}
     <div class="news-grid">
 {rest}
     </div>
-    <p class="news-empty" id="news-empty" hidden>No stories in this beat in today's edition.</p>
   </section>
-
-  <section class="news-archive" aria-labelledby="archive-title">
-    <h2 id="archive-title">Past editions</h2>
-    <ul class="archive-list">
-{archive(editions, d)}
-    </ul>
-  </section>
-</div>
-</main>
+</div></main>
 {FOOTER}
 {SCRIPT}
 </body>
@@ -223,16 +388,27 @@ def main():
     src = sys.argv[1]
     ed = json.load(open(src, encoding="utf-8"))
     d = ed["date"]
+    v2 = "articles" in ed
+    render = render_v2 if v2 else render_v1
     idx_path = os.path.join(HERE, "editions.json")
     index = json.load(open(idx_path, encoding="utf-8")) if os.path.exists(idx_path) else {"latest": None, "editions": []}
-    entry = {
-        "date": d,
-        "file": f"news/{d}.html",
-        "data": os.path.relpath(os.path.abspath(src), SITE),
-        "underreported_count": len(ed["underreported"]),
-        "major_count": len(ed["major"]),
-        "headline_count": len(ed["underreported"]) + len(ed["major"]),
-    }
+    entry = {"date": d, "file": f"news/{d}.html", "data": os.path.relpath(os.path.abspath(src), SITE)}
+    if v2:
+        entry.update({
+            "article_count": len(ed["articles"]),
+            "brief_count": len(ed["briefs"]),
+            "headline_count": len(ed["articles"]) + len(ed["briefs"]),
+            "articles": [f"news/{a['slug']}.html" for a in ed["articles"]],
+        })
+        for a in ed["articles"]:
+            with open(os.path.join(HERE, f"{a['slug']}.html"), "w", encoding="utf-8") as f:
+                f.write(render_article(a, ed, index["editions"]))
+    else:
+        entry.update({
+            "underreported_count": len(ed["underreported"]),
+            "major_count": len(ed["major"]),
+            "headline_count": len(ed["underreported"]) + len(ed["major"]),
+        })
     eds = [e for e in index["editions"] if e["date"] != d] + [entry]
     eds.sort(key=lambda x: x["date"])
     index["editions"] = eds
@@ -241,13 +417,12 @@ def main():
     with open(os.path.join(HERE, f"{d}.html"), "w", encoding="utf-8") as f:
         f.write(render(ed, eds, f"/news/{d}.html"))
     if index["latest"] == d:
-        latest = ed
         with open(os.path.join(HERE, "index.html"), "w", encoding="utf-8") as f:
-            f.write(render(latest, eds, "/news/"))
+            f.write(render(ed, eds, "/news/"))
     with open(idx_path, "w", encoding="utf-8") as f:
         json.dump(index, f, indent=2)
         f.write("\n")
-    print(f"built news/{d}.html; latest={index['latest']}")
+    print(f"built news/{d}.html" + (f" and {len(ed['articles'])} articles" if v2 else "") + f"; latest={index['latest']}")
 
 
 if __name__ == "__main__":
