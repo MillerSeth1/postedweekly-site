@@ -4,26 +4,26 @@
     {
       "beat": "arizona-southwest",
       "title": "Homeland Security waives more laws to push border wall along Tohono O'odham land",
-      "summary": "Homeland Security Secretary Markwayne Mullin issued a new waiver covering a planned 30-foot wall along 62 miles of the Tohono O'odham Nation's southern border, this time also overriding laws that block access to the project area. Construction is halted while the tribe challenges the project in federal court, and Chairman Verlon Jose says the tribe will keep fighting, making this a test of how far federal waiver power reaches onto tribal land.",
+      "summary": "Homeland Security Secretary Markwayne Mullin issued a new waiver covering a planned 30-foot wall along 62 miles of the Tohono O'odham Nation's southern border, this time also overriding laws that block access to the project area. Construction is paused while the tribe challenges the project in federal court, and Tohono O'odham Chairman Verlon Jose says the tribe will continue to oppose it, making this a test of how far federal waiver authority extends onto tribal land.",
       "date": "2026-12-23",
       "source": "Arizona Capitol Times (Capitol Media Services)",
       "url": "https://azcapitoltimes.com/news/2026/12/23/dhs-waives-rules-for-border-wall-on-tohono-oodham-land/"
     },
     {
-      "beat": "us-world",
-      "title": "Senate Democrats ask GAO to review the integrity of U.S. jobs and census data",
-      "summary": "Sens. Elizabeth Warren, Tammy Baldwin and Andy Kim asked the Government Accountability Office to examine the independence, capacity and integrity of the agencies that produce jobs numbers, census data and other federal statistics, after staffing and survey cuts. The request matters because businesses, states and researchers rely on these figures, and the senators say public trust in federal data has declined.",
+      "beat": "national",
+      "title": "Senators ask GAO to review the integrity of U.S. jobs and census data",
+      "summary": "Senators Elizabeth Warren, Tammy Baldwin and Andy Kim asked the Government Accountability Office to examine the independence, capacity and integrity of the agencies that produce jobs numbers, census data and other federal statistics, citing staffing and survey cuts. The request matters because businesses, states and researchers rely on these figures, and the senators say public trust in federal data has declined.",
       "date": "2026-12-23",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census"
     },
     {
-      "beat": "us-world",
-      "title": "Ethiopian refugees sheltering in Kenyan schools told to leave or move to camps",
-      "summary": "Thousands of Ethiopians who fled fighting between the Borana and Garre communities in southern Ethiopia have been told to leave schools where they are sheltering in northern Kenya so classes can resume in January. More than 60,000 people crossed into Kenya after the clashes began in October, and many fear renewed violence if they return home.",
-      "date": "2026-12-22",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting"
+      "beat": "national",
+      "title": "ACA marketplace sign-ups appear to be down for 2027 as premiums stay high",
+      "summary": "NPR reports that fewer people appear to be enrolling in Affordable Care Act marketplace plans for 2027 on HealthCare.gov, with higher costs the main reason after extra federal premium subsidies expired last year. The report also cites cyberattacks and confusing new rules as problems for people trying to sign up during open enrollment.",
+      "date": "2026-12-23",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment"
     },
     {
       "beat": "economy",
@@ -92,20 +92,20 @@
       "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
     },
     {
-      "beat": "us-world",
-      "title": "Trump signs five-year farm bill expanding ethanol use and delaying SNAP changes",
+      "beat": "national",
+      "title": "President Trump signs five-year farm bill expanding ethanol use and delaying SNAP changes",
       "summary": "The bill passed the Senate 88-9 and shores up support for farmers and food assistance.",
       "date": "2026-12-23",
       "source": "PBS NewsHour (AP)",
       "url": "https://www.pbs.org/newshour/politics/watch-live-trump-expected-to-sign-farm-bill-at-mar-a-lago"
     },
     {
-      "beat": "us-world",
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
-      "summary": "The truce followed Russian strikes that killed at least 16 people; two more 48-hour truces are planned for New Year and Orthodox Christmas.",
+      "beat": "national",
+      "title": "Snow, heavy rain and high winds disrupt Christmas holiday travel across the U.S.",
+      "summary": "More than 7,000 flights had been delayed nationwide by late afternoon Wednesday, and blowing snow closed roads in the Midwest on the season's expected busiest travel day.",
       "date": "2026-12-23",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go"
+      "source": "NPR (AP)",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel"
     }
   ]
 }

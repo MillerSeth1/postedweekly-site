@@ -12,7 +12,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(HERE)
 BASE = "https://postedweekly.com"
 BEATS = [
-    ("us-world", "U.S. &amp; World"),
+    ("national", "National"),
     ("economy", "Economy"),
     ("defense-aviation", "Defense &amp; Aviation"),
     ("science-tech", "Science &amp; Tech"),
@@ -49,7 +49,7 @@ SCRIPT = """<script>
   var items=[].slice.call(document.querySelectorAll(".news-feed [data-beat]"));
   var empty=document.getElementById("news-empty");
   var count=document.getElementById("news-count");
-  var valid=["all","us-world","economy","defense-aviation","science-tech","arizona-southwest"];
+  var valid=["all","national","economy","defense-aviation","science-tech","arizona-southwest"];
   function apply(b){
     if(valid.indexOf(b)<0) b="all";
     var shown=0;
