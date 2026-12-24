@@ -452,3 +452,43 @@ article.post p.note{font-size:15.5px;color:var(--muted);border-left:3px solid va
   .news-article-body{font-size:17px}
   .news-sources{padding:18px 20px}
 }
+
+/* morning brief email sign-up */
+.brief-signup{margin:40px 0 0;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--terra);border-radius:var(--radius);padding:28px 32px 26px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px 40px;align-items:center;box-shadow:var(--shadow-sm)}
+.brief-signup .eyebrow{margin-bottom:6px}
+.brief-signup h2{font-family:var(--serif);font-weight:600;font-size:30px;line-height:1.15;letter-spacing:-.015em;margin:0 0 8px;color:var(--ink)}
+.brief-signup-line{margin:0;color:var(--muted);font-size:15.5px;line-height:1.55}
+.brief-signup-form{min-width:0;position:relative}
+.brief-signup-label{display:block;font-size:13px;font-weight:600;color:var(--ink);margin:0 0 6px}
+.brief-signup-row{display:flex;gap:10px;align-items:stretch}
+.brief-signup-input{flex:1 1 auto;min-width:0;font-family:var(--sans);font-size:16px;color:var(--ink);background:var(--paper);border:1px solid var(--line-strong);border-radius:10px;padding:12px 14px;line-height:1.3}
+.brief-signup-input::placeholder{color:#8A8D89}
+.brief-signup-input:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px rgba(31,81,67,.16);background:#fff}
+.brief-signup-input[aria-invalid="true"]{border-color:var(--terra)}
+.brief-signup-input:disabled{opacity:.7}
+.brief-signup-btn{flex:0 0 auto;font-family:var(--sans);font-weight:600;font-size:15.5px;color:#fff;background:var(--green);border:1.5px solid var(--green);border-radius:10px;padding:12px 22px;cursor:pointer;line-height:1.3;transition:background .18s ease,border-color .18s ease}
+.brief-signup-btn:hover{background:var(--green-dark);border-color:var(--green-dark)}
+.brief-signup-btn:focus-visible{outline:3px solid rgba(31,81,67,.3);outline-offset:2px}
+.brief-signup-btn:disabled{opacity:.75;cursor:progress}
+.brief-signup-hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.brief-signup-status{margin:8px 0 0;font-size:14px;line-height:1.45;color:var(--muted);min-height:0}
+.brief-signup-status:empty{display:none}
+.brief-signup-status.is-ok{color:var(--green);font-weight:600;font-size:16px}
+.brief-signup-status.is-error{color:var(--terra);font-weight:600}
+.brief-signup-form.is-done .brief-signup-label,.brief-signup-form.is-done .brief-signup-row{display:none}
+.brief-signup-form.is-done .brief-signup-status{margin:0;padding:12px 16px;background:var(--green-soft);border-radius:10px}
+.brief-signup-compact{display:block;margin:36px 0 8px;padding:24px 26px 22px}
+.brief-signup-compact h2{font-size:26px}
+.brief-signup-compact .brief-signup-form{margin-top:16px}
+@media (max-width:860px){
+  .brief-signup{grid-template-columns:1fr;gap:18px}
+}
+@media (max-width:720px){
+  .brief-signup{padding:22px 20px 20px;margin-top:32px}
+  .brief-signup h2{font-size:26px}
+  .brief-signup-compact{padding:20px 18px 18px}
+}
+@media (max-width:460px){
+  .brief-signup-row{flex-direction:column}
+  .brief-signup-btn{width:100%}
+}

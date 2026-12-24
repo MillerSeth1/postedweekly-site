@@ -85,6 +85,96 @@ SCRIPT = """<script>
 </script>"""
 
 
+# ---------------- Morning brief email sign-up ----------------
+# FormSubmit free AJAX endpoint. The random form id (not a secret) keeps the
+# inbox address out of the page source. Activated for postedweekly.com on Dec 24, 2026.
+SIGNUP_ENDPOINT = "https://formsubmit.co/ajax/74b4c137e1f6a2fa906029097512ca05"
+
+
+def signup_box(compact=False, uid="brief"):
+    cls = "brief-signup brief-signup-compact" if compact else "brief-signup"
+    tid = f"{uid}-signup-title"
+    eid = f"{uid}-signup-email"
+    sid = f"{uid}-signup-status"
+    return f"""  <section class="{cls}" aria-labelledby="{tid}">
+    <div class="brief-signup-copy">
+      <p class="eyebrow">Morning brief</p>
+      <h2 id="{tid}">Get the morning brief by email</h2>
+      <p class="brief-signup-line">Every morning at 8 AM, our top original U.S. stories and a five-item brief&mdash;no celebrity gossip, no clickbait, free to unsubscribe anytime.</p>
+    </div>
+    <form class="brief-signup-form" action="{SIGNUP_ENDPOINT}" method="post" novalidate>
+      <label class="brief-signup-label" for="{eid}">Email address</label>
+      <div class="brief-signup-row">
+        <input class="brief-signup-input" type="email" id="{eid}" name="email" placeholder="you@example.com" autocomplete="email" inputmode="email" required aria-describedby="{sid}">
+        <button class="brief-signup-btn" type="submit">Subscribe</button>
+      </div>
+      <div class="brief-signup-hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+      <p class="brief-signup-status" id="{sid}" role="status" aria-live="polite"></p>
+      <noscript><p class="brief-signup-status">Please turn on JavaScript to subscribe, or email <a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a>.</p></noscript>
+    </form>
+  </section>"""
+
+
+SIGNUP_SCRIPT = """<script>
+(function(){
+  var ENDPOINT="https://formsubmit.co/ajax/74b4c137e1f6a2fa906029097512ca05";
+  var OK="You\\u2019re in\\u2014watch for tomorrow\\u2019s morning brief.";
+  var forms=[].slice.call(document.querySelectorAll(".brief-signup-form"));
+  var EMAIL_RE=/^[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}$/;
+  forms.forEach(function(form){
+    var input=form.querySelector(".brief-signup-input");
+    var btn=form.querySelector(".brief-signup-btn");
+    var status=form.querySelector(".brief-signup-status");
+    var honey=form.querySelector('input[name="_honey"]');
+    function setStatus(msg, kind){ status.textContent=msg; status.className="brief-signup-status"+(kind?" is-"+kind:""); }
+    input.addEventListener("input", function(){ input.removeAttribute("aria-invalid"); if(status.classList.contains("is-error")) setStatus(""); });
+    form.addEventListener("submit", function(ev){
+      ev.preventDefault();
+      var email=(input.value||"").trim();
+      if(!EMAIL_RE.test(email) || email.length>254){
+        input.setAttribute("aria-invalid","true");
+        setStatus("Please enter a valid email address.","error");
+        input.focus();
+        return;
+      }
+      if(honey && honey.value){ setStatus(OK,"ok"); form.classList.add("is-done"); return; }
+      btn.disabled=true; input.disabled=true;
+      var label=btn.textContent; btn.textContent="Subscribing\\u2026";
+      setStatus("");
+      var ctrl=window.AbortController?new AbortController():null;
+      var timer=ctrl?setTimeout(function(){ ctrl.abort(); },120000):null;
+      fetch(ENDPOINT,{
+        method:"POST",
+        headers:{"Content-Type":"application/json","Accept":"application/json"},
+        body:JSON.stringify({
+          email:email,
+          _subject:"New morning brief signup: "+email,
+          _template:"table",
+          _captcha:"false",
+          _honey:honey?honey.value:"",
+          source:"Posted Weekly morning brief signup",
+          page:location.href
+        }),
+        signal:ctrl?ctrl.signal:undefined
+      }).then(function(r){
+        return r.json().catch(function(){ return {}; }).then(function(j){
+          if(r.ok && String(j.success)==="true") return true;
+          throw new Error("submit failed "+r.status);
+        });
+      }).then(function(){
+        form.classList.add("is-done");
+        setStatus(OK,"ok");
+        if(window.gtag) gtag("event","news_brief_signup",{page_path:location.pathname});
+      }).catch(function(){
+        btn.disabled=false; input.disabled=false; btn.textContent=label;
+        setStatus("Sorry, we couldn\\u2019t save your email just now. Please try again in a minute.","error");
+      }).then(function(){ if(timer) clearTimeout(timer); });
+    });
+  });
+})();
+</script>"""
+
+
 def long_date(d):
     dt = datetime.date.fromisoformat(d)
     return f"{dt.strftime('%A')}, {dt.strftime('%B')} {dt.day}, {dt.year}"
@@ -232,6 +322,8 @@ def render_v2(ed, editions, canonical_path):
     </div>
   </section>
 
+{signup_box()}
+
   <section class="news-feed brief-feed" aria-labelledby="brief-title" data-group>
     <div class="news-feed-head">
       <div>
@@ -256,6 +348,7 @@ def render_v2(ed, editions, canonical_path):
 </main>
 {FOOTER}
 {SCRIPT}
+{SIGNUP_SCRIPT}
 </body>
 </html>
 """
@@ -321,9 +414,11 @@ def render_article(a, ed, editions):
     </ul>
     <p class="news-back"><a href="/news/{d}.html">&larr; Back to the {long_date(d).split(", ", 1)[1]} edition</a></p>
   </nav>
+{signup_box(compact=True, uid="article")}
 </article>
 </main>
 {FOOTER}
+{SIGNUP_SCRIPT}
 </body>
 </html>
 """
@@ -376,9 +471,11 @@ def render_v1(ed, editions, canonical_path):
 {rest}
     </div>
   </section>
+{signup_box()}
 </div></main>
 {FOOTER}
 {SCRIPT}
+{SIGNUP_SCRIPT}
 </body>
 </html>
 """
