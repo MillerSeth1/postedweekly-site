@@ -1,0 +1,13 @@
+{
+  "latest": "2026-12-23",
+  "editions": [
+    {
+      "date": "2026-12-23",
+      "file": "news/2026-12-23.html",
+      "data": "news/data/2026-12-23.json",
+      "underreported_count": 9,
+      "major_count": 4,
+      "headline_count": 13
+    }
+  ]
+}

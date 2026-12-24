@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-23",
+  "underreported": [
+    {
+      "beat": "arizona-southwest",
+      "title": "Homeland Security waives more laws to push border wall along Tohono O'odham land",
+      "summary": "Homeland Security Secretary Markwayne Mullin issued a new waiver covering a planned 30-foot wall along 62 miles of the Tohono O'odham Nation's southern border, this time also overriding laws that block access to the project area. Construction is halted while the tribe challenges the project in federal court, and Chairman Verlon Jose says the tribe will keep fighting, making this a test of how far federal waiver power reaches onto tribal land.",
+      "date": "2026-12-23",
+      "source": "Arizona Capitol Times (Capitol Media Services)",
+      "url": "https://azcapitoltimes.com/news/2026/12/23/dhs-waives-rules-for-border-wall-on-tohono-oodham-land/"
+    },
+    {
+      "beat": "us-world",
+      "title": "Senate Democrats ask GAO to review the integrity of U.S. jobs and census data",
+      "summary": "Sens. Elizabeth Warren, Tammy Baldwin and Andy Kim asked the Government Accountability Office to examine the independence, capacity and integrity of the agencies that produce jobs numbers, census data and other federal statistics, after staffing and survey cuts. The request matters because businesses, states and researchers rely on these figures, and the senators say public trust in federal data has declined.",
+      "date": "2026-12-23",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census"
+    },
+    {
+      "beat": "us-world",
+      "title": "Ethiopian refugees sheltering in Kenyan schools told to leave or move to camps",
+      "summary": "Thousands of Ethiopians who fled fighting between the Borana and Garre communities in southern Ethiopia have been told to leave schools where they are sheltering in northern Kenya so classes can resume in January. More than 60,000 people crossed into Kenya after the clashes began in October, and many fear renewed violence if they return home.",
+      "date": "2026-12-22",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting"
+    },
+    {
+      "beat": "economy",
+      "title": "SEC rescinds the trade-through rule at the heart of U.S. stock market structure",
+      "summary": "The Securities and Exchange Commission adopted final amendments to Regulation NMS that rescind the trade-through rule for NMS stocks, the provision on locked and crossed quotations, and certain related definitions. The trade-through rule has long required orders to be routed to the best displayed price, so removing it reshapes how brokers and exchanges handle stock orders when the changes take effect on June 21, 2027.",
+      "date": "2026-12-23",
+      "source": "Federal Register (SEC)",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms"
+    },
+    {
+      "beat": "economy",
+      "title": "FinCEN finalizes whistleblower rewards and protections for tips on financial crime",
+      "summary": "The Treasury Department's Financial Crimes Enforcement Network issued a final rule creating a whistleblower program with incentives and protections for people who report possible violations of the Bank Secrecy Act, sanctions laws and related statutes. The rule sets out how tips are submitted, how award claims are decided and what protections whistleblowers receive, and it takes effect January 22, 2027.",
+      "date": "2026-12-23",
+      "source": "Federal Register (FinCEN)",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections"
+    },
+    {
+      "beat": "defense-aviation",
+      "title": "Navy's MQ-25A Stingray unmanned tanker completes its first ferry flight",
+      "summary": "The Navy's first carrier-based unmanned aerial refueler flew 875 miles nonstop from its production site in Mascoutah, Illinois, to Naval Air Station Patuxent River, Maryland, on December 20, with control handed between ground stations at both ends. At Patuxent River the aircraft will expand its flight testing before a planned at-sea event on an aircraft carrier in spring 2027.",
+      "date": "2026-12-22",
+      "source": "U.S. Department of Defense (war.gov)",
+      "url": "https://www.war.gov/News/News-Stories/Article/Article/4684489/navys-mq-25a-stingray-aircraft-makes-historic-flight/"
+    },
+    {
+      "beat": "defense-aviation",
+      "title": "GAO: Virginia-class attack submarines are running about three years behind schedule",
+      "summary": "A Government Accountability Office report found that delivery dates for the first 10 submarines in the newest increment of Virginia-class boats have slipped by an average of three years, with some delays as long as 47 months. Nine years after setting a goal of two boats a year, the program is building at about half that rate while costs climb, a readiness problem for the Navy's undersea fleet.",
+      "date": "2026-12-22",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/industry/techwatch/2026/12/22/us-navys-virginia-class-submarines-are-3-years-behind-schedule/"
+    },
+    {
+      "beat": "science-tech",
+      "title": "NASA plans emergency spacewalks after a space station cooling loop fails",
+      "summary": "One of the International Space Station's two main external cooling loops stopped working on Monday, and NASA scheduled two, possibly three, emergency spacewalks over the next week to restore it. NASA says the crew is safe and the station can keep operating on the remaining loop, but cooling problems have historically been fixed quickly.",
+      "date": "2026-12-22",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
+    },
+    {
+      "beat": "arizona-southwest",
+      "title": "Arizona's Medicaid work requirements delayed; April 1 is the earliest start",
+      "summary": "Federal officials approved Arizona's request for more time, so AHCCCS members will not have to meet new Medicaid work requirements before April 1, 2027, and no official start date has been set. The state asked for the delay over concerns that computer problems could disrupt coverage, and the rules will apply only to some adults ages 19 through 64.",
+      "date": "2026-12-23",
+      "source": "ABC15 Arizona",
+      "url": "https://www.abc15.com/news/local-news/arizona-medicaid-work-requirements-delayed-april-1-is-earliest-start-date"
+    }
+  ],
+  "major": [
+    {
+      "beat": "economy",
+      "title": "U.S. and China extend trade truce by six months, to July 10, 2027",
+      "summary": "The truce keeps tariff rates low between the two countries and eases export restrictions, including on China's rare earth products.",
+      "date": "2026-12-23",
+      "source": "PBS NewsHour (AP)",
+      "url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months"
+    },
+    {
+      "beat": "economy",
+      "title": "Core inflation hits a three-year high of 3.4% in the Fed's preferred gauge",
+      "summary": "Headline PCE inflation ran at 3.8% in November, above forecasts, adding pressure on the Federal Reserve.",
+      "date": "2026-12-23",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+    },
+    {
+      "beat": "us-world",
+      "title": "Trump signs five-year farm bill expanding ethanol use and delaying SNAP changes",
+      "summary": "The bill passed the Senate 88-9 and shores up support for farmers and food assistance.",
+      "date": "2026-12-23",
+      "source": "PBS NewsHour (AP)",
+      "url": "https://www.pbs.org/newshour/politics/watch-live-trump-expected-to-sign-farm-bill-at-mar-a-lago"
+    },
+    {
+      "beat": "us-world",
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
+      "summary": "The truce followed Russian strikes that killed at least 16 people; two more 48-hour truces are planned for New Year and Orthodox Christmas.",
+      "date": "2026-12-23",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go"
+    }
+  ]
+}
