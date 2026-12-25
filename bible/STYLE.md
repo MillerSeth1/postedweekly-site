@@ -16,6 +16,44 @@ https://postedweekly.com/bible/john-01-01-18.html. It is not part of "Through th
 Bible" and is listed on /bible/ under "Standalone studies". Do not delete it. Its
 data file carries "standalone": true.
 
+## Christian perspective only
+
+Seth asked on Dec 24, 2026 that the Bible studies be taught from Christian beliefs
+only ("It should be from Christian beliefs only."). Every study must follow this
+rule, and each study should be reviewed against it before it is published.
+
+- **Scripture is God's Word.** Treat Scripture as the inspired, authoritative Word of God.
+- **Interpret Scripture with Scripture.** Let the Bible explain the Bible, and quote
+  related passages in the KJV.
+- **Historic, orthodox Christian teaching.** Stay within it: the Trinity, the deity of
+  Christ, creation by God, sin and redemption through Christ's death and resurrection,
+  and salvation by grace through faith. Keep it non-denominational and do not take
+  sides on intramural debates, such as baptism mode or end-times charts. Where
+  Christians differ, present it gently as "Christians have understood this in more
+  than one way" and stick to faithful views.
+- **No secular or critical framing.** Never frame the text through secular or critical
+  scholarship. That means no documentary hypothesis, no "myth" or "legend" framing,
+  no authorship skepticism, no comparisons to ancient Near Eastern myths, and no
+  evolutionary reinterpretation. Do not hedge in a way a faithful Christian reader
+  would find off, for example by distancing the study from the traditional authorship
+  of a book.
+- **No other religions' views as teaching.** Never present other religions' views as teaching.
+- **Historical and language notes** are fine, such as Hebrew or Greek word meanings
+  and customs, when they serve the Christian reading.
+- **Creation, sexuality, and marriage.** Teach the traditional biblical view of
+  creation, sexuality and marriage. God created mankind male and female (Genesis 1:27).
+  Marriage is the lifelong covenant of one man and one woman (Genesis 2:24;
+  Matthew 19:4–6). Never affirm or present as acceptable same-sex marriage,
+  homosexual relationships, or transgender identity.
+- **Divorce.** Teach divorce the way Scripture does: God hates putting away
+  (Malachi 2:16), and marriage is meant to be lifelong. Quote Jesus's words in
+  Matthew 19:3–9 faithfully, including the exception He states, and do not invent
+  stricter or looser rules than the text gives.
+- **Tone on these topics.** Be gracious, reverent, and grounded in Scripture. Speak
+  the truth in love (Ephesians 4:15). Never mock, demean, or attack people, and never
+  use slurs. When a passage touches these topics, explain what the text teaches and
+  point to repentance, grace, and redemption in Christ.
+
 ## Content rules
 
 - **Translation.** Quote scripture only from the KJV, which is public domain in
@@ -33,9 +71,9 @@ data file carries "standalone": true.
   sermon, or study guide. Write it fresh from the passage itself.
 - **Leave out** politics, invented quotes, and invented historical claims.
   Historical or language notes (for example the Hebrew behind a phrase, or the
-  Greek *logos*) are fine when they are accurate. Where a phrase or passage can be
-  read more than one way, say so plainly rather than picking a side as if it were
-  certain.
+  Greek *logos*) are fine when they are accurate. Where Christians have read a phrase or passage in more than one faithful way, say
+  so gently (see "Christian perspective only" above) rather than picking a side as if
+  it were certain.
 - **No sales pitches or pricing** anywhere in the Bible section.
 - **Images.** No AI illustrations. A cover photo is optional. If one is used, it
   must be a real CC0 or public-domain photograph (Unsplash, Pexels, or Wikimedia
