@@ -54,7 +54,7 @@ SERIES_NAME = "Through the Bible"
 SERIES_BLURB = ("An in-depth Bible study from Posted Weekly, published twice a week on Sunday and Wednesday "
                 "mornings. Starting at Genesis 1, we work through every book of the Bible in order, from "
                 "Genesis to Revelation, reading the full text in the King James Version and then working "
-                "through it section by section, with cross-references, reflection questions, and a closing prayer.")
+                "through it section by section, with cross-references, personal reflection questions, and a closing prayer.")
 
 PAGE_CSS = """<style>
 .bible-standalone{padding-top:8px}
@@ -91,6 +91,65 @@ details.bible-passage-full .bible-passage-note{margin:8px 20px 0;padding:12px 0 
   details.bible-passage-full .bible-passage-note{margin-left:16px;margin-right:16px}
   .bible-sec-verses{padding:10px 14px 8px}
   .bible-sec-verses p.bible-verse{font-size:17px}
+}
+.bible-reflect{margin:40px 0 8px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 28px 22px;box-shadow:var(--shadow-sm)}
+.bible-reflect h2{font-family:var(--serif);font-weight:600;font-size:28px;margin:0 0 6px;letter-spacing:-.01em;color:var(--green-dark)}
+.bible-reflect h3{font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--terra);margin:0 0 10px}
+.bible-reflect-part{margin-top:22px}
+.bible-reflect ol,.bible-reflect ul{margin:0;padding-left:24px}
+.bible-reflect li{margin:0 0 12px;font-size:17px;line-height:1.6;padding-left:4px}
+.bible-heart li::marker{color:var(--terra);font-weight:700}
+.bible-practices{list-style:none;padding-left:0!important}
+.bible-practices li{position:relative;padding-left:30px}
+.bible-practices li::before{content:"";position:absolute;left:4px;top:.55em;width:11px;height:11px;border-radius:50%;border:2px solid var(--green);background:var(--green-soft)}
+.bible-memory{margin-top:24px;padding:18px 22px 14px;background:var(--green-soft);border-left:4px solid var(--green);border-radius:0 12px 12px 0}
+.bible-memory-text{margin:0;font-family:var(--serif);font-style:italic;font-size:21px;line-height:1.5;color:var(--green-dark)}
+.bible-memory-text p.bible-verse{margin:0 0 4px}
+.bible-memory-text .bible-vn{font-style:normal;font-family:var(--sans);font-size:12px;font-weight:700;color:var(--terra);padding-right:5px;vertical-align:super}
+.bible-memory-ref{margin:8px 0 0;font-family:var(--sans);font-size:14px;font-weight:600;color:var(--green)}
+.bible-memory-note{margin:8px 0 4px;font-size:15.5px;line-height:1.55;color:var(--ink,#1E2320)}
+.bible-group{margin-top:24px;padding-top:18px;border-top:1px solid var(--line)}
+.bible-group h3{color:var(--muted);font-size:12px}
+.bible-group li{font-size:15.5px;color:var(--muted);margin-bottom:8px}
+.bible-group li::marker{color:var(--muted)}
+@media (max-width:720px){
+  .bible-reflect{padding:22px 18px 18px}
+  .bible-reflect h2{font-size:25px}
+  .bible-memory{padding:16px 16px 12px}
+  .bible-memory-text{font-size:19px}
+}
+.bible-read-ahead{margin:24px 0 8px;border:1px solid var(--line);border-left:4px solid var(--terra);border-radius:0 14px 14px 0;padding:20px 26px 10px;background:var(--card)}
+.bible-read-ahead h2{font-family:var(--serif);font-weight:600;font-size:24px;margin:0 0 6px;letter-spacing:-.01em}
+.bible-read-ahead-note{margin:0 0 12px;color:#3C3F3C}
+.bible-read-list{list-style:none;margin:0;padding:0}
+.bible-read-list li{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;padding:9px 0;border-top:1px solid var(--line);font-size:17px}
+.bible-read-day{flex:0 0 190px;font-family:var(--sans);font-size:14px;font-weight:700;color:var(--green)}
+.bible-read-list a{font-family:var(--serif);font-size:19px;color:var(--green-dark);text-decoration:underline;text-underline-offset:3px}
+.bible-print-link{margin:22px 0 0}
+.bible-print-btn{display:inline-flex;align-items:center;min-height:46px;padding:10px 22px;border:2px solid var(--green);border-radius:999px;font-family:var(--sans);font-weight:700;font-size:15.5px;color:var(--green);text-decoration:none;background:var(--card)}
+.bible-print-btn:hover{background:var(--green-soft)}
+.bible-print-btn:focus-visible{outline:3px solid var(--ochre);outline-offset:2px}
+.bible-ask{margin:32px 0 8px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 26px 18px;box-shadow:var(--shadow-sm)}
+.bible-ask h2{font-family:var(--serif);font-weight:600;font-size:24px;margin:0 0 4px}
+.bible-ask-line{margin:0 0 14px;color:#3C3F3C}
+.bible-ask-label{display:block;font-family:var(--sans);font-size:14px;font-weight:600;margin:0 0 5px;color:var(--green-dark)}
+.bible-ask-label span{font-weight:400;color:var(--muted)}
+.bible-ask-input{display:block;width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:inherit}
+.bible-ask-input:focus{outline:3px solid var(--ochre);outline-offset:1px}
+.bible-ask-input[aria-invalid="true"]{border-color:var(--terra)}
+textarea.bible-ask-input{resize:vertical;min-height:96px}
+.bible-ask-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.bible-ask-btn{margin-top:14px;min-height:46px;padding:10px 24px;border:0;border-radius:999px;background:var(--green);color:#fff;font-family:var(--sans);font-weight:700;font-size:15.5px;cursor:pointer}
+.bible-ask-btn[disabled]{opacity:.7;cursor:default}
+.bible-ask-status{margin:10px 0 0;font-size:15px;min-height:1em}
+.bible-ask-status.is-ok{color:var(--green);font-weight:600}
+.bible-ask-status.is-error{color:var(--terra);font-weight:600}
+.bible-ask-note{margin:10px 0 0;font-size:14px;color:var(--muted)}
+.bible-ask-form.is-done textarea,.bible-ask-form.is-done input,.bible-ask-form.is-done .bible-ask-btn{opacity:.6}
+@media (max-width:720px){
+  .bible-read-ahead,.bible-ask{padding-left:18px;padding-right:18px}
+  .bible-read-day{flex-basis:100%}
+  .bible-ask-row{grid-template-columns:1fr}
 }
 </style>"""
 
@@ -237,6 +296,58 @@ def scripture_block(s):
   </details>"""
 
 
+def reflect_block(s):
+    """Personal application section: heart questions, practices, memory verse, small-group questions."""
+    r = s.get("reflect")
+    if not r:
+        raise SystemExit(f"{s['slug']}: missing reflect")
+    hq = r.get("heart_questions") or []
+    pr = r.get("practices") or []
+    gq = s.get("group_questions") or []
+    if not 4 <= len(hq) <= 5:
+        raise SystemExit(f"{s['slug']}: reflect.heart_questions must have 4 or 5 questions")
+    if not 2 <= len(pr) <= 3:
+        raise SystemExit(f"{s['slug']}: reflect.practices must have 2 or 3 practices")
+    if not 2 <= len(gq) <= 3:
+        raise SystemExit(f"{s['slug']}: group_questions must have 2 or 3 questions")
+    kv = s["key_verse"]
+    refs = kv["verses"]
+    heart = "\n".join(f"        <li>{E(q)}</li>" for q in hq)
+    practices = "\n".join(f"        <li>{E(q)}</li>" for q in pr)
+    group = "\n".join(f"        <li>{E(q)}</li>" for q in gq)
+    heading = r.get("heading") or "Reflect on Your Life"
+    encourage = r.get("memory_encouragement") or "Try to memorize this verse this week."
+    return f"""  <section class="bible-reflect" aria-labelledby="reflect-title">
+    <h2 id="reflect-title">{E(heading)}</h2>
+    <div class="bible-reflect-part">
+      <h3 id="heart-title">Look at your heart</h3>
+      <ol class="bible-heart" aria-labelledby="heart-title">
+{heart}
+      </ol>
+    </div>
+    <div class="bible-reflect-part">
+      <h3 id="practices-title">Live it this week</h3>
+      <ul class="bible-practices" aria-labelledby="practices-title">
+{practices}
+      </ul>
+    </div>
+    <div class="bible-memory" aria-labelledby="memory-title">
+      <h3 id="memory-title">Memory verse</h3>
+      <blockquote class="bible-memory-text">
+{verse_lines(s, refs, "        ")}
+      </blockquote>
+      <p class="bible-memory-ref">{E(kv["ref"])} (KJV)</p>
+      <p class="bible-memory-note">{E(encourage)}</p>
+    </div>
+    <div class="bible-group">
+      <h3 id="group-title">For small groups</h3>
+      <ol aria-labelledby="group-title">
+{group}
+      </ol>
+    </div>
+  </section>"""
+
+
 def section_verses(s, sec):
     sv = sec.get("verses")
     if not sv:
@@ -248,6 +359,230 @@ def section_verses(s, sec):
       <p class="bible-sec-ref">{E(ref)} <span class="bible-translation">(KJV)</span></p>
 {verse_lines(s, sv, "      ")}
     </blockquote>"""
+
+
+# ---------------------------------------------------------------- read-ahead plan
+DASHES = "\u2013-"
+
+
+def parse_ref(ref):
+    """'Genesis 2:4-25' -> ('Genesis', 2, 4, 2, 25); 'Genesis 1:1-2:3' -> ('Genesis', 1, 1, 2, 3)."""
+    import re
+    m = re.match(r"^\s*((?:[1-3]\s)?[A-Za-z ]+?)\s+(\d+):(\d+)(?:\s*[" + DASHES + r"]\s*(?:(\d+):)?(\d+))?\s*$", ref)
+    if not m:
+        return None
+    book, c1, v1, c2, v2 = m.groups()
+    c1, v1 = int(c1), int(v1)
+    if v2 is None:
+        return book, c1, v1, c1, v1
+    return book, c1, v1, int(c2) if c2 else c1, int(v2)
+
+
+def fmt_ref(book, c1, v1, c2, v2):
+    if (c1, v1) == (c2, v2):
+        return f"{book} {c1}:{v1}"
+    if c1 == c2:
+        return f"{book} {c1}:{v1}\u2013{v2}"
+    return f"{book} {c1}:{v1}\u2013{c2}:{v2}"
+
+
+def next_study_date(d):
+    """Series studies go up Sunday and Wednesday mornings. Return the next publish date after d."""
+    wd = d.weekday()  # Mon=0 ... Sun=6
+    if wd == 6:
+        return d + datetime.timedelta(days=3)
+    if wd == 2:
+        return d + datetime.timedelta(days=4)
+    ahead = [(6 - wd) % 7, (2 - wd) % 7]
+    ahead = [a for a in ahead if a] or [7]
+    return d + datetime.timedelta(days=min(ahead))
+
+
+def auto_split(ref, n):
+    """Split a passage into n roughly equal daily readings (same-chapter passages only)."""
+    pr = parse_ref(ref)
+    if not pr:
+        return None
+    book, c1, v1, c2, v2 = pr
+    if c1 != c2:
+        return None
+    total = v2 - v1 + 1
+    n = max(1, min(n, total))
+    out, start = [], v1
+    for i in range(n):
+        size = total // n + (1 if i < total % n else 0)
+        out.append(fmt_ref(book, c1, start, c1, start + size - 1))
+        start += size
+    return out
+
+
+def read_ahead_plan(s):
+    """Return {'passage', 'days': [{'label', 'ref', 'url'}]} or None.
+
+    Uses the study's own read_ahead field when present. Otherwise works it out:
+    the next passage comes from the study's next field, and the number of days is
+    the number of days from this study's date through the next Sunday/Wednesday
+    publish date (Sun->Wed = 3, Wed->Sun = 4).
+    """
+    ra = s.get("read_ahead") or {}
+    passage = ra.get("passage") or (s.get("next") or {}).get("passage")
+    if not passage:
+        return None
+    d0 = datetime.date.fromisoformat(s["date"])
+    if ra.get("next_study_date"):
+        dn = datetime.date.fromisoformat(ra["next_study_date"])
+    elif not is_standalone(s):
+        dn = next_study_date(d0)
+    else:
+        dn = None
+    days = ra.get("days")
+    if days:
+        out = []
+        for i, day in enumerate(days):
+            if day.get("date"):
+                dd = datetime.date.fromisoformat(day["date"])
+                label_ = dd.strftime("%A, %B ") + str(dd.day)
+            elif day.get("label"):
+                label_ = day["label"]
+            elif dn:
+                dd = d0 + datetime.timedelta(days=i + 1)
+                label_ = dd.strftime("%A, %B ") + str(dd.day)
+            else:
+                label_ = f"Day {i + 1}"
+            out.append({"label": label_, "ref": day["ref"]})
+    else:
+        n = (dn - d0).days if dn else 3
+        refs = auto_split(passage, n)
+        if not refs:
+            refs = [passage]
+        out = []
+        for i, r in enumerate(refs):
+            if dn:
+                dd = d0 + datetime.timedelta(days=i + 1)
+                label_ = dd.strftime("%A, %B ") + str(dd.day)
+            else:
+                label_ = f"Day {i + 1}"
+            out.append({"label": label_, "ref": r})
+    for day in out:
+        day["url"] = kjv_reader_url(day["ref"])
+    return {"passage": passage, "days": out, "next_date": dn}
+
+
+def kjv_reader_url(ref):
+    from urllib.parse import quote
+    return "https://www.biblegateway.com/passage/?search=" + quote(ref.replace("\u2013", "-")) + "&version=KJV"
+
+
+def read_ahead_block(s):
+    plan = read_ahead_plan(s)
+    if not plan:
+        return ""
+    items = "\n".join(
+        f'      <li><span class="bible-read-day">{E(d["label"])}</span> <a href="{E(d["url"])}" rel="noopener">{E(d["ref"])}</a></li>'
+        for d in plan["days"])
+    when = ""
+    if plan["next_date"] and not is_standalone(s):
+        dn = plan["next_date"]
+        when = f" before the next study on {dn.strftime('%A')}, {dn.strftime('%B')} {dn.day}"
+    return f"""  <section class="bible-read-ahead" aria-labelledby="read-ahead-title">
+    <h2 id="read-ahead-title">Read ahead before the next study</h2>
+    <p class="bible-read-ahead-note">Our next study is {E(plan["passage"])}. Read it a little at a time{when}, in the King James Version.</p>
+    <ol class="bible-read-list">
+{items}
+    </ol>
+  </section>"""
+
+
+# ---------------------------------------------------------------- question form
+QUESTION_SCRIPT = """<script>
+(function(){
+  var ENDPOINT="https://formsubmit.co/ajax/74b4c137e1f6a2fa906029097512ca05";
+  var forms=[].slice.call(document.querySelectorAll(".bible-ask-form"));
+  var EMAIL_RE=/^[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}$/;
+  var OK="Thank you for your question. We read every one.";
+  forms.forEach(function(form){
+    var q=form.querySelector("textarea[name='question']");
+    var email=form.querySelector("input[name='email']");
+    var name=form.querySelector("input[name='first_name']");
+    var btn=form.querySelector(".bible-ask-btn");
+    var status=form.querySelector(".bible-ask-status");
+    var honey=form.querySelector("input[name='_honey']");
+    function setStatus(msg, kind){ status.textContent=msg; status.className="bible-ask-status"+(kind?" is-"+kind:""); }
+    q.addEventListener("input", function(){ q.removeAttribute("aria-invalid"); if(status.classList.contains("is-error")) setStatus(""); });
+    form.addEventListener("submit", function(ev){
+      ev.preventDefault();
+      var question=(q.value||"").trim();
+      var em=(email.value||"").trim();
+      if(!question){ q.setAttribute("aria-invalid","true"); setStatus("Please write your question before sending.","error"); q.focus(); return; }
+      if(em && (!EMAIL_RE.test(em) || em.length>254)){ email.setAttribute("aria-invalid","true"); setStatus("Please check the email address, or leave it blank.","error"); email.focus(); return; }
+      if(honey && honey.value){ setStatus(OK,"ok"); form.classList.add("is-done"); return; }
+      btn.disabled=true;
+      var label=btn.textContent; btn.textContent="Sending\u2026";
+      setStatus("");
+      var ctrl=window.AbortController?new AbortController():null;
+      var timer=ctrl?setTimeout(function(){ ctrl.abort(); },120000):null;
+      fetch(ENDPOINT,{
+        method:"POST",
+        headers:{"Content-Type":"application/json","Accept":"application/json"},
+        body:JSON.stringify({
+          question:question,
+          first_name:(name.value||"").trim(),
+          email:em,
+          study:form.getAttribute("data-study")||"",
+          _subject:"Bible study question",
+          _template:"table",
+          _captcha:"false",
+          _honey:honey?honey.value:"",
+          page:location.href
+        }),
+        signal:ctrl?ctrl.signal:undefined
+      }).then(function(r){
+        return r.json().catch(function(){ return {}; }).then(function(j){
+          if(r.ok && String(j.success)==="true") return true;
+          throw new Error("submit failed "+r.status);
+        });
+      }).then(function(){
+        if(timer) clearTimeout(timer);
+        setStatus(OK,"ok"); form.classList.add("is-done");
+      }).catch(function(){
+        if(timer) clearTimeout(timer);
+        btn.disabled=false; btn.textContent=label;
+        setStatus("Sorry, your question could not be sent. Please try again in a moment.","error");
+      });
+    });
+  });
+})();
+</script>"""
+
+
+def question_box(study_slug, uid):
+    return f"""  <section class="bible-ask" aria-labelledby="{uid}-ask-title">
+    <h2 id="{uid}-ask-title">Send a question</h2>
+    <p class="bible-ask-line">Have a question about the Bible or this study? Send it to us.</p>
+    <form class="bible-ask-form" data-study="{E(study_slug)}" action="{SIGNUP_ENDPOINT}" method="post" novalidate>
+      <label class="bible-ask-label" for="{uid}-ask-question">Your question</label>
+      <textarea class="bible-ask-input" id="{uid}-ask-question" name="question" rows="4" maxlength="3000" required></textarea>
+      <div class="bible-ask-row">
+        <div>
+          <label class="bible-ask-label" for="{uid}-ask-name">First name <span>(optional)</span></label>
+          <input class="bible-ask-input" type="text" id="{uid}-ask-name" name="first_name" autocomplete="given-name" maxlength="80">
+        </div>
+        <div>
+          <label class="bible-ask-label" for="{uid}-ask-email">Email <span>(optional, if you'd like a reply)</span></label>
+          <input class="bible-ask-input" type="email" id="{uid}-ask-email" name="email" autocomplete="email" inputmode="email" maxlength="254">
+        </div>
+      </div>
+      <div class="brief-signup-hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+      <button class="bible-ask-btn" type="submit">Send question</button>
+      <p class="bible-ask-status" role="status" aria-live="polite"></p>
+      <noscript><p class="bible-ask-status">Please turn on JavaScript to send a question.</p></noscript>
+    </form>
+    <p class="bible-ask-note">Good questions may be answered in a future study, without using your name.</p>
+  </section>"""
+
+
+def print_button(s):
+    return f"""  <p class="bible-print-link"><a class="bible-print-btn" href="/bible/{s['slug']}-guide.html">Print the study guide</a></p>"""
 
 
 def render_study(s, studies):
@@ -275,7 +610,6 @@ def render_study(s, studies):
     xrefs = "\n".join(
         f'      <li><span class="bible-xref-ref">{E(x["ref"])}</span> <q>{E(x["text"])}</q></li>'
         for x in s["cross_references"])
-    qs = "\n".join(f"      <li>{E(q)}</li>" for q in s["questions"])
 
     series, standalone = split(studies)
     ordered = standalone if is_standalone(s) else series
@@ -324,13 +658,7 @@ def render_study(s, studies):
     <h2>{E(s['today']['heading'])}</h2>
 {paras(s['today']['paragraphs'])}
   </div>
-  <section class="bible-questions" aria-labelledby="questions-title">
-    <h2 id="questions-title">Reflection and discussion questions</h2>
-    <p class="bible-questions-note">For personal reflection or a small group.</p>
-    <ol>
-{qs}
-    </ol>
-  </section>
+{reflect_block(s)}
   <section class="bible-prayer" aria-labelledby="prayer-title">
     <h2 id="prayer-title">Closing prayer</h2>
     <p>{E(s['prayer'])}</p>
@@ -340,13 +668,17 @@ def render_study(s, studies):
     <p class="bible-next-passage">{next_word}: {E(s['next']['passage'])}</p>
     <p>{E(s['next']['note'])}</p>
   </aside>
+{read_ahead_block(s)}
+{print_button(s)}
   <nav class="bible-study-nav" aria-label="Bible study navigation">
 {chr(10).join(nav_links)}
   </nav>
+{question_box(s['slug'], "bible-study")}
 {signup_box(compact=True, default="bible", uid="bible-study")}
 </article>
 </main>
 {FOOTER}
+{QUESTION_SCRIPT}
 {SIGNUP_SCRIPT}
 </body>
 </html>
@@ -430,15 +762,156 @@ def render_index(studies):
 {past_html}
     </div>
   </section>
-{standalone_html}{signup_box(default="bible", uid="bible")}
+{standalone_html}{question_box("bible-index", "bible")}
+{signup_box(default="bible", uid="bible")}
 </div>
 </main>
 {FOOTER}
 {SIGNUP_SCRIPT}
+{QUESTION_SCRIPT}
 </body>
 </html>
 """
     return with_css(page)
+
+
+GUIDE_CSS = """
+@page{size:letter;margin:0.45in}
+*{box-sizing:border-box}
+body{margin:0;background:#F3EFE7;color:#1E2320;font-family:'Plus Jakarta Sans',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.45}
+.guide{max-width:8in;margin:24px auto;background:#fff;padding:0.55in 0.6in;border:1px solid #E3DDD2}
+.toolbar{max-width:8in;margin:16px auto 0;display:flex;gap:12px;align-items:center;justify-content:space-between;font-size:14px}
+.toolbar a{color:#1F5143}
+.toolbar button{min-height:42px;padding:8px 20px;border:0;border-radius:999px;background:#1F5143;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.g-label{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#1F5143;margin:0}
+h1{font-family:'Newsreader',Georgia,serif;font-weight:600;font-size:25px;line-height:1.15;margin:4px 0 2px;color:#163B30}
+.g-ref{margin:0 0 10px;color:#5E6661;font-size:13.5px}
+h2{font-family:'Plus Jakarta Sans',sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#B8613F;margin:9px 0 4px}
+.g-key{background:#E7EFEA;border-left:3px solid #1F5143;padding:7px 12px 6px;margin:0 0 8px}
+.g-key p{margin:0;font-family:'Newsreader',Georgia,serif;font-style:italic;font-size:16px;line-height:1.4;color:#163B30}
+.g-key .g-kref{font-family:'Plus Jakarta Sans',sans-serif;font-style:normal;font-size:12px;font-weight:600;color:#1F5143;margin-top:2px}
+.g-passage{columns:2;column-gap:22px;font-family:'Newsreader',Georgia,serif;font-size:11.6px;line-height:1.32;text-align:left}
+.g-passage p{margin:0 0 2px;break-inside:avoid}
+.g-passage .ch{font-family:'Plus Jakarta Sans',sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#1F5143;margin:4px 0 2px}
+sup{font-size:8.5px;font-weight:700;color:#B8613F;padding-right:3px;font-family:'Plus Jakarta Sans',sans-serif;font-style:normal}
+ol,ul{margin:0;padding-left:20px}
+li{margin:0 0 3px}
+.g-two{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+.g-practices{list-style:none;padding-left:0}
+.g-practices li{padding-left:16px;position:relative}
+.g-practices li::before{content:"";position:absolute;left:0;top:.42em;width:8px;height:8px;border:1.5px solid #1F5143;border-radius:50%}
+.g-small{font-size:13.5px}
+.g-prayer{font-family:'Newsreader',Georgia,serif;font-style:italic;font-size:15px;margin:0}
+.g-notes .line{border-bottom:1px solid #CFC8BA;height:21px}
+.g-read{font-size:13px;margin:0}
+.g-foot{margin-top:12px;padding-top:6px;border-top:1px solid #E3DDD2;font-size:11.5px;color:#5E6661;display:flex;justify-content:space-between;gap:10px}
+@media print{
+  body{background:#fff;font-size:10.5pt}
+  .guide{max-width:none;margin:0;padding:0;border:0}
+  .toolbar{display:none!important}
+  a{color:inherit;text-decoration:none}
+}
+@media (max-width:640px){
+  .guide{margin:0;padding:22px 18px;border:0}
+  .g-passage{columns:1}
+  .g-two{grid-template-columns:1fr}
+}
+"""
+
+
+def render_guide(s):
+    r = s["reflect"]
+    kv = s["key_verse"]
+    chapters = {v.get("chapter", 1) for v in s["verses"]}
+    multi = len(chapters) > 1
+    passage = []
+    current = None
+    for v in s["verses"]:
+        ch = v.get("chapter", 1)
+        if multi and ch != current:
+            passage.append(f'      <p class="ch">Chapter {ch}</p>')
+            current = ch
+        num = f'{ch}:{int(v["n"])}' if multi else f'{int(v["n"])}'
+        passage.append(f'      <p><sup>{num}</sup>{E(v["text"])}</p>')
+    key = "\n".join(
+        f'    <p><sup>{vnum(s, ch, n)}</sup>{E(text)}</p>' for ch, n, text in lookup(s, kv["verses"]))
+    heart = "\n".join(f"      <li>{E(q)}</li>" for q in r["heart_questions"])
+    group = "\n".join(f"      <li>{E(q)}</li>" for q in s["group_questions"])
+    practices = "\n".join(f"      <li>{E(q)}</li>" for q in r["practices"])
+    plan = read_ahead_plan(s)
+    read = ""
+    if plan:
+        read = ('  <h2>Read ahead before the next study</h2>\n  <p class="g-read">'
+                + " &middot; ".join(f'{E(d["label"])}: {E(d["ref"])}' for d in plan["days"]) + "</p>\n")
+    notes = "\n".join('    <div class="line"></div>' for _ in range(4))
+    title = f"Study Guide: {s['title']}"
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{E(title)}</title>
+<meta name="description" content="{E('Printable study guide for ' + s['passage'] + ' (KJV), with the key verse, passage, reflection questions, practices, and prayer.')}">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{BASE}/bible/{s['slug']}.html">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<style>{GUIDE_CSS}</style>
+</head>
+<body class="guide-page">
+<div class="toolbar">
+  <a href="/bible/{s['slug']}.html">&larr; Back to the study</a>
+  <button type="button" onclick="window.print()">Print</button>
+</div>
+<main class="guide">
+  <p class="g-label">Posted Weekly Bible Study &middot; {E(label(s))} &middot; Study guide</p>
+  <h1>{E(s['title'])}</h1>
+  <p class="g-ref">{E(s['passage'])} &middot; King James Version &middot; {long_date(s['date'])}</p>
+  <h2>Key verse{"s" if len(kv["verses"]) > 1 else ""}</h2>
+  <div class="g-key">
+{key}
+    <p class="g-kref">{E(kv["ref"])} (KJV)</p>
+  </div>
+  <h2>The passage: {E(s['passage'])} (KJV)</h2>
+  <div class="g-passage">
+{chr(10).join(passage)}
+  </div>
+  <h2>Look at your heart</h2>
+  <ol>
+{heart}
+  </ol>
+  <div class="g-two">
+    <div>
+      <h2>Live it this week</h2>
+      <ul class="g-practices">
+{practices}
+      </ul>
+    </div>
+    <div>
+      <h2>For small groups</h2>
+      <ol class="g-small">
+{group}
+      </ol>
+    </div>
+  </div>
+  <h2>Memory verse</h2>
+  <div class="g-key">
+{key}
+    <p class="g-kref">{E(kv["ref"])} (KJV)</p>
+  </div>
+  <h2>Prayer</h2>
+  <p class="g-prayer">{E(s['prayer'])}</p>
+{read}  <h2>Notes</h2>
+  <div class="g-notes">
+{notes}
+  </div>
+  <p class="g-foot"><span>postedweekly.com/bible</span><span>Scripture quotations are from the King James Version (public domain).</span></p>
+</main>
+</body>
+</html>
+"""
 
 
 def load_all():
@@ -468,6 +941,9 @@ def build(targets):
         with open(os.path.join(HERE, f"{slug}.html"), "w", encoding="utf-8") as f:
             f.write(render_study(by_slug[slug], plain))
         print(f"built bible/{slug}.html")
+        with open(os.path.join(HERE, f"{slug}-guide.html"), "w", encoding="utf-8") as f:
+            f.write(render_guide(by_slug[slug]))
+        print(f"built bible/{slug}-guide.html")
     with open(os.path.join(HERE, "index.html"), "w", encoding="utf-8") as f:
         f.write(render_index(plain))
     series, standalone = split(studies)

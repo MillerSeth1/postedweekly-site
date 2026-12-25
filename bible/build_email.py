@@ -12,8 +12,10 @@ Prints  a JSON summary with the subject line and output paths.
 """
 import html
 import json
+import datetime
 import os
 import sys
+from urllib.parse import quote
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data")
@@ -81,15 +83,84 @@ def key_verse_html(s):
             <p style="margin:6px 0 0 0;font-family:{SANS};font-size:14px;line-height:20px;font-weight:600;color:{GREEN};">{E(ref)} (KJV)</p>"""
 
 
+def read_ahead(s):
+    """Daily read-ahead plan for the next passage: list of (label, ref, url)."""
+    ra = s.get("read_ahead") or {}
+    passage = ra.get("passage") or (s.get("next") or {}).get("passage")
+    if not passage:
+        return None, []
+    d0 = datetime.date.fromisoformat(s["date"])
+    out = []
+    for i, day in enumerate(ra.get("days") or [{"ref": passage}]):
+        if day.get("date"):
+            dd = datetime.date.fromisoformat(day["date"])
+            lab = f"{dd.strftime('%A, %B')} {dd.day}"
+        elif day.get("label"):
+            lab = day["label"]
+        else:
+            lab = f"Day {i + 1}"
+        url = "https://www.biblegateway.com/passage/?search=" + quote(day["ref"].replace("\u2013", "-")) + "&version=KJV"
+        out.append((lab, day["ref"], url))
+    return passage, out
+
+
+def h2(text):
+    return f'<h2 style="margin:0 0 8px 0;font-family:{SERIF};font-size:22px;line-height:28px;font-weight:600;color:{GREEN_DARK};">{text}</h2>'
+
+
+def reflect_html(s):
+    r = s["reflect"]
+    li = 'margin:0 0 10px 0;font-family:%s;font-size:15.5px;line-height:24px;color:%s;' % (SANS, INK)
+    heart = "\n".join(f'              <li style="{li}">{E(q)}</li>' for q in r["heart_questions"])
+    practices = "\n".join(f'              <li style="{li}">{E(q)}</li>' for q in r["practices"])
+    ref, vs = key_verse(s)
+    mem = "\n            ".join(
+        f'<p style="margin:0 0 6px 0;font-family:{SERIF};font-style:italic;font-size:19px;line-height:29px;color:{GREEN_DARK};"><sup style="font-family:{SANS};font-style:normal;font-size:11px;font-weight:700;color:{TERRA};padding-right:5px;">{num}</sup>{E(text)}</p>'
+        for num, text in vs)
+    encourage = r.get("memory_encouragement") or "Try to memorize this verse this week."
+    passage, days = read_ahead(s)
+    read = ""
+    if days:
+        items = "\n".join(
+            f'              <li style="{li}"><strong style="color:{GREEN};">{E(lab)}:</strong> <a href="{E(url)}" style="color:{GREEN_DARK};">{E(rf)}</a></li>'
+            for lab, rf, url in days)
+        read = f"""
+            <div style="margin:22px 0 0 0;">
+            {h2("Read ahead before the next study")}
+            <p style="margin:0 0 8px 0;font-family:{SANS};font-size:14px;line-height:21px;color:{MUTED};">Our next study is {E(passage)}. Each reference opens the King James Version.</p>
+            <ul style="margin:0;padding:0 0 0 20px;">
+{items}
+            </ul>
+            </div>"""
+    return f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#FFFFFF;border:1px solid {LINE};">
+          <tr><td style="padding:20px 22px 18px 22px;">
+            {h2(E(r.get("heading") or "Reflect on Your Life"))}
+            <h3 style="margin:14px 0 8px 0;font-family:{SANS};font-size:13px;line-height:18px;letter-spacing:1.2px;text-transform:uppercase;color:{TERRA};font-weight:700;">Look at your heart</h3>
+            <ol style="margin:0;padding:0 0 0 22px;">
+{heart}
+            </ol>
+            <h3 style="margin:16px 0 8px 0;font-family:{SANS};font-size:13px;line-height:18px;letter-spacing:1.2px;text-transform:uppercase;color:{TERRA};font-weight:700;">Live it this week</h3>
+            <ul style="margin:0;padding:0 0 0 22px;">
+{practices}
+            </ul>
+            <h3 style="margin:16px 0 8px 0;font-family:{SANS};font-size:13px;line-height:18px;letter-spacing:1.2px;text-transform:uppercase;color:{TERRA};font-weight:700;">Memory verse</h3>
+            <div style="background-color:{GREEN_SOFT};border-left:4px solid {GREEN};padding:14px 18px 12px 18px;">
+            {mem}
+            <p style="margin:6px 0 0 0;font-family:{SANS};font-size:14px;line-height:20px;font-weight:600;color:{GREEN};">{E(ref)} (KJV)</p>
+            </div>
+            <p style="margin:8px 0 0 0;font-family:{SANS};font-size:14.5px;line-height:22px;color:{INK};">{E(encourage)}</p>
+            <h3 style="margin:18px 0 8px 0;font-family:{SANS};font-size:13px;line-height:18px;letter-spacing:1.2px;text-transform:uppercase;color:{TERRA};font-weight:700;">Prayer</h3>
+            <p style="margin:0;font-family:{SERIF};font-style:italic;font-size:17.5px;line-height:27px;color:{INK};">{E(s["prayer"])}</p>{read}
+          </td></tr>
+        </table>"""
+
+
 def render_html(s):
     url = f"{BASE}/bible/{s['slug']}.html"
     subject = subject_for(s)
     intro = "\n".join(
         f'            <p style="margin:0 0 16px 0;font-family:{SANS};font-size:16px;line-height:26px;color:{INK};">{E(p)}</p>'
         for p in excerpt(s))
-    qs = "\n".join(
-        f'              <li style="margin:0 0 10px 0;font-family:{SANS};font-size:15.5px;line-height:24px;color:{INK};">{E(q)}</li>'
-        for q in s["questions"])
     return f"""<!DOCTYPE html>
 <html lang="en" xmlns="http://www.w3.org/1999/xhtml">
 <head>
@@ -127,21 +198,17 @@ def render_html(s):
 {intro}
       </td></tr>
       <tr><td align="center" style="padding:8px 32px 28px 32px;">
-        {button(url, "Read the full study and passage")}
+        {button(url, "Read the full study")}
       </td></tr>
       <tr><td style="padding:0 32px 28px 32px;">
         <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#FFFFFF;border:1px solid {LINE};">
           <tr><td style="padding:20px 22px 10px 22px;">
-            <h2 style="margin:0 0 4px 0;font-family:{SERIF};font-size:22px;line-height:28px;font-weight:600;color:{GREEN_DARK};">Reflection and discussion questions</h2>
-            <p style="margin:0 0 12px 0;font-family:{SANS};font-size:13px;line-height:19px;color:{MUTED};">For personal reflection or a small group.</p>
-            <ol style="margin:0;padding:0 0 0 22px;">
-{qs}
-            </ol>
+            {reflect_html(s)}
           </td></tr>
         </table>
       </td></tr>
       <tr><td align="center" style="padding:0 32px 30px 32px;">
-        {button(url, "Read the full study and passage")}
+        {button(url, "Read the full study")}
       </td></tr>
       <tr><td style="padding:20px 32px 24px 32px;background-color:{GREEN_SOFT};border-top:1px solid {LINE};font-family:{SANS};font-size:12.5px;line-height:19px;color:{MUTED};">
         {E(FOOT_NOTE)}<br>
@@ -167,10 +234,23 @@ def render_text(s):
     out += ["", s["intro"]["heading"].upper(), ""]
     for p in excerpt(s):
         out += [p, ""]
-    out += [f"Read the full study and passage: {url}", "", "REFLECTION AND DISCUSSION QUESTIONS", ""]
-    for i, q in enumerate(s["questions"], 1):
+    r = s["reflect"]
+    out += [f"Read the full study: {url}", "", (r.get("heading") or "Reflect on Your Life").upper(), "", "LOOK AT YOUR HEART", ""]
+    for i, q in enumerate(r["heart_questions"], 1):
         out.append(f"{i}. {q}")
-    out += ["", f"Read the full study and passage: {url}", "", "--", FOOT_NOTE, ADDRESS, ""]
+    out += ["", "LIVE IT THIS WEEK", ""]
+    for q in r["practices"]:
+        out.append(f"- {q}")
+    out += ["", "MEMORY VERSE", ""]
+    for num, text in vs:
+        out.append(f"{num} {text}")
+    out += [f"({ref}, KJV)", r.get("memory_encouragement") or "Try to memorize this verse this week.", "", "PRAYER", "", s["prayer"]]
+    passage, days = read_ahead(s)
+    if days:
+        out += ["", f"READ AHEAD BEFORE THE NEXT STUDY ({passage})", ""]
+        for lab, rf, link in days:
+            out.append(f"{lab}: {rf} ({link})")
+    out += ["", f"Read the full study: {url}", "", "--", FOOT_NOTE, ADDRESS, ""]
     return "\n".join(out)
 
 

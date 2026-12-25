@@ -61,6 +61,65 @@ details.bible-passage-full .bible-passage-note{margin:8px 20px 0;padding:12px 0 
   .bible-sec-verses{padding:10px 14px 8px}
   .bible-sec-verses p.bible-verse{font-size:17px}
 }
+.bible-reflect{margin:40px 0 8px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 28px 22px;box-shadow:var(--shadow-sm)}
+.bible-reflect h2{font-family:var(--serif);font-weight:600;font-size:28px;margin:0 0 6px;letter-spacing:-.01em;color:var(--green-dark)}
+.bible-reflect h3{font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--terra);margin:0 0 10px}
+.bible-reflect-part{margin-top:22px}
+.bible-reflect ol,.bible-reflect ul{margin:0;padding-left:24px}
+.bible-reflect li{margin:0 0 12px;font-size:17px;line-height:1.6;padding-left:4px}
+.bible-heart li::marker{color:var(--terra);font-weight:700}
+.bible-practices{list-style:none;padding-left:0!important}
+.bible-practices li{position:relative;padding-left:30px}
+.bible-practices li::before{content:"";position:absolute;left:4px;top:.55em;width:11px;height:11px;border-radius:50%;border:2px solid var(--green);background:var(--green-soft)}
+.bible-memory{margin-top:24px;padding:18px 22px 14px;background:var(--green-soft);border-left:4px solid var(--green);border-radius:0 12px 12px 0}
+.bible-memory-text{margin:0;font-family:var(--serif);font-style:italic;font-size:21px;line-height:1.5;color:var(--green-dark)}
+.bible-memory-text p.bible-verse{margin:0 0 4px}
+.bible-memory-text .bible-vn{font-style:normal;font-family:var(--sans);font-size:12px;font-weight:700;color:var(--terra);padding-right:5px;vertical-align:super}
+.bible-memory-ref{margin:8px 0 0;font-family:var(--sans);font-size:14px;font-weight:600;color:var(--green)}
+.bible-memory-note{margin:8px 0 4px;font-size:15.5px;line-height:1.55;color:var(--ink,#1E2320)}
+.bible-group{margin-top:24px;padding-top:18px;border-top:1px solid var(--line)}
+.bible-group h3{color:var(--muted);font-size:12px}
+.bible-group li{font-size:15.5px;color:var(--muted);margin-bottom:8px}
+.bible-group li::marker{color:var(--muted)}
+@media (max-width:720px){
+  .bible-reflect{padding:22px 18px 18px}
+  .bible-reflect h2{font-size:25px}
+  .bible-memory{padding:16px 16px 12px}
+  .bible-memory-text{font-size:19px}
+}
+.bible-read-ahead{margin:24px 0 8px;border:1px solid var(--line);border-left:4px solid var(--terra);border-radius:0 14px 14px 0;padding:20px 26px 10px;background:var(--card)}
+.bible-read-ahead h2{font-family:var(--serif);font-weight:600;font-size:24px;margin:0 0 6px;letter-spacing:-.01em}
+.bible-read-ahead-note{margin:0 0 12px;color:#3C3F3C}
+.bible-read-list{list-style:none;margin:0;padding:0}
+.bible-read-list li{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;padding:9px 0;border-top:1px solid var(--line);font-size:17px}
+.bible-read-day{flex:0 0 190px;font-family:var(--sans);font-size:14px;font-weight:700;color:var(--green)}
+.bible-read-list a{font-family:var(--serif);font-size:19px;color:var(--green-dark);text-decoration:underline;text-underline-offset:3px}
+.bible-print-link{margin:22px 0 0}
+.bible-print-btn{display:inline-flex;align-items:center;min-height:46px;padding:10px 22px;border:2px solid var(--green);border-radius:999px;font-family:var(--sans);font-weight:700;font-size:15.5px;color:var(--green);text-decoration:none;background:var(--card)}
+.bible-print-btn:hover{background:var(--green-soft)}
+.bible-print-btn:focus-visible{outline:3px solid var(--ochre);outline-offset:2px}
+.bible-ask{margin:32px 0 8px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 26px 18px;box-shadow:var(--shadow-sm)}
+.bible-ask h2{font-family:var(--serif);font-weight:600;font-size:24px;margin:0 0 4px}
+.bible-ask-line{margin:0 0 14px;color:#3C3F3C}
+.bible-ask-label{display:block;font-family:var(--sans);font-size:14px;font-weight:600;margin:0 0 5px;color:var(--green-dark)}
+.bible-ask-label span{font-weight:400;color:var(--muted)}
+.bible-ask-input{display:block;width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:inherit}
+.bible-ask-input:focus{outline:3px solid var(--ochre);outline-offset:1px}
+.bible-ask-input[aria-invalid="true"]{border-color:var(--terra)}
+textarea.bible-ask-input{resize:vertical;min-height:96px}
+.bible-ask-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.bible-ask-btn{margin-top:14px;min-height:46px;padding:10px 24px;border:0;border-radius:999px;background:var(--green);color:#fff;font-family:var(--sans);font-weight:700;font-size:15.5px;cursor:pointer}
+.bible-ask-btn[disabled]{opacity:.7;cursor:default}
+.bible-ask-status{margin:10px 0 0;font-size:15px;min-height:1em}
+.bible-ask-status.is-ok{color:var(--green);font-weight:600}
+.bible-ask-status.is-error{color:var(--terra);font-weight:600}
+.bible-ask-note{margin:10px 0 0;font-size:14px;color:var(--muted)}
+.bible-ask-form.is-done textarea,.bible-ask-form.is-done input,.bible-ask-form.is-done .bible-ask-btn{opacity:.6}
+@media (max-width:720px){
+  .bible-read-ahead,.bible-ask{padding-left:18px;padding-right:18px}
+  .bible-read-day{flex-basis:100%}
+  .bible-ask-row{grid-template-columns:1fr}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -266,30 +325,88 @@ details.bible-passage-full .bible-passage-note{margin:8px 20px 0;padding:12px 0 
     <p>This passage also tells us who we are. Every person is made in the image of God. That gives dignity to every human life, whatever a person&#x27;s age, abilities, or background, and it calls us to treat others with honor. It also gives us a purpose: to live as God&#x27;s representatives, caring for his world and reflecting his goodness.</p>
     <p>Finally, the seventh day reminds us that life is not only work. God finished his work and rested, and he blessed that rest. In a busy world, setting aside time to rest, to worship, and to thank God for his gifts is a way of trusting him rather than ourselves.</p>
   </div>
-  <section class="bible-questions" aria-labelledby="questions-title">
-    <h2 id="questions-title">Reflection and discussion questions</h2>
-    <p class="bible-questions-note">For personal reflection or a small group.</p>
-    <ol>
-      <li>What does Genesis 1:1 tell us about God before it tells us anything about the world?</li>
-      <li>God creates by speaking: &quot;And God said... and it was so.&quot; What does this show us about God&#x27;s power?</li>
-      <li>The passage repeats &quot;and God saw that it was good.&quot; Why is it important that God calls his creation good?</li>
-      <li>What does it mean to be made &quot;in the image of God&quot;? How should that shape the way we see ourselves and other people?</li>
-      <li>God gave mankind &quot;dominion&quot; over the earth. What does it look like to care for God&#x27;s creation as a steward under him?</li>
-      <li>Why do you think God blessed and sanctified the seventh day? How can you make room for rest and worship in your own week?</li>
-    </ol>
+  <section class="bible-reflect" aria-labelledby="reflect-title">
+    <h2 id="reflect-title">Reflect on Your Life</h2>
+    <div class="bible-reflect-part">
+      <h3 id="heart-title">Look at your heart</h3>
+      <ol class="bible-heart" aria-labelledby="heart-title">
+        <li>When you look at the world around you, do you see it as the work of God, who made &quot;the heaven and the earth&quot;? How does that change the way you live in it?</li>
+        <li>Where in your life are you trying to bring order without inviting God in, the One whose Spirit &quot;moved upon the face of the waters&quot;?</li>
+        <li>God looked at what he had made and saw that it was good. Where do you find it hard to receive yourself, or someone else, as made in God&#x27;s image and worthy of honor?</li>
+        <li>God created mankind male and female, and he called his creation very good. Are you receiving your life, body, and relationships as gifts from your Maker, and bringing anything you struggle with to him honestly, trusting his grace?</li>
+        <li>God finished his work and rested. Where has busyness crowded out rest, worship, and thankfulness in your week, and what would it look like to trust him with it?</li>
+      </ol>
+    </div>
+    <div class="bible-reflect-part">
+      <h3 id="practices-title">Live it this week</h3>
+      <ul class="bible-practices" aria-labelledby="practices-title">
+        <li>Each morning this week, thank God for one part of his creation, such as the sunrise, a tree, or a person you love, and praise him as its Maker.</li>
+        <li>Set aside time on the Lord&#x27;s Day to rest from your work, worship God with his people if you can, and thank him for his gifts.</li>
+        <li>Read Genesis 2:4–25 before the next study, and notice how the LORD God forms the man and the woman and brings them together.</li>
+      </ul>
+    </div>
+    <div class="bible-memory" aria-labelledby="memory-title">
+      <h3 id="memory-title">Memory verse</h3>
+      <blockquote class="bible-memory-text">
+        <p class="bible-verse"><sup class="bible-vn">1:1</sup>In the beginning God created the heaven and the earth.</p>
+      </blockquote>
+      <p class="bible-memory-ref">Genesis 1:1 (KJV)</p>
+      <p class="bible-memory-note">Try to memorize this verse this week. Say it aloud each morning, and let it remind you that everything begins with God.</p>
+    </div>
+    <div class="bible-group">
+      <h3 id="group-title">For small groups</h3>
+      <ol aria-labelledby="group-title">
+        <li>What does Genesis 1:1 tell us about God before it tells us anything about the world?</li>
+        <li>What does it mean to be made &quot;in the image of God&quot;? How should that shape the way we see ourselves and other people?</li>
+        <li>God gave mankind &quot;dominion&quot; over the earth. What does it look like to care for God&#x27;s creation as a steward under him?</li>
+      </ol>
+    </div>
   </section>
   <section class="bible-prayer" aria-labelledby="prayer-title">
     <h2 id="prayer-title">Closing prayer</h2>
-    <p>Lord God, Creator of heaven and earth, we praise you for the world you made and for calling it very good. Thank you for making us in your image and for entrusting us with the care of your creation. Teach us to worship you as our Maker, to honor every person as one made in your image, and to rest in you with thankful hearts. In Jesus&#x27; name we pray. Amen.</p>
+    <p>Lord God, Creator of heaven and earth, I praise you for the world you made and for calling it very good. Thank you for making me in your image and for entrusting me with the care of your creation. Teach me to worship you as my Maker, to honor every person as one made in your image, and to rest in you with a thankful heart. Where I have tried to live without you, forgive me and draw me back to yourself. In Jesus&#x27; name I pray. Amen.</p>
   </section>
   <aside class="bible-next" aria-labelledby="next-title">
     <p class="eyebrow" id="next-title">Next</p>
     <p class="bible-next-passage">Next: Genesis 2:4–25</p>
     <p>A closer look at the creation of man and woman, the garden of Eden, and the first marriage.</p>
   </aside>
+  <section class="bible-read-ahead" aria-labelledby="read-ahead-title">
+    <h2 id="read-ahead-title">Read ahead before the next study</h2>
+    <p class="bible-read-ahead-note">Our next study is Genesis 2:4–25. Read it a little at a time before the next study on Sunday, December 27, in the King James Version.</p>
+    <ol class="bible-read-list">
+      <li><span class="bible-read-day">Friday, December 25</span> <a href="https://www.biblegateway.com/passage/?search=Genesis%202%3A4-9&amp;version=KJV" rel="noopener">Genesis 2:4–9</a></li>
+      <li><span class="bible-read-day">Saturday, December 26</span> <a href="https://www.biblegateway.com/passage/?search=Genesis%202%3A10-17&amp;version=KJV" rel="noopener">Genesis 2:10–17</a></li>
+      <li><span class="bible-read-day">Sunday, December 27</span> <a href="https://www.biblegateway.com/passage/?search=Genesis%202%3A18-25&amp;version=KJV" rel="noopener">Genesis 2:18–25</a></li>
+    </ol>
+  </section>
+  <p class="bible-print-link"><a class="bible-print-btn" href="/bible/genesis-01-01-02-03-guide.html">Print the study guide</a></p>
   <nav class="bible-study-nav" aria-label="Bible study navigation">
     <p class="bible-prev"><a href="/bible/">All Bible studies</a></p>
   </nav>
+  <section class="bible-ask" aria-labelledby="bible-study-ask-title">
+    <h2 id="bible-study-ask-title">Send a question</h2>
+    <p class="bible-ask-line">Have a question about the Bible or this study? Send it to us.</p>
+    <form class="bible-ask-form" data-study="genesis-01-01-02-03" action="https://formsubmit.co/ajax/74b4c137e1f6a2fa906029097512ca05" method="post" novalidate>
+      <label class="bible-ask-label" for="bible-study-ask-question">Your question</label>
+      <textarea class="bible-ask-input" id="bible-study-ask-question" name="question" rows="4" maxlength="3000" required></textarea>
+      <div class="bible-ask-row">
+        <div>
+          <label class="bible-ask-label" for="bible-study-ask-name">First name <span>(optional)</span></label>
+          <input class="bible-ask-input" type="text" id="bible-study-ask-name" name="first_name" autocomplete="given-name" maxlength="80">
+        </div>
+        <div>
+          <label class="bible-ask-label" for="bible-study-ask-email">Email <span>(optional, if you'd like a reply)</span></label>
+          <input class="bible-ask-input" type="email" id="bible-study-ask-email" name="email" autocomplete="email" inputmode="email" maxlength="254">
+        </div>
+      </div>
+      <div class="brief-signup-hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+      <button class="bible-ask-btn" type="submit">Send question</button>
+      <p class="bible-ask-status" role="status" aria-live="polite"></p>
+      <noscript><p class="bible-ask-status">Please turn on JavaScript to send a question.</p></noscript>
+    </form>
+    <p class="bible-ask-note">Good questions may be answered in a future study, without using your name.</p>
+  </section>
   <section class="brief-signup brief-signup-compact" aria-labelledby="bible-study-signup-title">
     <div class="brief-signup-copy">
       <p class="eyebrow">Bible study</p>
@@ -319,6 +436,65 @@ details.bible-passage-full .bible-passage-note{margin:8px 20px 0;padding:12px 0 
   <span class="brand">Posted Weekly</span>
   <span>&copy; 2026 Posted Weekly &middot; <a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a> &middot; <a href="/plans.html">Work with us</a></span>
 </div></footer>
+<script>
+(function(){
+  var ENDPOINT="https://formsubmit.co/ajax/74b4c137e1f6a2fa906029097512ca05";
+  var forms=[].slice.call(document.querySelectorAll(".bible-ask-form"));
+  var EMAIL_RE=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  var OK="Thank you for your question. We read every one.";
+  forms.forEach(function(form){
+    var q=form.querySelector("textarea[name='question']");
+    var email=form.querySelector("input[name='email']");
+    var name=form.querySelector("input[name='first_name']");
+    var btn=form.querySelector(".bible-ask-btn");
+    var status=form.querySelector(".bible-ask-status");
+    var honey=form.querySelector("input[name='_honey']");
+    function setStatus(msg, kind){ status.textContent=msg; status.className="bible-ask-status"+(kind?" is-"+kind:""); }
+    q.addEventListener("input", function(){ q.removeAttribute("aria-invalid"); if(status.classList.contains("is-error")) setStatus(""); });
+    form.addEventListener("submit", function(ev){
+      ev.preventDefault();
+      var question=(q.value||"").trim();
+      var em=(email.value||"").trim();
+      if(!question){ q.setAttribute("aria-invalid","true"); setStatus("Please write your question before sending.","error"); q.focus(); return; }
+      if(em && (!EMAIL_RE.test(em) || em.length>254)){ email.setAttribute("aria-invalid","true"); setStatus("Please check the email address, or leave it blank.","error"); email.focus(); return; }
+      if(honey && honey.value){ setStatus(OK,"ok"); form.classList.add("is-done"); return; }
+      btn.disabled=true;
+      var label=btn.textContent; btn.textContent="Sending…";
+      setStatus("");
+      var ctrl=window.AbortController?new AbortController():null;
+      var timer=ctrl?setTimeout(function(){ ctrl.abort(); },120000):null;
+      fetch(ENDPOINT,{
+        method:"POST",
+        headers:{"Content-Type":"application/json","Accept":"application/json"},
+        body:JSON.stringify({
+          question:question,
+          first_name:(name.value||"").trim(),
+          email:em,
+          study:form.getAttribute("data-study")||"",
+          _subject:"Bible study question",
+          _template:"table",
+          _captcha:"false",
+          _honey:honey?honey.value:"",
+          page:location.href
+        }),
+        signal:ctrl?ctrl.signal:undefined
+      }).then(function(r){
+        return r.json().catch(function(){ return {}; }).then(function(j){
+          if(r.ok && String(j.success)==="true") return true;
+          throw new Error("submit failed "+r.status);
+        });
+      }).then(function(){
+        if(timer) clearTimeout(timer);
+        setStatus(OK,"ok"); form.classList.add("is-done");
+      }).catch(function(){
+        if(timer) clearTimeout(timer);
+        btn.disabled=false; btn.textContent=label;
+        setStatus("Sorry, your question could not be sent. Please try again in a moment.","error");
+      });
+    });
+  });
+})();
+</script>
 <script>
 (function(){
   var ENDPOINT="https://formsubmit.co/ajax/74b4c137e1f6a2fa906029097512ca05";

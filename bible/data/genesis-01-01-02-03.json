@@ -395,15 +395,28 @@
       "Finally, the seventh day reminds us that life is not only work. God finished his work and rested, and he blessed that rest. In a busy world, setting aside time to rest, to worship, and to thank God for his gifts is a way of trusting him rather than ourselves."
     ]
   },
-  "questions": [
+  "reflect": {
+    "heading": "Reflect on Your Life",
+    "heart_questions": [
+      "When you look at the world around you, do you see it as the work of God, who made \"the heaven and the earth\"? How does that change the way you live in it?",
+      "Where in your life are you trying to bring order without inviting God in, the One whose Spirit \"moved upon the face of the waters\"?",
+      "God looked at what he had made and saw that it was good. Where do you find it hard to receive yourself, or someone else, as made in God's image and worthy of honor?",
+      "God created mankind male and female, and he called his creation very good. Are you receiving your life, body, and relationships as gifts from your Maker, and bringing anything you struggle with to him honestly, trusting his grace?",
+      "God finished his work and rested. Where has busyness crowded out rest, worship, and thankfulness in your week, and what would it look like to trust him with it?"
+    ],
+    "practices": [
+      "Each morning this week, thank God for one part of his creation, such as the sunrise, a tree, or a person you love, and praise him as its Maker.",
+      "Set aside time on the Lord's Day to rest from your work, worship God with his people if you can, and thank him for his gifts.",
+      "Read Genesis 2:4–25 before the next study, and notice how the LORD God forms the man and the woman and brings them together."
+    ],
+    "memory_encouragement": "Try to memorize this verse this week. Say it aloud each morning, and let it remind you that everything begins with God."
+  },
+  "group_questions": [
     "What does Genesis 1:1 tell us about God before it tells us anything about the world?",
-    "God creates by speaking: \"And God said... and it was so.\" What does this show us about God's power?",
-    "The passage repeats \"and God saw that it was good.\" Why is it important that God calls his creation good?",
     "What does it mean to be made \"in the image of God\"? How should that shape the way we see ourselves and other people?",
-    "God gave mankind \"dominion\" over the earth. What does it look like to care for God's creation as a steward under him?",
-    "Why do you think God blessed and sanctified the seventh day? How can you make room for rest and worship in your own week?"
+    "God gave mankind \"dominion\" over the earth. What does it look like to care for God's creation as a steward under him?"
   ],
-  "prayer": "Lord God, Creator of heaven and earth, we praise you for the world you made and for calling it very good. Thank you for making us in your image and for entrusting us with the care of your creation. Teach us to worship you as our Maker, to honor every person as one made in your image, and to rest in you with thankful hearts. In Jesus' name we pray. Amen.",
+  "prayer": "Lord God, Creator of heaven and earth, I praise you for the world you made and for calling it very good. Thank you for making me in your image and for entrusting me with the care of your creation. Teach me to worship you as my Maker, to honor every person as one made in your image, and to rest in you with a thankful heart. Where I have tried to live without you, forgive me and draw me back to yourself. In Jesus' name I pray. Amen.",
   "next": {
     "passage": "Genesis 2:4–25",
     "note": "A closer look at the creation of man and woman, the garden of Eden, and the first marriage."
@@ -414,6 +427,24 @@
       {
         "chapter": 1,
         "n": 1
+      }
+    ]
+  },
+  "read_ahead": {
+    "passage": "Genesis 2:4–25",
+    "next_study_date": "2026-12-27",
+    "days": [
+      {
+        "date": "2026-12-25",
+        "ref": "Genesis 2:4–9"
+      },
+      {
+        "date": "2026-12-26",
+        "ref": "Genesis 2:10–17"
+      },
+      {
+        "date": "2026-12-27",
+        "ref": "Genesis 2:18–25"
       }
     ]
   }

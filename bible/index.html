@@ -61,6 +61,65 @@ details.bible-passage-full .bible-passage-note{margin:8px 20px 0;padding:12px 0 
   .bible-sec-verses{padding:10px 14px 8px}
   .bible-sec-verses p.bible-verse{font-size:17px}
 }
+.bible-reflect{margin:40px 0 8px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 28px 22px;box-shadow:var(--shadow-sm)}
+.bible-reflect h2{font-family:var(--serif);font-weight:600;font-size:28px;margin:0 0 6px;letter-spacing:-.01em;color:var(--green-dark)}
+.bible-reflect h3{font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--terra);margin:0 0 10px}
+.bible-reflect-part{margin-top:22px}
+.bible-reflect ol,.bible-reflect ul{margin:0;padding-left:24px}
+.bible-reflect li{margin:0 0 12px;font-size:17px;line-height:1.6;padding-left:4px}
+.bible-heart li::marker{color:var(--terra);font-weight:700}
+.bible-practices{list-style:none;padding-left:0!important}
+.bible-practices li{position:relative;padding-left:30px}
+.bible-practices li::before{content:"";position:absolute;left:4px;top:.55em;width:11px;height:11px;border-radius:50%;border:2px solid var(--green);background:var(--green-soft)}
+.bible-memory{margin-top:24px;padding:18px 22px 14px;background:var(--green-soft);border-left:4px solid var(--green);border-radius:0 12px 12px 0}
+.bible-memory-text{margin:0;font-family:var(--serif);font-style:italic;font-size:21px;line-height:1.5;color:var(--green-dark)}
+.bible-memory-text p.bible-verse{margin:0 0 4px}
+.bible-memory-text .bible-vn{font-style:normal;font-family:var(--sans);font-size:12px;font-weight:700;color:var(--terra);padding-right:5px;vertical-align:super}
+.bible-memory-ref{margin:8px 0 0;font-family:var(--sans);font-size:14px;font-weight:600;color:var(--green)}
+.bible-memory-note{margin:8px 0 4px;font-size:15.5px;line-height:1.55;color:var(--ink,#1E2320)}
+.bible-group{margin-top:24px;padding-top:18px;border-top:1px solid var(--line)}
+.bible-group h3{color:var(--muted);font-size:12px}
+.bible-group li{font-size:15.5px;color:var(--muted);margin-bottom:8px}
+.bible-group li::marker{color:var(--muted)}
+@media (max-width:720px){
+  .bible-reflect{padding:22px 18px 18px}
+  .bible-reflect h2{font-size:25px}
+  .bible-memory{padding:16px 16px 12px}
+  .bible-memory-text{font-size:19px}
+}
+.bible-read-ahead{margin:24px 0 8px;border:1px solid var(--line);border-left:4px solid var(--terra);border-radius:0 14px 14px 0;padding:20px 26px 10px;background:var(--card)}
+.bible-read-ahead h2{font-family:var(--serif);font-weight:600;font-size:24px;margin:0 0 6px;letter-spacing:-.01em}
+.bible-read-ahead-note{margin:0 0 12px;color:#3C3F3C}
+.bible-read-list{list-style:none;margin:0;padding:0}
+.bible-read-list li{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;padding:9px 0;border-top:1px solid var(--line);font-size:17px}
+.bible-read-day{flex:0 0 190px;font-family:var(--sans);font-size:14px;font-weight:700;color:var(--green)}
+.bible-read-list a{font-family:var(--serif);font-size:19px;color:var(--green-dark);text-decoration:underline;text-underline-offset:3px}
+.bible-print-link{margin:22px 0 0}
+.bible-print-btn{display:inline-flex;align-items:center;min-height:46px;padding:10px 22px;border:2px solid var(--green);border-radius:999px;font-family:var(--sans);font-weight:700;font-size:15.5px;color:var(--green);text-decoration:none;background:var(--card)}
+.bible-print-btn:hover{background:var(--green-soft)}
+.bible-print-btn:focus-visible{outline:3px solid var(--ochre);outline-offset:2px}
+.bible-ask{margin:32px 0 8px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 26px 18px;box-shadow:var(--shadow-sm)}
+.bible-ask h2{font-family:var(--serif);font-weight:600;font-size:24px;margin:0 0 4px}
+.bible-ask-line{margin:0 0 14px;color:#3C3F3C}
+.bible-ask-label{display:block;font-family:var(--sans);font-size:14px;font-weight:600;margin:0 0 5px;color:var(--green-dark)}
+.bible-ask-label span{font-weight:400;color:var(--muted)}
+.bible-ask-input{display:block;width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:inherit}
+.bible-ask-input:focus{outline:3px solid var(--ochre);outline-offset:1px}
+.bible-ask-input[aria-invalid="true"]{border-color:var(--terra)}
+textarea.bible-ask-input{resize:vertical;min-height:96px}
+.bible-ask-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.bible-ask-btn{margin-top:14px;min-height:46px;padding:10px 24px;border:0;border-radius:999px;background:var(--green);color:#fff;font-family:var(--sans);font-weight:700;font-size:15.5px;cursor:pointer}
+.bible-ask-btn[disabled]{opacity:.7;cursor:default}
+.bible-ask-status{margin:10px 0 0;font-size:15px;min-height:1em}
+.bible-ask-status.is-ok{color:var(--green);font-weight:600}
+.bible-ask-status.is-error{color:var(--terra);font-weight:600}
+.bible-ask-note{margin:10px 0 0;font-size:14px;color:var(--muted)}
+.bible-ask-form.is-done textarea,.bible-ask-form.is-done input,.bible-ask-form.is-done .bible-ask-btn{opacity:.6}
+@media (max-width:720px){
+  .bible-read-ahead,.bible-ask{padding-left:18px;padding-right:18px}
+  .bible-read-day{flex-basis:100%}
+  .bible-ask-row{grid-template-columns:1fr}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -110,7 +169,7 @@ details.bible-passage-full .bible-passage-note{margin:8px 20px 0;padding:12px 0 
     <div class="bible-series">
       <p class="bible-series-label">Current series</p>
       <h2 class="bible-series-name">Through the Bible</h2>
-      <p class="bible-series-blurb">An in-depth Bible study from Posted Weekly, published twice a week on Sunday and Wednesday mornings. Starting at Genesis 1, we work through every book of the Bible in order, from Genesis to Revelation, reading the full text in the King James Version and then working through it section by section, with cross-references, reflection questions, and a closing prayer.</p>
+      <p class="bible-series-blurb">An in-depth Bible study from Posted Weekly, published twice a week on Sunday and Wednesday mornings. Starting at Genesis 1, we work through every book of the Bible in order, from Genesis to Revelation, reading the full text in the King James Version and then working through it section by section, with cross-references, personal reflection questions, and a closing prayer.</p>
     </div>
   </div>
 
@@ -150,6 +209,29 @@ details.bible-passage-full .bible-passage-note{margin:8px 20px 0;padding:12px 0 
         <p class="bible-card-foot"><a class="read-full" href="/bible/john-01-01-18.html">Read the study <span aria-hidden="true">&rarr;</span></a></p>
       </article>
     </div>
+  </section>
+  <section class="bible-ask" aria-labelledby="bible-ask-title">
+    <h2 id="bible-ask-title">Send a question</h2>
+    <p class="bible-ask-line">Have a question about the Bible or this study? Send it to us.</p>
+    <form class="bible-ask-form" data-study="bible-index" action="https://formsubmit.co/ajax/74b4c137e1f6a2fa906029097512ca05" method="post" novalidate>
+      <label class="bible-ask-label" for="bible-ask-question">Your question</label>
+      <textarea class="bible-ask-input" id="bible-ask-question" name="question" rows="4" maxlength="3000" required></textarea>
+      <div class="bible-ask-row">
+        <div>
+          <label class="bible-ask-label" for="bible-ask-name">First name <span>(optional)</span></label>
+          <input class="bible-ask-input" type="text" id="bible-ask-name" name="first_name" autocomplete="given-name" maxlength="80">
+        </div>
+        <div>
+          <label class="bible-ask-label" for="bible-ask-email">Email <span>(optional, if you'd like a reply)</span></label>
+          <input class="bible-ask-input" type="email" id="bible-ask-email" name="email" autocomplete="email" inputmode="email" maxlength="254">
+        </div>
+      </div>
+      <div class="brief-signup-hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+      <button class="bible-ask-btn" type="submit">Send question</button>
+      <p class="bible-ask-status" role="status" aria-live="polite"></p>
+      <noscript><p class="bible-ask-status">Please turn on JavaScript to send a question.</p></noscript>
+    </form>
+    <p class="bible-ask-note">Good questions may be answered in a future study, without using your name.</p>
   </section>
   <section class="brief-signup" aria-labelledby="bible-signup-title">
     <div class="brief-signup-copy">
@@ -254,6 +336,65 @@ details.bible-passage-full .bible-passage-note{margin:8px 20px 0;padding:12px 0 
         btn.disabled=false; input.disabled=false; btn.textContent=label;
         setStatus("Sorry, we couldn’t save your email just now. Please try again in a minute.","error");
       }).then(function(){ if(timer) clearTimeout(timer); });
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  var ENDPOINT="https://formsubmit.co/ajax/74b4c137e1f6a2fa906029097512ca05";
+  var forms=[].slice.call(document.querySelectorAll(".bible-ask-form"));
+  var EMAIL_RE=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  var OK="Thank you for your question. We read every one.";
+  forms.forEach(function(form){
+    var q=form.querySelector("textarea[name='question']");
+    var email=form.querySelector("input[name='email']");
+    var name=form.querySelector("input[name='first_name']");
+    var btn=form.querySelector(".bible-ask-btn");
+    var status=form.querySelector(".bible-ask-status");
+    var honey=form.querySelector("input[name='_honey']");
+    function setStatus(msg, kind){ status.textContent=msg; status.className="bible-ask-status"+(kind?" is-"+kind:""); }
+    q.addEventListener("input", function(){ q.removeAttribute("aria-invalid"); if(status.classList.contains("is-error")) setStatus(""); });
+    form.addEventListener("submit", function(ev){
+      ev.preventDefault();
+      var question=(q.value||"").trim();
+      var em=(email.value||"").trim();
+      if(!question){ q.setAttribute("aria-invalid","true"); setStatus("Please write your question before sending.","error"); q.focus(); return; }
+      if(em && (!EMAIL_RE.test(em) || em.length>254)){ email.setAttribute("aria-invalid","true"); setStatus("Please check the email address, or leave it blank.","error"); email.focus(); return; }
+      if(honey && honey.value){ setStatus(OK,"ok"); form.classList.add("is-done"); return; }
+      btn.disabled=true;
+      var label=btn.textContent; btn.textContent="Sending…";
+      setStatus("");
+      var ctrl=window.AbortController?new AbortController():null;
+      var timer=ctrl?setTimeout(function(){ ctrl.abort(); },120000):null;
+      fetch(ENDPOINT,{
+        method:"POST",
+        headers:{"Content-Type":"application/json","Accept":"application/json"},
+        body:JSON.stringify({
+          question:question,
+          first_name:(name.value||"").trim(),
+          email:em,
+          study:form.getAttribute("data-study")||"",
+          _subject:"Bible study question",
+          _template:"table",
+          _captcha:"false",
+          _honey:honey?honey.value:"",
+          page:location.href
+        }),
+        signal:ctrl?ctrl.signal:undefined
+      }).then(function(r){
+        return r.json().catch(function(){ return {}; }).then(function(j){
+          if(r.ok && String(j.success)==="true") return true;
+          throw new Error("submit failed "+r.status);
+        });
+      }).then(function(){
+        if(timer) clearTimeout(timer);
+        setStatus(OK,"ok"); form.classList.add("is-done");
+      }).catch(function(){
+        if(timer) clearTimeout(timer);
+        btn.disabled=false; btn.textContent=label;
+        setStatus("Sorry, your question could not be sent. Please try again in a moment.","error");
+      });
     });
   });
 })();
