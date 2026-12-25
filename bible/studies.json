@@ -1,0 +1,17 @@
+{
+  "series": "The Gospel of John",
+  "latest": "john-01-01-18",
+  "studies": [
+    {
+      "slug": "john-01-01-18",
+      "week": 1,
+      "series": "The Gospel of John",
+      "passage": "John 1:1–18",
+      "title": "In the Beginning Was the Word: A Bible Study of John 1:1–18 (KJV)",
+      "date": "2026-12-24",
+      "file": "bible/john-01-01-18.html",
+      "data": "bible/data/john-01-01-18.json",
+      "next": "John 1:19–34"
+    }
+  ]
+}

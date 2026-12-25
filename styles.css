@@ -260,6 +260,10 @@ article.post blockquote{border-left:3px solid var(--terra);margin-top:24px;margi
   article.post{padding:32px 20px 32px;font-size:17px}
   .post-head{padding-top:32px}
 }
+/* Six nav items (Bible added Dec 24, 2026): let the nav wrap on narrow screens instead of overflowing. */
+@media (max-width:480px){
+  nav[aria-label="Primary"]{flex-wrap:wrap}
+}
 @media (max-width:400px){
   nav[aria-label="Primary"]{gap:4px 14px}
   nav[aria-label="Primary"] a{font-size:14.5px}
@@ -491,4 +495,88 @@ article.post p.note{font-size:15.5px;color:var(--muted);border-left:3px solid va
 @media (max-width:460px){
   .brief-signup-row{flex-direction:column}
   .brief-signup-btn{width:100%}
+}
+
+/* ---------- Bible study section (Dec 24, 2026) ---------- */
+.beat-bible{color:var(--green);background:var(--green-soft)}
+.bible-mast{padding:44px 0 0}
+.bible-mast .eyebrow{margin-bottom:10px}
+.bible-name{font-family:var(--serif);font-size:clamp(40px,5.4vw,64px);line-height:1;letter-spacing:-.025em;margin:0;font-weight:600}
+.bible-series{margin-top:18px;padding:16px 0 18px;border-top:3px double var(--ink);border-bottom:1px solid var(--line)}
+.bible-series-label{margin:0 0 4px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
+.bible-series-name{font-family:var(--serif);font-weight:600;font-size:clamp(26px,3vw,34px);line-height:1.15;margin:0 0 8px;letter-spacing:-.015em}
+.bible-series-blurb{margin:0;font-family:var(--serif);font-style:italic;font-size:17.5px;color:var(--muted);max-width:820px}
+.bible-feed{padding:36px 0 8px}
+.bible-feed-head h2{margin:0 0 18px;font-size:clamp(24px,2.8vw,32px)}
+.bible-card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--green);border-radius:12px;padding:22px 24px 20px;box-shadow:var(--shadow-sm)}
+.bible-featured{padding:32px 36px 28px}
+.bible-label{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin:0;font-size:12.5px;color:var(--muted)}
+.bible-card-title{margin:12px 0 8px;font-family:var(--serif);font-weight:600;font-size:23px;line-height:1.2;letter-spacing:-.01em}
+.bible-featured .bible-card-title{font-size:clamp(28px,3.4vw,40px);line-height:1.12;letter-spacing:-.02em;max-width:900px}
+.bible-card-title a{color:var(--ink);text-decoration:none}
+.bible-card-title a:hover{color:var(--green);text-decoration:underline}
+.bible-card-passage{margin:0 0 10px;font-size:14px;font-weight:600;color:var(--green)}
+.bible-card-sum{margin:0 0 16px;color:#3C3F3C;font-size:16px;line-height:1.6;max-width:760px}
+.bible-card-foot{margin:0;padding-top:12px;border-top:1px solid var(--line)}
+.bible-upcoming{margin:18px 0 0;font-size:15px;color:var(--muted)}
+.bible-past{padding-bottom:56px}
+.bible-list{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.bible-empty{grid-column:1/-1;margin:0;padding:20px 22px;background:var(--paper-2);border-radius:12px;color:var(--muted);font-size:15.5px}
+
+.bible-study{max-width:740px;margin:0 auto;padding:32px 28px 40px}
+.bible-back{margin:0 0 18px;font-size:14.5px}
+.bible-back a{text-decoration:none;font-weight:600}
+.bible-back a:hover{text-decoration:underline}
+.bible-study-head{padding-bottom:24px;border-bottom:1px solid var(--line);margin-bottom:28px}
+.bible-study-head h1{font-family:var(--serif);font-weight:600;font-size:clamp(32px,4.4vw,46px);line-height:1.08;letter-spacing:-.02em;margin:14px 0 14px}
+.bible-deck{margin:0;font-family:var(--serif);font-size:20px;line-height:1.45;color:var(--muted)}
+.bible-cover{margin:0 0 28px}
+.bible-cover img{display:block;width:100%;height:auto;border-radius:14px}
+.bible-cover figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+.bible-passage{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--green);border-radius:14px;padding:26px 30px 20px;box-shadow:var(--shadow-sm);margin:0 0 36px}
+.bible-passage-ref{font-family:var(--serif);font-weight:600;font-size:26px;margin:0 0 14px;letter-spacing:-.01em}
+.bible-translation{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--muted);letter-spacing:.02em}
+.bible-passage-text{font-family:var(--serif);font-size:20px;line-height:1.7;color:#232623}
+.bible-verse{margin:0 0 8px}
+.bible-vn{font-family:var(--sans);font-size:11.5px;font-weight:700;color:var(--terra);margin-right:6px;vertical-align:super;line-height:0}
+.bible-passage-note{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.bible-body{font-size:18px;line-height:1.75;color:#232623}
+.bible-body h2{font-family:var(--serif);font-weight:600;font-size:29px;line-height:1.2;margin:40px 0 12px;letter-spacing:-.012em}
+.bible-body h3{font-family:var(--serif);font-weight:600;font-size:23px;line-height:1.25;margin:32px 0 10px;color:var(--green-dark)}
+.bible-body p{margin:0 0 20px}
+.bible-xrefs{margin:40px 0 8px;background:var(--paper-2);border-radius:14px;padding:22px 26px 10px}
+.bible-xrefs h2,.bible-questions h2,.bible-prayer h2{font-family:var(--serif);font-weight:600;font-size:26px;margin:0 0 12px;letter-spacing:-.01em}
+.bible-xrefs ul{list-style:none;margin:0;padding:0}
+.bible-xrefs li{padding:10px 0;border-top:1px solid var(--line-strong);font-family:var(--serif);font-size:17.5px;line-height:1.55}
+.bible-xrefs li:first-child{border-top:0}
+.bible-xref-ref{display:inline-block;font-family:var(--sans);font-size:13px;font-weight:700;color:var(--green);margin-right:8px}
+.bible-xrefs q{quotes:"\201C" "\201D"}
+.bible-questions{margin:40px 0 8px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 28px 12px;box-shadow:var(--shadow-sm)}
+.bible-questions-note{margin:-6px 0 12px;font-size:14px;color:var(--muted)}
+.bible-questions ol{margin:0;padding-left:24px}
+.bible-questions li{margin:0 0 12px;font-size:17px;line-height:1.6;padding-left:4px}
+.bible-questions li::marker{color:var(--terra);font-weight:700}
+.bible-prayer{margin:32px 0 8px;background:var(--green-soft);border-left:4px solid var(--green);border-radius:0 14px 14px 0;padding:22px 26px 6px}
+.bible-prayer p{font-family:var(--serif);font-style:italic;font-size:19px;line-height:1.65;margin:0 0 18px}
+.bible-next{margin:36px 0 8px;border:1px solid var(--line);border-radius:14px;padding:22px 26px 8px;background:var(--card)}
+.bible-next .eyebrow{margin-bottom:6px}
+.bible-next-passage{font-family:var(--serif);font-weight:600;font-size:24px;margin:0 0 6px}
+.bible-next p{margin:0 0 14px;color:#3C3F3C}
+.bible-study-nav{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 24px}
+.bible-prev{margin:0;font-size:15px}
+.bible-prev a{font-weight:600;text-decoration:none}
+.bible-prev a:hover{text-decoration:underline}
+@media (max-width:720px){
+  .bible-mast{padding-top:30px}
+  .bible-featured{padding:24px 22px 22px}
+  .bible-list{grid-template-columns:1fr}
+  .bible-study{padding:24px 20px 32px}
+  .bible-body{font-size:17px}
+  .bible-body h2{font-size:26px}
+  .bible-body h3{font-size:21px}
+  .bible-passage{padding:20px 18px 16px}
+  .bible-passage-text{font-size:18.5px}
+  .bible-xrefs,.bible-questions,.bible-next{padding-left:18px;padding-right:18px}
+  .bible-prayer{padding-left:18px;padding-right:18px}
+  .bible-deck{font-size:18px}
 }
