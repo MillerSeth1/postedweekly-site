@@ -4,39 +4,60 @@
     {
       "slug": "2026-12-24-irs-refundable-tax-credits-rule",
       "beat": "economy",
-      "headline": "IRS final rule restricts refunded portions of four tax credits under 1996 welfare law",
-      "deck": "The regulation takes effect Feb. 22, 2027, applies to 2026 tax returns filed next year, and adds a new Schedule 3-A attestation for filers claiming refunded credit amounts.",
-      "summary": "Treasury and the IRS published final regulations in the Federal Register on Dec. 23 classifying the refunded portion of four major individual tax credits as a federal public benefit under the 1996 welfare law. The rule affects 2026 returns filed in 2027 and narrows eligibility for cash refunds beyond tax liability, including for some taxpayers who live and work lawfully in the United States.",
+      "headline": "Some legal U.S. workers could see smaller tax refunds in 2027 under a new IRS rule",
+      "deck": "Starting with 2026 returns filed next year, filers who are not U.S. citizens, U.S. nationals, or \"qualified aliens\" can no longer receive the refunded part of four major tax credits.",
+      "summary": "A new Treasury and IRS rule limits who can receive the cash refund from four major tax credits, starting with 2026 returns filed in 2027. Treasury estimates 200,000 to 700,000 taxpayers could be affected, including some who live and work lawfully in the United States.",
       "date": "2026-12-24",
       "sections": [
         {
-          "heading": "What happened",
+          "heading": "Treasury estimates up to 700,000 taxpayers could be affected",
           "paragraphs": [
-            "The U.S. Department of the Treasury and the Internal Revenue Service published final regulations (Treasury Decision 10064, 91 FR 85190) in the Federal Register on Dec. 23, 2026, classifying the refunded portion of four individual federal income tax credits as a \"federal public benefit\" under the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 (PRWORA). The regulations take effect Feb. 22, 2027, and will apply to taxpayers filing their 2026 federal income tax returns in 2027.",
-            "The four covered credits are the Earned Income Tax Credit, the Child Tax Credit, the American Opportunity Tax Credit, and the Adoption Tax Credit. Under the final rule, individuals who are not U.S. citizens, U.S. nationals, or \"qualified aliens\" as defined under PRWORA are ineligible to receive the refunded portion of those credits.",
-            "Secretary of the Treasury Scott Bessent said the regulations enforce existing federal law and reserve taxpayer-funded benefits for eligible taxpayers, while IRS Chief Executive Officer Frank J. Bisignano said the rule protects the integrity of programs enacted for eligible low- to middle-income workers and families. The final regulation follows Justice Department Office of Legal Counsel opinions issued in December 2020 and November 2025 concluding that the refundable portions of these credits fall within PRWORA."
+            "Between 200,000 and 700,000 taxpayers could lose part of their tax refund under a new federal rule, according to Treasury and IRS estimates. Some of them live and work lawfully in the United States.",
+            "The Treasury Department and the Internal Revenue Service published the final regulations in the Federal Register on Dec. 23, 2026. Starting with 2026 returns, the refunded share of four credits counts as a benefit covered by a 1996 welfare law, the Personal Responsibility and Work Opportunity Reconciliation Act.",
+            "The rule covers the earned income, child, American Opportunity and adoption tax credits. The 1996 law limits such benefits to U.S. citizens, U.S. nationals and people it calls qualified aliens.",
+            "The agencies caution that they lack direct data on filers' status under that law, and they say the effect should be limited because these credits already generally require valid Social Security numbers."
           ]
         },
         {
-          "heading": "How the new eligibility layer works",
+          "heading": "What it means for you",
           "paragraphs": [
-            "The four credits already carried statutory identification and residency requirements, including Social Security number rules expanded in 2025 and 2026 under the One Big Beautiful Bill Act. The new regulations add a separate citizenship and immigration-status test on top of those rules.",
-            "For married couples filing jointly, only one spouse must be a U.S. citizen, U.S. national, or qualified alien under PRWORA to satisfy the status requirement. Qualified aliens under the 1996 statute generally include lawful permanent residents, refugees, individuals granted asylum, and certain other specified categories."
+            "If you claim one of these credits on your 2026 return, the rule can shrink the cash you get back, but only if you fall outside those three groups. Qualified aliens generally include lawful permanent residents, refugees, people granted asylum and certain other groups.",
+            "Only the refunded part is affected. That is the amount left over after the credits wipe out your federal income tax bill. Say you qualify for a $3,000 credit and owe $1,000 in federal income tax. You could still use $1,000 to erase that bill. If you do not meet the status test, you could not receive the remaining $2,000 as a refund, and you could not apply it to tax debts.",
+            "You can still get back your own overpaid taxes, such as extra withholding from your paychecks. If you file jointly, only one spouse needs to meet the status test."
           ]
         },
         {
-          "heading": "What most coverage is missing",
+          "heading": "Legal workers on visas such as H-1B can fall outside the rule",
           "paragraphs": [
-            "First, the rule does not eliminate the nonrefundable portion of the four credits. It applies only to the refunded portion—the amount by which the combined covered credits exceed a filer's remaining federal income tax liability after nonrefundable credits. For example, a filer who qualifies for a $3,000 credit and owes $1,000 in federal income tax can still use $1,000 to zero out that tax bill, even if they are barred from receiving the remaining $2,000 as a cash payout or applying it against other debts. Taxpayers who do not meet PRWORA status requirements also remain eligible to receive refunds of their own tax overpayments, such as excess paycheck withholding.",
-            "Second, the rule reaches some taxpayers who are lawfully present and working in the United States. Tax-law residency is not the same as PRWORA qualified-alien status: a worker on an H-1B visa, for instance, may be a resident alien for federal income tax purposes and meet every other credit requirement yet still fall outside PRWORA's qualified-alien categories.",
-            "Third, filing timing is decisive. Eligibility is measured on the date a taxpayer first files a return claiming an affected credit, not on the last day of the tax year or the return's original due date. A filer who lacks qualifying status when first claiming the credit cannot amend the return later if their status changes, though someone who waits and first claims the credit on an amended return after obtaining qualifying status may still qualify."
+            "Tax residency and the 1996 law's categories are different tests. Someone working here on an H-1B visa can be treated as a U.S. resident for income tax and still miss the refunded amount, even if every other credit rule is met.",
+            "The four credits already carried identification and residency rules, including Social Security number requirements expanded in 2025 and 2026 under the One Big Beautiful Bill Act. The new regulations add a separate citizenship and immigration-status test on top of those rules."
           ]
         },
         {
-          "heading": "What it means for 2026 tax returns",
+          "heading": "The day you first claim the credit decides eligibility",
           "paragraphs": [
-            "Beginning with 2026 returns, taxpayers who claim the refundable portion of any of the four covered credits will need to attach a new form, Schedule 3-A (Federal Public Benefit), to calculate the affected amount and attest to their eligibility under penalty of perjury. Filers claiming only the nonrefundable portion of a credit do not need to file the schedule.",
-            "Treasury stated that the regulations do not create a new independent requirement for paid tax preparers to authenticate immigration documents or determine a client's immigration classification, leaving the attestation responsibility with the taxpayer."
+            "The status that counts is the one on the day the taxpayer first files a return claiming the credit. Status at year-end, or on the original due date, does not control.",
+            "If that first claim comes before the taxpayer has qualifying status, a later amendment cannot create eligibility after the status changes. A taxpayer who waits and makes the first claim on an amended return, after gaining qualifying status, may still qualify."
+          ]
+        },
+        {
+          "heading": "A new Schedule 3-A asks filers to attest under penalty of perjury",
+          "paragraphs": [
+            "Starting with 2026 returns, anyone claiming the refundable portion of one of the four credits must attach a new form, Schedule 3-A (Federal Public Benefit). It calculates the affected amount and asks the filer to attest to eligibility under penalty of perjury.",
+            "If you claim only the nonrefundable portion of a credit, you do not need the schedule. Treasury said the regulations do not create a new, independent duty for paid preparers to check immigration documents or decide a client's immigration status. The attestation is the taxpayer's responsibility."
+          ]
+        },
+        {
+          "heading": "Officials say the rule enforces existing law",
+          "paragraphs": [
+            "Secretary of the Treasury Scott Bessent said the regulations enforce existing federal law and reserve taxpayer-funded benefits for eligible taxpayers. IRS Chief Executive Officer Frank J. Bisignano said the rule protects the integrity of programs enacted for eligible low- to middle-income workers and families.",
+            "Justice Department Office of Legal Counsel opinions in December 2020 and November 2025 concluded that these refundable portions fall under the 1996 law."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "The regulations take effect Feb. 22, 2027. The real test comes during the 2027 filing season, when taxpayers file their 2026 returns and those claiming a refunded portion of one of these credits attach Schedule 3-A."
           ]
         }
       ],
@@ -61,39 +82,54 @@
     {
       "slug": "2026-12-24-fincen-whistleblower-final-rule",
       "beat": "national",
-      "headline": "FinCEN finalizes anti-money laundering and sanctions whistleblower program, with awards expected by June 2027",
-      "deck": "The rule takes effect Jan. 22, 2027, setting formal procedures for tips, anti-retaliation protections, and awards of 10% to 30% of collected monetary penalties.",
-      "summary": "Treasury's Financial Crimes Enforcement Network published its final whistleblower rule in the Federal Register on Dec. 23, putting in place the legal machinery to pay cash awards for tips on money laundering, fraud, and sanctions evasion. The rule takes effect Jan. 22, 2027, with the first payouts expected in June 2027.",
+      "headline": "Whistleblowers who report fraud or sanctions evasion can earn 10% to 30% of penalties",
+      "deck": "FinCEN's final whistleblower rule takes effect Jan. 22, 2027, and the Treasury bureau expects to start paying awards in June 2027. It is already accepting tips.",
+      "summary": "People who report fraud, money laundering, or sanctions evasion to FinCEN can earn 10% to 30% of the penalties the government collects if their tip leads to a successful case. The final rule takes effect Jan. 22, 2027, and first payouts are expected in June 2027.",
       "date": "2026-12-24",
       "sections": [
         {
-          "heading": "What happened",
+          "heading": "A tip that leads to collected penalties can now pay cash",
           "paragraphs": [
-            "The Financial Crimes Enforcement Network (FinCEN), a bureau of the U.S. Department of the Treasury, published a final rule (31 CFR Part 1010, 91 FR 85902) in the Federal Register on Dec. 23, 2026, establishing the formal procedures for its federal whistleblower program under 31 U.S.C. 5323. The rule takes effect Jan. 22, 2027, thirty days after publication.",
-            "Under the regulation, eligible individuals who voluntarily submit original information leading to a successful enforcement action by Treasury or the Department of Justice can receive cash awards ranging from 10% to 30% of the monetary penalties collected. Treasury announced that FinCEN expects to begin issuing its first payouts in June 2027.",
-            "Secretary of the Treasury Scott Bessent said the rule marks the final step needed to pay rewards to individuals who report fraud, sanctions violations, and illicit finance networks, adding that whistleblower information helps protect the financial system and national security."
+            "A person whose tip helps the government collect penalties for fraud, money laundering, or sanctions evasion can receive 10% to 30% of the money collected. That is the core of the final whistleblower rule from the Financial Crimes Enforcement Network, or FinCEN, a bureau of the Treasury Department.",
+            "FinCEN published the rule in the Federal Register on Dec. 23, 2026. To qualify, the person must voluntarily provide original information that helps Treasury or the Justice Department win an enforcement case.",
+            "The rule takes effect Jan. 22, 2027, 30 days after publication. Treasury said FinCEN expects to begin issuing its first payouts in June 2027.",
+            "Secretary of the Treasury Scott Bessent said the rule marks the final step needed to pay cash rewards to people who report fraud, sanctions violations, and illicit finance networks. He said whistleblower information helps protect the financial system and national security."
           ]
         },
         {
-          "heading": "Which laws and tips are covered",
+          "heading": "What it means for you",
           "paragraphs": [
-            "Unlike narrower single-agency tip programs, FinCEN's final rule spans four major federal statutes: the Bank Secrecy Act, the International Emergency Economic Powers Act, the Trading With the Enemy Act of 1917, and the Foreign Narcotics Kingpin Designation Act.",
-            "That scope covers anti-money laundering compliance failures at banks and financial institutions as well as violations of economic sanctions administered by Treasury's Office of Foreign Assets Control, terrorist financing, proliferation financing, and related illicit-finance schemes. Treasury specifically noted that tips may involve overseas sanctions-evasion facilitators and proxy networks operating outside sanctioned countries."
+            "If you know about suspected fraud, money laundering, or sanctions evasion, you do not have to wait for Jan. 22 to report it. Treasury said FinCEN encourages people to submit information at any time, backed by detailed, specific documentation.",
+            "An award is not guaranteed, and it is not a share of a fine that is only announced. It is a percentage of penalties that are actually collected, and only after a successful enforcement action. The size and timing of any payout depend on that collection.",
+            "The rule also sets out protections for people who provide information to the program."
           ]
         },
         {
-          "heading": "What most coverage is missing",
+          "heading": "One program covers four federal laws",
           "paragraphs": [
-            "First, the Jan. 22 effective date and the June 2027 payout timeline are separate milestones. Whistleblowers do not need to wait until either date to report suspected violations: Treasury stated that FinCEN is already encouraging individuals to submit detailed, specific documentation at any time.",
-            "Second, the rule's real operational change is adjudicative certainty. Congress authorized the statutory framework under 31 U.S.C. 5323 earlier, but without finalized regulations governing how to submit information securely, how to file an award application, what criteria FinCEN uses to evaluate competing claims, and how whistleblower protections apply, potential insiders faced ambiguity over whether and how tips would translate into payouts.",
-            "Third, because awards are calculated as a percentage of collected monetary penalties rather than announced fines alone, the size and timing of any payout depend directly on whether Treasury or the Department of Justice completes an enforcement action and actually collects the penalties. The rule formalizes the application and review track for those determinations while setting out protections for covered whistleblowers."
+            "The program covers violations of the Bank Secrecy Act, the International Emergency Economic Powers Act, the Foreign Narcotics Kingpin Designation Act and the Trading With the Enemy Act of 1917.",
+            "In plain terms, that reaches anti-money laundering failures at banks and other financial institutions, violations of sanctions administered by Treasury's Office of Foreign Assets Control, terrorist financing, proliferation financing, and related schemes.",
+            "Treasury said tips may involve overseas facilitators of sanctions evasion and proxy networks operating outside sanctioned countries. It specifically pointed to information about Iranian proxies and facilitators operating outside Iran, and to fraud schemes that involve or enable Bank Secrecy Act or sanctions violations."
           ]
         },
         {
-          "heading": "What it means going forward",
+          "heading": "The rule replaces uncertainty with a set process",
           "paragraphs": [
-            "For banks, payment processors, cryptocurrency intermediaries, and companies involved in cross-border trade, the final rule raises the likelihood that internal compliance lapses or sanctions workarounds will be reported directly to federal investigators. Financial-crime compliance teams now face an active federal incentive structure comparable in design to existing securities and commodities whistleblower programs.",
-            "For Treasury and Justice Department enforcement attorneys, the formal launch of the program—paired with expected initial payouts in June 2027—creates a standardized channel for gathering insider documentation on complex money-laundering and sanctions-evasion networks."
+            "Congress had already authorized the program in federal law. What was missing were final rules on how to submit information securely, how to apply for an award, how FinCEN would judge competing claims, and how whistleblower protections would apply.",
+            "The final rule fills those gaps. It sets procedures for sharing information in a timely and secure way, for submitting an award application, and for deciding who is eligible and how applications are reviewed."
+          ]
+        },
+        {
+          "heading": "Banks and payment firms face insiders with a reason to report",
+          "paragraphs": [
+            "For banks, payment processors, cryptocurrency intermediaries, and companies involved in cross-border trade, the rule raises the chance that employees or other insiders will report compliance lapses or sanctions workarounds directly to federal investigators.",
+            "The program is similar in design to existing whistleblower programs run by securities and commodities regulators. For Treasury and Justice Department enforcement attorneys, it creates a standard channel for insider documents on money laundering and sanctions evasion."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Two dates matter next. The rule takes effect Jan. 22, 2027, and FinCEN expects to issue its first payouts in June 2027. Neither date stops anyone from submitting a tip before then."
           ]
         }
       ],
@@ -118,39 +154,51 @@
     {
       "slug": "2026-12-24-arizona-appeals-court-solar-rates",
       "beat": "arizona-southwest",
-      "headline": "Arizona Court of Appeals overturns a second Corporation Commission solar rate decision",
-      "deck": "A three-judge panel ruled regulators violated their own 2009 net-metering rules by letting a southern Arizona utility alter how it credits non-residential solar customers.",
-      "summary": "For the second time in 2026, the Arizona Court of Appeals rejected an Arizona Corporation Commission rate decision affecting solar customers. The latest ruling sends Sulphur Springs Valley Electric Cooperative's rate case back to regulators because the commission never formally repealed its 2009 net-metering rules.",
+      "headline": "Court blocks a southern Arizona co-op from paying new business solar customers less",
+      "deck": "The court said regulators could not let Sulphur Springs Valley Electric Cooperative replace net metering for new non-residential solar customers without changing its own 2009 rules.",
+      "summary": "For the second time in 2026, the Arizona Court of Appeals rejected a Corporation Commission decision affecting solar customers. The latest ruling sends a southern Arizona cooperative's rate case back to regulators because the commission never formally repealed its 2009 net-metering rules.",
       "date": "2026-12-24",
       "sections": [
         {
-          "heading": "What happened",
+          "heading": "New business solar customers keep net metering, for now",
           "paragraphs": [
-            "A three-judge panel of the Arizona Court of Appeals overturned an Arizona Corporation Commission decision that had allowed Sulphur Springs Valley Electric Cooperative to change how it bills new, non-residential customers with rooftop solar or other distributed generation systems, KJZZ reported on Dec. 23, 2026. The court sent the rate case back to the commission to amend its order.",
-            "Sulphur Springs Valley Electric Cooperative serves about 50,000 customers in southern Arizona. During a rate-increase proceeding last year, commissioners approved a change allowing the utility to bill new non-residential distributed generation customers at a standard rate for electricity drawn from the grid while crediting them at a lower rate for excess power sent back.",
-            "In an opinion written by Judge Jeffrey Sklar, the appellate panel concluded that regulators could not approve that billing structure because it conflicted with the commission's own 2009 net-metering rules, which remain legally binding."
+            "Businesses in southern Arizona that install solar panels will not, for now, be paid a lower rate for the extra power they send back to the grid. A three-judge panel of the Arizona Court of Appeals overturned the decision that allowed that change, KJZZ reported on Dec. 23, 2026.",
+            "The decision came from the Arizona Corporation Commission, the state's utility regulator. It had let Sulphur Springs Valley Electric Cooperative, which serves about 50,000 customers in southern Arizona, change how it bills new non-residential customers with rooftop solar or other on-site power systems.",
+            "Under that change, the cooperative could charge those customers a standard rate for electricity they draw from the grid, then credit them at a lower rate for excess power they send back. The judges returned the case to regulators so the commission can revise its order.",
+            "It was the second time this year that the appeals court rejected a commission decision that would have let a utility change how it charges solar customers."
           ]
         },
         {
-          "heading": "Why the court rejected the rate change",
+          "heading": "What it means for you",
           "paragraphs": [
-            "Under the rules adopted by the Arizona Corporation Commission in 2009, utilities must apply net metering to distributed generation customers—billing them only for the net difference between the electricity they draw from the utility and the power they return to the grid.",
-            "Both the commission and Sulphur Springs argued that the newer export-credit structure is necessary to recover fixed grid and infrastructure costs, contending that traditional net metering forces non-solar ratepayers to subsidize distributed generation customers. The appeals court did not dispute the policy debate, but ruled that the commission had skipped the required rulemaking process. Although regulators previously signaled an intent to move away from net metering in their Value of Solar decision, they never formally amended or repealed the 2009 rules. \"The net-metering rules remain in effect today, despite their conflict with the policy adopted in the Value of Solar decision,\" Judge Sklar wrote."
+            "If you run a business or another non-residential site in the cooperative's territory and are weighing rooftop solar, the ruling pauses the lower credit for power you send back. That holds unless the commission revisits the case or formally changes its underlying rules.",
+            "Neither the commission nor the cooperative has said whether it will appeal to the Arizona Supreme Court. KJZZ reported that both did not respond to requests for comment.",
+            "Homeowners with solar on Arizona Public Service, the state's largest electric utility, are in a separate dispute over an extra monthly fee, described below."
           ]
         },
         {
-          "heading": "What most coverage is missing",
+          "heading": "The 2009 net-metering rules still bind regulators",
           "paragraphs": [
-            "The Sulphur Springs ruling is not an isolated procedural setback—it is the second major appellate reversal of an Arizona Corporation Commission solar rate decision in 2026, and both cases turned on administrative process rather than whether solar customers should pay more.",
-            "Earlier this year, the Court of Appeals twice blocked a separate commission order that allowed Arizona Public Service, the state's largest electric utility, to charge residential rooftop solar customers an extra $2 to $3 per month. In June, following a challenge backed by Attorney General Kris Mayes and solar and consumer advocates, the court vacated that surcharge because it had been adopted without proper public notice.",
-            "Even after those rulings, commissioners voted in December to keep the court-blocked solar fee inside a new Arizona Public Service rate order while the utility pursues a Dec. 14 appeal to the Arizona Supreme Court. Together, the two cases underscore a growing friction between how the commission approves utility rate designs and the procedural guardrails enforced by Arizona's appellate courts."
+            "In 2009, the commission adopted rules requiring utilities to use net metering for customers who generate their own power. Under net metering, those customers are billed only for the difference between the electricity they take from the utility and the power they send back.",
+            "In an opinion by Judge Jeffrey Sklar, the panel found that regulators could not approve the new billing setup because it conflicted with those rules, which remain legally binding.",
+            "The commission and the cooperative argued that the newer setup is needed to recover fixed costs for grid infrastructure. They said traditional net metering forces customers without solar to subsidize those who generate their own power.",
+            "The court did not settle that policy debate. It found that the commission had skipped the required rulemaking process. Regulators had signaled in an earlier decision, known as the Value of Solar decision, that they planned to move away from net metering, but they never formally amended or repealed the 2009 rules.",
+            "\"The net-metering rules remain in effect today, despite their conflict with the policy adopted in the Value of Solar decision,\" Judge Sklar wrote."
           ]
         },
         {
-          "heading": "What it means for Arizona utility customers",
+          "heading": "Both 2026 reversals turned on procedure, not solar policy",
           "paragraphs": [
-            "For businesses and other non-residential customers in Sulphur Springs' southern Arizona territory considering rooftop solar, the remand pauses the lower export-credit model unless and until the commission revisits the case or formally changes its underlying rules. Neither the commission nor Sulphur Springs had announced whether they would appeal the ruling to the Arizona Supreme Court.",
-            "More broadly, the decision signals to Arizona utilities and ratepayers that policy statements alone cannot override codified Corporation Commission regulations. Until regulators complete formal rulemaking or the state Supreme Court weighs in on the parallel Arizona Public Service appeal, solar billing rules in Arizona remain subject to court scrutiny."
+            "Earlier this year, the Court of Appeals twice blocked a separate commission order. That order allowed Arizona Public Service to charge residential rooftop solar customers an extra $2 to $3 a month.",
+            "In June, after a challenge backed by Attorney General Kris Mayes and solar and consumer advocates, the court vacated that surcharge because it had been adopted without proper public notice.",
+            "Even after those rulings, commissioners voted in December to keep the court-blocked fee in a new Arizona Public Service rate order. The utility appealed the case to the Arizona Supreme Court on Dec. 14.",
+            "In both disputes, the appeals court focused on how the commission reached its decision, not on whether solar customers should pay more."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Watch for whether the commission or the cooperative appeals this ruling to the Arizona Supreme Court, and for how that court handles Arizona Public Service's appeal of the solar fee. Until regulators formally change the 2009 rules or the Supreme Court rules, solar billing decisions in Arizona remain open to court challenges over procedure."
           ]
         }
       ],
@@ -176,43 +224,331 @@
   "briefs": [
     {
       "beat": "national",
-      "title": "Federal executive departments and agencies close Dec. 24 under presidential order",
-      "summary": "President Trump issued an executive order closing federal executive departments and agencies and excusing employees from duty on Thursday, Dec. 24, 2026. Department heads retain authority to keep specific offices and personnel operating when required for national security, defense, or other essential public needs.",
+      "title": "Federal offices close today, Dec. 24, under an order from President Trump",
+      "summary": "President Trump signed an executive order on Dec. 11 closing federal executive departments and agencies and excusing employees from duty on Thursday, Dec. 24, the day before Christmas. Agency heads may keep certain offices open and require some employees to report for national security, defense, or other public needs.",
       "date": "2026-12-24",
       "source": "The White House",
-      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/"
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/",
+      "slug": "2026-12-24-federal-offices-christmas-eve-closure",
+      "headline": "Federal offices close today, Dec. 24, under an order from President Trump",
+      "deck": "Most federal workers get Christmas Eve off with holiday pay rules, but agencies can keep essential staff on duty.",
+      "sections": [
+        {
+          "heading": "Most federal workers have Christmas Eve off",
+          "paragraphs": [
+            "Most federal employees are off work today, Thursday, Dec. 24, the day before Christmas. President Trump ordered executive departments and agencies closed and their workers excused from duty.",
+            "The order, Executive Order 14444, was signed Dec. 11. It covers the executive branch."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "If you planned to visit a federal office, mail a passport application in person, or reach an agency by phone today, expect many offices to be closed. Services that agencies treat as essential may still operate.",
+            "For federal workers, the day counts as a holiday for pay and leave. The order places Dec. 24 within older rules that govern holiday pay and leave for federal employees, including a 1971 executive order and federal pay and leave statutes.",
+            "The U.S. Office of Personnel Management told agency leaders on Dec. 14 that the President designated the day as a holiday, except for employees who cannot be excused. OPM also released a memorandum explaining how pay and leave work for the day."
+          ]
+        },
+        {
+          "heading": "Some offices stay open for security and defense",
+          "paragraphs": [
+            "The closure is not absolute. Agency heads may decide that certain offices or installations, or parts of them, must remain open. They may also require certain employees to report for work.",
+            "Exceptions are allowed only when national security, defense, or another public need requires it. That leaves room for agencies that run security, defense, or other essential operations to keep staff on the job."
+          ]
+        },
+        {
+          "heading": "OPM carries out the order",
+          "paragraphs": [
+            "The order directs the director of OPM to take the actions needed to carry it out. It also says agencies must follow existing law and stay within available funding.",
+            "Employees with questions about their own pay or leave are told to contact their agency human resources office."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Christmas Day, Friday, Dec. 25, is a federal holiday. Workers who were required to report on Dec. 24 should check with their agency human resources office about holiday pay."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "The White House",
+          "title": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026 (Executive Order 14444, Dec. 11, 2026)",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/"
+        },
+        {
+          "name": "U.S. Office of Personnel Management",
+          "title": "OPM Memo: Closing of Federal Government Executive Departments and Agencies on Thursday, December 24, 2026 (Dec. 14, 2026)",
+          "url": "https://content.govdelivery.com/accounts/USOPM/bulletins/435a2e6"
+        }
+      ]
     },
     {
       "beat": "economy",
-      "title": "U.S. weekly jobless claims hold steady at 181,000 heading into Christmas",
-      "summary": "Initial applications for state unemployment benefits remained unchanged at 181,000 for the week ending Dec. 19 in a Labor Department report released a day early for the holiday. The four-week moving average edged down to 184,500 from 187,000, and continuing claims also declined.",
+      "title": "New jobless claims hold at 181,000, and continuing claims fall before Christmas",
+      "summary": "Initial applications for state unemployment benefits stayed at 181,000 for the week ending Dec. 19, in a Labor Department report released a day early for the holiday. The four-week average of new claims edged down to 184,500 from 187,000, and continuing claims also declined.",
       "date": "2026-12-23",
       "source": "STL.News",
-      "url": "https://www.stl.news/us-jobless-claims-december-23-2026/"
+      "url": "https://www.stl.news/us-jobless-claims-december-23-2026/",
+      "slug": "2026-12-24-jobless-claims-181000",
+      "headline": "New jobless claims hold at 181,000, and continuing claims fall before Christmas",
+      "deck": "The four-week average of new claims fell to its lowest level since 1969, though problems at some state unemployment systems make the numbers harder to read.",
+      "sections": [
+        {
+          "heading": "Layoff filings stay near their low for the year",
+          "paragraphs": [
+            "New filings for unemployment benefits stayed at 181,000 last week, a level not beaten at any point this year. The Labor Department released the weekly report on Wednesday, Dec. 23, a day early because of the holiday.",
+            "The figure covers the week ending Dec. 19 and is adjusted for seasonal patterns. Economists had expected claims to rise to 190,000. It was the third week this year at 181,000."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Weekly claims are one of the fastest reads on layoffs. A low, steady number suggests employers are not cutting workers in large numbers heading into the new year.",
+            "That does not mean jobs are easy to find. In November, employers cut 6,000 jobs, a change the Bureau of Labor Statistics described as essentially flat, and the unemployment rate was 4.0%. Companies can avoid layoffs and still hire slowly."
+          ]
+        },
+        {
+          "heading": "The four-week average is the lowest since 1969",
+          "paragraphs": [
+            "Because one week can swing, economists watch the average of the last four weeks. That average slipped to 184,500 from 187,000, the lowest since June 1969.",
+            "A year earlier, new claims were 215,000 in the comparable week, and the four-week average was 222,500."
+          ]
+        },
+        {
+          "heading": "Fewer people are still collecting benefits",
+          "paragraphs": [
+            "Continuing claims, which count people still receiving regular state benefits, dropped by 19,000, to 1.652 million, for the week ending Dec. 12. That was the lowest since February 2023. Continuing claims are reported one week behind new claims.",
+            "A drop can mean people found work. It can also mean some people used up their benefits or stopped filing weekly certifications."
+          ]
+        },
+        {
+          "heading": "State system outages cloud the count",
+          "paragraphs": [
+            "Cyberattacks have knocked out unemployment systems in some states, which makes the national figures harder to interpret. Connecticut took its ReEmployCT system offline on Dec. 13, and a planned partial reopening on Dec. 22 was delayed after security problems turned up in testing.",
+            "Maryland has faced a similar interruption to its BEACON system. The federal report does not say how much these outages affected national totals. Delayed filings could show up in later reports."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "The next weekly claims report is due after the holiday. The broader test comes Jan. 8, 2027, when the Bureau of Labor Statistics releases the December jobs report."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "STL.News",
+          "title": "U.S. Jobless Claims Hold at 181,000 Before Christmas (Dec. 23, 2026)",
+          "url": "https://www.stl.news/us-jobless-claims-december-23-2026/"
+        },
+        {
+          "name": "StockAnalysis",
+          "title": "US jobless claims hold at 181,000 as four-week average falls to lowest since 1969 (Dec. 23, 2026)",
+          "url": "https://stockanalysis.com/news/jobless-claims-december-23-2026/"
+        },
+        {
+          "name": "MarketReview",
+          "title": "U.S. Weekly Jobless Claims Hold at 181,000 as Continuing Claims Decline (Dec. 23, 2026)",
+          "url": "https://www.marketreview.com/news/us-weekly-jobless-claims/"
+        }
+      ]
     },
     {
       "beat": "defense-aviation",
-      "title": "FAA pauses scheduled maintenance and construction projects through Dec. 28 for holiday travel",
-      "summary": "The Federal Aviation Administration suspended all scheduled maintenance and FAA-managed construction, installation, and renovation work from Dec. 23 through Dec. 28 during what officials project as the busiest holiday air travel period in 20 years. The pause includes telecommunications upgrades of the kind linked to a Nov. 13 outage that disrupted roughly 1.5 million passengers nationwide.",
+      "title": "FAA halts scheduled maintenance through Dec. 28 during a 20-year holiday travel peak",
+      "summary": "The Federal Aviation Administration paused all scheduled maintenance and FAA-managed construction, installation, and renovation work from Dec. 23 through Dec. 28, during a holiday travel stretch officials expect to be the busiest in two decades. The pause covers telecommunications upgrades of the kind blamed for a Nov. 13 outage that disrupted travel for about 1.5 million passengers.",
       "date": "2026-12-22",
       "source": "The Washington Sun",
-      "url": "https://www.washingtonsun.com/agencies/faa-pauses-maintenance-holiday-travel-season"
+      "url": "https://www.washingtonsun.com/agencies/faa-pauses-maintenance-holiday-travel-season",
+      "slug": "2026-12-24-faa-holiday-maintenance-pause",
+      "headline": "FAA halts scheduled maintenance through Dec. 28 during a 20-year holiday travel peak",
+      "deck": "The pause covers the telecom upgrades tied to November's nationwide ground stop, though storms are still delaying thousands of Christmas Eve flights.",
+      "sections": [
+        {
+          "heading": "Air traffic systems get a holiday break from planned work",
+          "paragraphs": [
+            "The Federal Aviation Administration has stopped planned maintenance and construction on its systems through Dec. 28, aiming to avoid another breakdown during the holiday rush.",
+            "The agency said planned maintenance would stop, along with construction, installation, removal and renovation projects it manages, starting Dec. 23 and lasting through Dec. 28. Some projects tied to the new air traffic control system are exempt. The FAA also said it did not expect any work converting copper lines to fiber during the coming two travel weeks."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "If you are flying this week, the pause is meant to lower the chance that planned technical work causes delays. It does not protect flights from weather.",
+            "Storms disrupted Christmas Eve travel on Thursday. High winds led to ground stops at New York City's three major airports in the morning, and Newark and Kennedy airports later remained under ground delay programs. Wednesday brought more than 10,000 flight delays and 400 cancellations nationwide, according to The Associated Press."
+          ]
+        },
+        {
+          "heading": "November's outage still shapes the agency's choices",
+          "paragraphs": [
+            "On Nov. 13, a network failure halted flights for five hours, and more than 18,000 flights were eventually canceled. About 1.5 million passengers were affected. A project converting the FAA's telecommunications system from copper to fiber was cited as the cause.",
+            "Transportation Secretary Sean Duffy faced questions from lawmakers earlier this month about why maintenance was approved on a heavy travel day before that ground stop. He has stressed the urgency of modernizing air traffic control and said the aviation system remains safe."
+          ]
+        },
+        {
+          "heading": "Record crowds and higher fares raise the stakes",
+          "paragraphs": [
+            "More than 305,000 flights are expected to carry passengers during the seven-day holiday period, which officials call the busiest Christmas travel stretch in 20 years.",
+            "Fares are higher too. AAA said a typical domestic round trip cost $1,000 this week, 14% more than a year ago.",
+            "Henry Harteveldt, founder of the travel analysis firm Atmosphere Research Group, said travelers have been anxious about another ground stop since Nov. 13."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "The maintenance pause runs through Monday, Dec. 28, covering the return trip for many holiday travelers. Weather forecasts and FAA delay programs will decide how smoothly those flights run."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Washington Sun",
+          "title": "FAA to Pause Maintenance During Holiday Travel Time to Avoid Disruption (Dec. 22, 2026)",
+          "url": "https://www.washingtonsun.com/agencies/faa-pauses-maintenance-holiday-travel-season"
+        },
+        {
+          "name": "NewsNation",
+          "title": "Christmas Eve travel disrupted as storms delay thousands of flights (Dec. 24, 2026)",
+          "url": "https://www.newsnationnow.com/travel/holiday-travel-tracker-2026/"
+        }
+      ]
     },
     {
       "beat": "science-tech",
-      "title": "NRC reports three advanced reactor construction permits in 2026 nuclear licensing summary",
-      "summary": "The U.S. Nuclear Regulatory Commission said in a Dec. 23 year-end summary that it issued construction permits for three advanced reactor projects and licensed new domestic nuclear fuel capabilities during 2026. NRC Chairman Ho K. Nieh said the agency also modernized licensing and safety oversight processes while working to preserve existing generating capacity.",
+      "title": "Nuclear regulators approved construction of three advanced reactors in 2026",
+      "summary": "The U.S. Nuclear Regulatory Commission said in a Dec. 23 year-end summary that it approved construction permits for three advanced reactor projects and licensed new domestic nuclear fuel capabilities in 2026. NRC Chairman Ho K. Nieh said the agency also modernized licensing and safety oversight while working to preserve existing generating capacity.",
       "date": "2026-12-23",
       "source": "U.S. Nuclear Regulatory Commission",
-      "url": "https://www.nrc.gov/about-nrc/news-releases/2026/26-086"
+      "url": "https://www.nrc.gov/about-nrc/news-releases/2026/26-086",
+      "slug": "2026-12-24-nrc-advanced-reactor-permits-2026",
+      "headline": "Nuclear regulators approved construction of three advanced reactors in 2026",
+      "deck": "The permits cover projects in Wyoming, Texas, and Tennessee, and the Tennessee approval is the first U.S. permit to build a commercial small modular reactor.",
+      "sections": [
+        {
+          "heading": "Three advanced reactor projects cleared to start construction",
+          "paragraphs": [
+            "Three advanced nuclear reactor projects won permission to begin construction in 2026, the U.S. Nuclear Regulatory Commission said in a year-end summary released Dec. 23.",
+            "One permit is for TerraPower's Natrium design, planned near Kemmerer, Wyoming. Another covers X-energy's Xe-100 reactors at a Dow site in Seadrift, Texas. The third is for the Tennessee Valley Authority's BWRX-300 at Clinch River, Tennessee.",
+            "With the Tennessee decision, regulators for the first time cleared construction of a commercial small modular reactor in the U.S. Reviewers wrapped up that application in roughly 14 months, beating their published timeline by four months."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "A construction permit is an early step, not a power plant. These projects still have to be built and licensed to operate before they add electricity to the grid.",
+            "The decisions matter for future power supply because electricity demand is growing, and nuclear plants produce power without burning fossil fuels. The NRC says it does not decide whether a project is commercially viable or can get financing."
+          ]
+        },
+        {
+          "heading": "Fuel supply and older plants got attention too",
+          "paragraphs": [
+            "The agency licensed Global Laser Enrichment to build and operate a laser uranium enrichment facility in McCracken County, Kentucky. It would be the first commercial plant to enrich uranium with lasers, and the approval is the NRC's first for a new commercial enrichment facility in over ten years. The plant would recover usable uranium from depleted stockpiles and enrich uranium for reactor fuel.",
+            "The NRC also licensed the first commercial facility to make TRISO fuel, a fuel designed for advanced reactors.",
+            "On existing plants, the NRC completed 11 reactor license renewals in fiscal year 2026, preserving about 11 gigawatts of generating capacity. It also cleared the Palisades nuclear plant in Michigan to restart, the first time a U.S. nuclear plant that had entered decommissioning came back to operational status."
+          ]
+        },
+        {
+          "heading": "Rule changes aim to make reviews more predictable",
+          "paragraphs": [
+            "The agency finalized Part 53, a licensing framework meant to give advanced reactors a more flexible path. It also finalized a rule letting applicants use technical data from reactor demonstration programs run by the Department of Energy or the Department of War, while the NRC keeps its own safety decisions.",
+            "NRC Chairman Ho K. Nieh called 2026 a historic year for licensing and regulatory reform and said the agency would build on that momentum in 2027."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Watch whether the three permitted projects move into construction on schedule, and whether the Kentucky enrichment plant meets its license conditions as it is built."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "U.S. Nuclear Regulatory Commission",
+          "title": "NRC Delivers Historic Licensing Results and Modernizes Nuclear Safety Regulations in 2026 (Dec. 23, 2026)",
+          "url": "https://www.nrc.gov/about-nrc/news-releases/2026/26-086"
+        },
+        {
+          "name": "U.S. Nuclear Regulatory Commission",
+          "title": "NRC Licenses World's First Commercial Laser Uranium Enrichment Plant (Nov. 30, 2026)",
+          "url": "https://www.nrc.gov/about-nrc/news-releases/2026/26-085"
+        },
+        {
+          "name": "U.S. Nuclear Regulatory Commission",
+          "title": "NRC Finalizes Rule to Streamline Licensing for Reactor Designs Tested by DOE or DOW (Oct. 22, 2026)",
+          "url": "https://www.nrc.gov/about-nrc/news-releases/2026/26-081"
+        }
+      ]
     },
     {
       "beat": "arizona-southwest",
-      "title": "California water agencies back $5.14 billion Arizona tribal settlement and two-year Colorado River pact",
-      "summary": "The Colorado River Board of California unanimously endorsed the proposed Northeastern Arizona Indian Water Rights Settlement Act, which would fund $5.14 billion in water infrastructure for the Navajo Nation, Hopi Tribe, and San Juan Southern Paiute Tribe if passed by Congress. Hours earlier, the Metropolitan Water District of Southern California approved a temporary water-sharing pact with Arizona and Nevada to absorb mandatory federal reductions in 2027 and 2028.",
+      "title": "California backs $5.14 billion water plan for three Arizona tribes",
+      "summary": "California's Colorado River board unanimously endorsed a proposed settlement that would fund $5.14 billion in water infrastructure for the Navajo Nation, Hopi Tribe, and San Juan Southern Paiute Tribe if Congress passes it. Earlier that day, Southern California's largest water wholesaler approved a temporary sharing deal with Arizona and Nevada for federally required cuts in 2027 and 2028.",
       "date": "2026-12-23",
       "source": "Lake Powell Chronicle",
-      "url": "https://lakepowellchronicle.com/stories/new-colorado-river-deals-bring-514b-tribal-water-push-temporary-cuts-and-new-rules-for-lake,134530"
+      "url": "https://lakepowellchronicle.com/stories/new-colorado-river-deals-bring-514b-tribal-water-push-temporary-cuts-and-new-rules-for-lake,134530",
+      "slug": "2026-12-24-california-backs-arizona-tribal-water-settlement",
+      "headline": "California backs $5.14 billion water plan for three Arizona tribes",
+      "deck": "About one in three Navajo residents lacks running water at home. The settlement still needs Congress to pass and fund it.",
+      "sections": [
+        {
+          "heading": "California adds its support to a long-stalled settlement",
+          "paragraphs": [
+            "About one of every three people on the Navajo Nation has no running water at home and must haul it in barrels and buckets. A proposed settlement would pay for pipelines and wells to change that, and California's top Colorado River board now backs it.",
+            "On Dec. 9 in Las Vegas, California's Colorado River board gave unanimous support to the Northeastern Arizona Indian Water Rights Settlement. The board urged Congress to pass and fully fund the legislation. Leaders of all three tribes attended, including Navajo Nation President Buu Nygren and Hopi Tribe Chairman Lamar Keevama."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "For families on the Navajo and Hopi reservations who haul water, the settlement would fund wells, treatment plants, and pipelines, including a regional pipeline from Lake Powell. On the Hopi reservation, roughly 30% of residents lack running water as well.",
+            "For Arizona cities and farms, a separate two-year deal on river cuts shapes how much Colorado River water flows through the Central Arizona Project in 2027 and 2028."
+          ]
+        },
+        {
+          "heading": "The deal would also give one tribe its own land",
+          "paragraphs": [
+            "The legislation would settle the three tribes' claims to the Colorado River, the Little Colorado River, and groundwater, and authorize about $5.14 billion in federal funding. It would also approve a 2000 treaty giving the San Juan Southern Paiute Tribe about 5,400 acres. That tribe is Arizona's only federally recognized tribe without its own reservation.",
+            "Senator Mark Kelly of Arizona, in a video message, named passage of the bill as a top priority."
+          ]
+        },
+        {
+          "heading": "A two-year pact covers mandatory river cuts",
+          "paragraphs": [
+            "Earlier that day, the Metropolitan Water District of Southern California signed off on a sharing agreement with Arizona and Nevada. An August decision by Interior Secretary Doug Burgum requires the Lower Basin states to reduce use by 1.25 million acre-feet annually beginning in 2027.",
+            "Under the pact, Arizona would reduce its use by 760,000 acre-feet each year, and Nevada by 50,000 acre-feet. Inside Arizona, the steepest Central Arizona Project reductions would fall mainly on non-Indian farm users, largely shielding city water providers and tribal settlements in 2027 and 2028."
+          ]
+        },
+        {
+          "heading": "Hurdles remain in Congress and in court",
+          "paragraphs": [
+            "Colorado, New Mexico, Utah and Wyoming, the four Upper Basin states, have held back support. Their objection centers on provisions that would let the Navajo Nation and Hopi Tribe lease some Upper Basin water to off-reservation users in Arizona. The Interior Department has said it supports bringing clean water to the region but is concerned about the $5.14 billion cost.",
+            "Arizona and Nevada are also suing the Interior Department over rules that protect Lake Powell's elevation."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "The new Congress will decide whether the settlement moves forward. Arizona lawmakers convene in January, when the state could authorize its water department to formally join the two-year shortage pact. The temporary deal runs through the end of 2028."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Lake Powell Chronicle",
+          "title": "New Colorado River deals bring $5.14B tribal water push, temporary cuts — and new rules for Lake Powell (Dec. 23, 2026)",
+          "url": "https://lakepowellchronicle.com/stories/new-colorado-river-deals-bring-514b-tribal-water-push-temporary-cuts-and-new-rules-for-lake,134530"
+        },
+        {
+          "name": "Colorado River Board of California",
+          "title": "Colorado River Board of California Urges Congressional Approval of Historic Tribal Water Rights Settlement (Dec. 9, 2026)",
+          "url": "https://crb.ca.gov/2026/12/colorado-river-board-of-california-urges-congressional-approval-of-historic-tribal-water-rights-settlement/"
+        },
+        {
+          "name": "Los Angeles Times",
+          "title": "'Water is life': Arizona tribes get support from California in push for water (Dec. 10, 2026)",
+          "url": "https://www.latimes.com/environment/story/2026-12-10/arizona-tribes-water-deal"
+        }
+      ]
     }
   ]
 }

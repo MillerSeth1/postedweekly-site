@@ -9,6 +9,14 @@ Edition data format (news/data/<date>.json):
             slug, beat, headline, deck, summary, date, sections [{heading, paragraphs[]}],
             sources [{name, title, url}]
   briefs    compact Daily U.S. Brief items: beat, title, summary, date, source, url
+            Optional full article for a brief item (required for every brief from
+            the Dec 24, 2026 edition on): slug, headline (defaults to title), deck,
+            sections [{heading, paragraphs[]}], sources [{name, title, url}].
+            When a brief has a slug and sections, its headline and a
+            "Read the full story" link on the edition pages go to
+            /news/<slug>.html instead of the outside source, and the builder
+            writes that article page. Outside sources then appear only in the
+            article's Sources box.
 
 Writes news/<slug>.html for every article, news/<date>.html for the edition, and
 (if the date is the newest in news/editions.json) rewrites news/index.html with
@@ -261,7 +269,34 @@ def feature_card(a, lead=False):
       </article>"""
 
 
+def brief_has_article(s):
+    return bool(s.get("slug") and s.get("sections"))
+
+
+def brief_as_article(s):
+    """Adapt a brief item that carries its own article to the article format."""
+    a = dict(s)
+    a["headline"] = s.get("headline") or s["title"]
+    a["deck"] = s.get("deck") or s.get("summary", "")
+    if not a.get("sources"):
+        a["sources"] = [{"name": s.get("source", ""), "title": s.get("source", "Original report"), "url": s["url"]}]
+    return a
+
+
+def edition_articles(ed):
+    """Lead articles plus brief items that carry their own full article."""
+    return list(ed["articles"]) + [brief_as_article(b) for b in ed.get("briefs", []) if brief_has_article(b)]
+
+
 def brief_card(s):
+    if brief_has_article(s):
+        href = f"/news/{s['slug']}.html"
+        return f"""      <article class="news-card brief-card" data-beat="{s['beat']}">
+        <p class="news-meta">{beat_pill(s['beat'])}<span class="orig-label">Posted Weekly original</span><time datetime="{s['date']}">{short_date(s['date'])}</time></p>
+        <h3 class="news-title"><a href="{href}">{E(s['title'])}</a></h3>
+        <p class="news-sum">{E(s['summary'])}</p>
+        <p class="news-src"><a href="{href}">Read the full story <span aria-hidden="true">&rarr;</span></a></p>
+      </article>"""
     return f"""      <article class="news-card brief-card" data-beat="{s['beat']}">
         <p class="news-meta">{beat_pill(s['beat'])}<time datetime="{s['date']}">{short_date(s['date'])}</time></p>
         <h3 class="news-title"><a href="{E(s['url'])}" target="_blank" rel="noopener">{E(s['title'])}</a></h3>
@@ -287,7 +322,7 @@ def render_v2(ed, editions, canonical_path):
         "datePublished": d, "isAccessibleForFree": True,
         "publisher": {"@type": "Organization", "name": "Posted Weekly", "url": BASE + "/"},
         "hasPart": [{"@type": "NewsArticle", "headline": a["headline"], "url": f"{BASE}/news/{a['slug']}.html", "datePublished": a["date"]} for a in arts]
-                   + [{"@type": "NewsArticle", "headline": b["title"], "url": b["url"], "datePublished": b["date"]} for b in briefs],
+                   + [{"@type": "NewsArticle", "headline": b["title"], "url": (f"{BASE}/news/{b['slug']}.html" if brief_has_article(b) else b["url"]), "datePublished": b["date"]} for b in briefs],
     }
     return f"""{head(title, desc, canon, ld)}
 <body class="news-page">
@@ -329,7 +364,7 @@ def render_v2(ed, editions, canonical_path):
       <div>
         <p class="eyebrow">Also today</p>
         <h2 id="brief-title">Daily U.S. Brief</h2>
-        <p class="section-intro">Other notable U.S. stories from this edition, in brief. Each item links to the original reporting.</p>
+        <p class="section-intro">{"Other notable U.S. stories from this edition, in brief. Each item links to our full Posted Weekly article." if briefs and all(brief_has_article(b) for b in briefs) else "Other notable U.S. stories from this edition, in brief. Each item links to the original reporting."}</p>
       </div>
     </div>
     <div class="news-grid brief-grid">
@@ -354,7 +389,7 @@ def render_v2(ed, editions, canonical_path):
 """
 
 
-def render_article(a, ed, editions):
+def render_article(a, ed, editions, edition_all=None):
     d = ed["date"]
     canon = f"{BASE}/news/{a['slug']}.html"
     title = f"{a['headline']} | Posted Weekly News"
@@ -369,7 +404,13 @@ def render_article(a, ed, editions):
                 body.append(f'    <p class="bottom-line"><strong>Bottom line:</strong>{E(p[len("Bottom line:"):])}</p>')
             else:
                 body.append(f"    <p>{E(p)}</p>")
-    others = [o for o in ed["articles"] if o["slug"] != a["slug"]]
+    pool = edition_all if edition_all is not None else ed["articles"]
+    others = [o for o in pool if o["slug"] != a["slug"]]
+    if edition_all is not None:
+        # Keep the list manageable: other lead articles first, then brief articles.
+        leads = [o for o in ed["articles"] if o["slug"] != a["slug"]]
+        rest = [o for o in others if o not in leads]
+        others = (leads + rest)[:5]
     more = "\n".join(
         f'      <li><a href="/news/{o["slug"]}.html"><span class="news-meta">{beat_pill(o["beat"])}</span><span class="more-title">{E(o["headline"])}</span></a></li>'
         for o in others)
@@ -481,6 +522,21 @@ def render_v1(ed, editions, canonical_path):
 """
 
 
+def update_sitemap(d, articles):
+    """Add any missing news URLs (edition page and every article page) to sitemap.xml."""
+    path = os.path.join(SITE, "sitemap.xml")
+    if not os.path.exists(path):
+        return
+    xml = open(path, encoding="utf-8").read()
+    wanted = [f"{BASE}/news/{d}.html"] + [f"{BASE}/news/{a['slug']}.html" for a in articles]
+    add = [u for u in wanted if f"<loc>{u}</loc>" not in xml]
+    if not add or "</urlset>" not in xml:
+        return
+    rows = "".join(f"  <url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u in add)
+    xml = xml.replace("</urlset>", rows + "</urlset>", 1)
+    open(path, "w", encoding="utf-8").write(xml)
+
+
 def main():
     src = sys.argv[1]
     ed = json.load(open(src, encoding="utf-8"))
@@ -497,9 +553,15 @@ def main():
             "headline_count": len(ed["articles"]) + len(ed["briefs"]),
             "articles": [f"news/{a['slug']}.html" for a in ed["articles"]],
         })
-        for a in ed["articles"]:
+        all_articles = edition_articles(ed)
+        brief_articles = all_articles[len(ed["articles"]):]
+        if brief_articles:
+            entry["articles"] += [f"news/{a['slug']}.html" for a in brief_articles]
+            entry["brief_article_count"] = len(brief_articles)
+        for a in all_articles:
             with open(os.path.join(HERE, f"{a['slug']}.html"), "w", encoding="utf-8") as f:
-                f.write(render_article(a, ed, index["editions"]))
+                f.write(render_article(a, ed, index["editions"], all_articles if brief_articles else None))
+        update_sitemap(d, all_articles)
     else:
         entry.update({
             "underreported_count": len(ed["underreported"]),
@@ -519,7 +581,8 @@ def main():
     with open(idx_path, "w", encoding="utf-8") as f:
         json.dump(index, f, indent=2)
         f.write("\n")
-    print(f"built news/{d}.html" + (f" and {len(ed['articles'])} articles" if v2 else "") + f"; latest={index['latest']}")
+    extra = f" and {len(edition_articles(ed))} articles" if v2 else ""
+    print(f"built news/{d}.html" + extra + f"; latest={index['latest']}")
 
 
 if __name__ == "__main__":

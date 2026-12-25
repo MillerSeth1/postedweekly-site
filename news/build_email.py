@@ -87,6 +87,21 @@ def subject_for(ed, limit=90):
     return prefix + cut.rstrip(",;:") + "\u2026"
 
 
+def button(url, label):
+    """A clear, tappable button (bulletproof table cell) for email clients."""
+    return f"""<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:4px 0 0 0;"><tr>
+              <td style="background-color:{GREEN};border-radius:999px;">
+                <a href="{url}" style="display:inline-block;padding:12px 22px;font-family:{SANS};font-size:15px;line-height:20px;font-weight:700;color:#FFFFFF;text-decoration:none;">{label} &rarr;</a>
+              </td></tr></table>"""
+
+
+def brief_url(b):
+    """Our own article page when the brief carries a full article, else the outside source."""
+    if b.get("slug") and b.get("sections"):
+        return f"{BASE}/news/{b['slug']}.html"
+    return E(b["url"])
+
+
 def beat(b):
     return BEATS.get(b, E(b.replace("-", " ").title()))
 
@@ -107,17 +122,21 @@ def render_html(ed):
             <h2 style="margin:6px 0 10px 0;font-family:{SERIF};font-size:25px;line-height:31px;font-weight:600;color:{GREEN_DARK};">
               <a href="{url}" style="color:{GREEN_DARK};text-decoration:none;">{E(a['headline'])}</a></h2>
             <p style="margin:0 0 12px 0;font-family:{SANS};font-size:16px;line-height:25px;color:{INK};">{E(short_deck(a))}</p>
-            <a href="{url}" style="font-family:{SANS};font-size:15px;line-height:20px;font-weight:700;color:{GREEN};text-decoration:underline;">Read the full article &rarr;</a>
+            {button(url, "Read the full article")}
           </td></tr>""")
 
     brief_rows = []
     for b in briefs:
+        if b.get("slug") and b.get("sections"):
+            brief_link = button(brief_url(b), "Read the full story")
+        else:
+            brief_link = f"""<a href="{E(b['url'])}" style="font-family:{SANS};font-size:14px;line-height:20px;color:{GREEN};text-decoration:underline;">Source: {E(b.get('source','original report'))}</a>"""
         brief_rows.append(f"""
             <tr><td style="padding:0 0 18px 0;">
               <div style="font-family:{SANS};font-size:11px;line-height:15px;letter-spacing:1.1px;text-transform:uppercase;color:{TERRA};font-weight:700;">{beat(b.get('beat',''))}</div>
-              <div style="margin:3px 0 4px 0;font-family:{SERIF};font-size:19px;line-height:25px;font-weight:600;color:{GREEN_DARK};">{E(b['title'])}</div>
-              <p style="margin:0 0 4px 0;font-family:{SANS};font-size:15px;line-height:23px;color:{INK};">{E(b.get('summary',''))}</p>
-              <a href="{E(b['url'])}" style="font-family:{SANS};font-size:14px;line-height:20px;color:{GREEN};text-decoration:underline;">Source: {E(b.get('source','original report'))}</a>
+              <div style="margin:3px 0 4px 0;font-family:{SERIF};font-size:19px;line-height:25px;font-weight:600;color:{GREEN_DARK};"><a href="{brief_url(b)}" style="color:{GREEN_DARK};text-decoration:none;">{E(b['title'])}</a></div>
+              <p style="margin:0 0 8px 0;font-family:{SANS};font-size:15px;line-height:23px;color:{INK};">{E(b.get('summary',''))}</p>
+              {brief_link}
             </td></tr>""")
 
     brief_block = ""
@@ -182,7 +201,10 @@ def render_text(ed):
     if ed.get("briefs"):
         out += ["DAILY U.S. BRIEF", ""]
         for b in ed["briefs"]:
-            out += [f"- {b['title']}", f"  {b.get('summary','')}", f"  Source: {b.get('source','original report')} - {b['url']}", ""]
+            if b.get("slug") and b.get("sections"):
+                out += [f"- {b['title']}", f"  {b.get('summary','')}", f"  Read the full story: {BASE}/news/{b['slug']}.html", ""]
+            else:
+                out += [f"- {b['title']}", f"  {b.get('summary','')}", f"  Source: {b.get('source','original report')} - {b['url']}", ""]
     out += [f"Read the full edition: {BASE}/news/{d}.html", "", "--",
             FOOT_NOTE, ADDRESS.replace("\u00b7", "\u00b7"), ""]
     return "\n".join(out)
