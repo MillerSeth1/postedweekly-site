@@ -21,6 +21,8 @@ Edition data format (news/data/<date>.json):
 Writes news/<slug>.html for every article, news/<date>.html for the edition, and
 (if the date is the newest in news/editions.json) rewrites news/index.html with
 the same edition. Then updates news/editions.json.
+It also rewrites news/feed.xml (RSS 2.0, one item per article page, newest first,
+max 50), so the feed needs no manual step.
 
 Older editions that use "underreported" / "major" arrays are still rendered in
 the original layout.
@@ -58,7 +60,7 @@ NAV = """<header class="top"><div class="wrap">
 
 FOOTER = """<footer><div class="wrap">
   <span class="brand">Posted Weekly</span>
-  <span>&copy; 2026 Posted Weekly &middot; <a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a> &middot; <a href="/plans.html">Work with us</a></span>
+  <span>&copy; 2026 Posted Weekly &middot; <a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a> &middot; <a href="/plans.html">Work with us</a> &middot; <a href="/news/feed.xml" type="application/rss+xml">RSS</a></span>
 </div></footer>"""
 
 SCRIPT = """<script>
@@ -255,6 +257,7 @@ def head(title, desc, canon, ld, og_type="website"):
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{canon}">
+<link rel="alternate" type="application/rss+xml" title="Posted Weekly News" href="https://postedweekly.com/news/feed.xml">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -580,6 +583,76 @@ def update_sitemap(d, articles):
     open(path, "w", encoding="utf-8").write(xml)
 
 
+# ---------------- RSS feed ----------------
+
+FEED_MAX_ITEMS = 50
+FEED_PATH = os.path.join(HERE, "feed.xml")
+BEAT_LABELS = {k: html.unescape(v) for k, v in BEATS}
+
+
+def rfc822(d, hour, minute=0):
+    """RFC 822 date for a YYYY-MM-DD date at a fixed Arizona time (-0700, no DST)."""
+    dt = datetime.datetime.combine(datetime.date.fromisoformat(d), datetime.time(hour, minute))
+    return dt.strftime("%a, %d %b %Y %H:%M:%S") + " -0700"
+
+
+def X(text):
+    return html.escape(str(text), quote=True)
+
+
+def build_feed():
+    """Write news/feed.xml (RSS 2.0) from every edition's article pages, newest first."""
+    idx_path = os.path.join(HERE, "editions.json")
+    index = json.load(open(idx_path, encoding="utf-8")) if os.path.exists(idx_path) else {"editions": []}
+    items = []
+    for e in sorted(index["editions"], key=lambda x: x["date"], reverse=True):
+        data_path = os.path.join(SITE, e["data"])
+        if not os.path.exists(data_path):
+            continue
+        ed = json.load(open(data_path, encoding="utf-8"))
+        if "articles" not in ed:
+            continue
+        listed = set(e.get("articles", []))
+        for pos, a in enumerate(edition_articles(ed)):
+            rel = f"news/{a['slug']}.html"
+            if listed and rel not in listed:
+                continue
+            if not os.path.exists(os.path.join(SITE, rel)):
+                continue
+            items.append((e["date"], pos, a, rel))
+    items = items[:FEED_MAX_ITEMS]
+    newest = items[0][0] if items else datetime.date.today().isoformat()
+    out = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">',
+        "  <channel>",
+        "    <title>Posted Weekly News</title>",
+        f"    <link>{BASE}/news/</link>",
+        "    <description>Original daily news from Posted Weekly: national, economy, defense and aviation, science and tech, and Arizona and Southwest stories, each written in our own words.</description>",
+        "    <language>en-us</language>",
+        f"    <lastBuildDate>{rfc822(newest, 8)}</lastBuildDate>",
+        f'    <atom:link href="{BASE}/news/feed.xml" rel="self" type="application/rss+xml"/>',
+    ]
+    for edate, pos, a, rel in items:
+        url = f"{BASE}/{rel}"
+        desc = a.get("deck") or a.get("summary", "")
+        out += [
+            "    <item>",
+            f"      <title>{X(a['headline'])}</title>",
+            f"      <link>{X(url)}</link>",
+            f'      <guid isPermaLink="true">{X(url)}</guid>',
+            f"      <pubDate>{rfc822(edate, 8)}</pubDate>",
+            f"      <description>{X(desc)}</description>",
+            f"      <category>{X(BEAT_LABELS.get(a['beat'], a['beat']))}</category>",
+            "      <dc:creator>Posted Weekly</dc:creator>",
+            "    </item>",
+        ]
+    out += ["  </channel>", "</rss>", ""]
+    with open(FEED_PATH, "w", encoding="utf-8") as f:
+        f.write("\n".join(out))
+    print(f"built news/feed.xml ({len(items)} items)")
+
+
 def main():
     src = sys.argv[1]
     ed = json.load(open(src, encoding="utf-8"))
@@ -624,6 +697,7 @@ def main():
     with open(idx_path, "w", encoding="utf-8") as f:
         json.dump(index, f, indent=2)
         f.write("\n")
+    build_feed()
     extra = f" and {len(edition_articles(ed))} articles" if v2 else ""
     print(f"built news/{d}.html" + extra + f"; latest={index['latest']}")
 

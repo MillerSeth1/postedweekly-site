@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Posted Weekly News</title>
+    <link>https://postedweekly.com/news/</link>
+    <description>Original daily news from Posted Weekly: national, economy, defense and aviation, science and tech, and Arizona and Southwest stories, each written in our own words.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 08:00:00 -0700</lastBuildDate>
+    <atom:link href="https://postedweekly.com/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Some legal U.S. workers could see smaller tax refunds in 2027 under a new IRS rule</title>
+      <link>https://postedweekly.com/news/2026-12-24-irs-refundable-tax-credits-rule.html</link>
+      <guid isPermaLink="true">https://postedweekly.com/news/2026-12-24-irs-refundable-tax-credits-rule.html</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 -0700</pubDate>
+      <description>Starting with 2026 returns filed next year, filers who are not U.S. citizens, U.S. nationals, or &quot;qualified aliens&quot; can no longer receive the refunded part of four major tax credits.</description>
+      <category>Economy</category>
+      <dc:creator>Posted Weekly</dc:creator>
+    </item>
+    <item>
+      <title>Whistleblowers who report fraud or sanctions evasion can earn 10% to 30% of penalties</title>
+      <link>https://postedweekly.com/news/2026-12-24-fincen-whistleblower-final-rule.html</link>
+      <guid isPermaLink="true">https://postedweekly.com/news/2026-12-24-fincen-whistleblower-final-rule.html</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 -0700</pubDate>
+      <description>FinCEN&#x27;s final whistleblower rule takes effect Jan. 22, 2027, and the Treasury bureau expects to start paying awards in June 2027. It is already accepting tips.</description>
+      <category>National</category>
+      <dc:creator>Posted Weekly</dc:creator>
+    </item>
+    <item>
+      <title>Court blocks a southern Arizona co-op from paying new business solar customers less</title>
+      <link>https://postedweekly.com/news/2026-12-24-arizona-appeals-court-solar-rates.html</link>
+      <guid isPermaLink="true">https://postedweekly.com/news/2026-12-24-arizona-appeals-court-solar-rates.html</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 -0700</pubDate>
+      <description>The court said regulators could not let Sulphur Springs Valley Electric Cooperative replace net metering for new non-residential solar customers without changing its own 2009 rules.</description>
+      <category>Arizona &amp; Southwest</category>
+      <dc:creator>Posted Weekly</dc:creator>
+    </item>
+    <item>
+      <title>Federal offices close today, Dec. 24, under an order from President Trump</title>
+      <link>https://postedweekly.com/news/2026-12-24-federal-offices-christmas-eve-closure.html</link>
+      <guid isPermaLink="true">https://postedweekly.com/news/2026-12-24-federal-offices-christmas-eve-closure.html</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 -0700</pubDate>
+      <description>Most federal workers get Christmas Eve off with holiday pay rules, but agencies can keep essential staff on duty.</description>
+      <category>National</category>
+      <dc:creator>Posted Weekly</dc:creator>
+    </item>
+    <item>
+      <title>New jobless claims hold at 181,000, and continuing claims fall before Christmas</title>
+      <link>https://postedweekly.com/news/2026-12-24-jobless-claims-181000.html</link>
+      <guid isPermaLink="true">https://postedweekly.com/news/2026-12-24-jobless-claims-181000.html</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 -0700</pubDate>
+      <description>The four-week average of new claims fell to its lowest level since 1969, though problems at some state unemployment systems make the numbers harder to read.</description>
+      <category>Economy</category>
+      <dc:creator>Posted Weekly</dc:creator>
+    </item>
+    <item>
+      <title>FAA halts scheduled maintenance through Dec. 28 during a 20-year holiday travel peak</title>
+      <link>https://postedweekly.com/news/2026-12-24-faa-holiday-maintenance-pause.html</link>
+      <guid isPermaLink="true">https://postedweekly.com/news/2026-12-24-faa-holiday-maintenance-pause.html</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 -0700</pubDate>
+      <description>The pause covers the telecom upgrades tied to November&#x27;s nationwide ground stop, though storms are still delaying thousands of Christmas Eve flights.</description>
+      <category>Defense &amp; Aviation</category>
+      <dc:creator>Posted Weekly</dc:creator>
+    </item>
+    <item>
+      <title>Nuclear regulators approved construction of three advanced reactors in 2026</title>
+      <link>https://postedweekly.com/news/2026-12-24-nrc-advanced-reactor-permits-2026.html</link>
+      <guid isPermaLink="true">https://postedweekly.com/news/2026-12-24-nrc-advanced-reactor-permits-2026.html</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 -0700</pubDate>
+      <description>The permits cover projects in Wyoming, Texas, and Tennessee, and the Tennessee approval is the first U.S. permit to build a commercial small modular reactor.</description>
+      <category>Science &amp; Tech</category>
+      <dc:creator>Posted Weekly</dc:creator>
+    </item>
+    <item>
+      <title>California backs $5.14 billion water plan for three Arizona tribes</title>
+      <link>https://postedweekly.com/news/2026-12-24-california-backs-arizona-tribal-water-settlement.html</link>
+      <guid isPermaLink="true">https://postedweekly.com/news/2026-12-24-california-backs-arizona-tribal-water-settlement.html</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 -0700</pubDate>
+      <description>About one in three Navajo residents lacks running water at home. The settlement still needs Congress to pass and fund it.</description>
+      <category>Arizona &amp; Southwest</category>
+      <dc:creator>Posted Weekly</dc:creator>
+    </item>
+    <item>
+      <title>SEC repeals the trade-through rule that has shaped U.S. stock trading since 2005</title>
+      <link>https://postedweekly.com/news/2026-12-23-sec-trade-through-rule.html</link>
+      <guid isPermaLink="true">https://postedweekly.com/news/2026-12-23-sec-trade-through-rule.html</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 -0700</pubDate>
+      <description>The repeal is final, but it does not take effect until June 21, 2027, and brokers still owe customers a duty of best execution.</description>
+      <category>Economy</category>
+      <dc:creator>Posted Weekly</dc:creator>
+    </item>
+    <item>
+      <title>ACA marketplace sign-ups are sliding for 2027, and price is only part of the story</title>
+      <link>https://postedweekly.com/news/2026-12-23-aca-2027-enrollment-premiums.html</link>
+      <guid isPermaLink="true">https://postedweekly.com/news/2026-12-23-aca-2027-enrollment-premiums.html</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 -0700</pubDate>
+      <description>Higher premiums, expired extra subsidies, new identity checks and a cyberattack are all shaping a difficult open enrollment season.</description>
+      <category>National</category>
+      <dc:creator>Posted Weekly</dc:creator>
+    </item>
+    <item>
+      <title>Navy&#x27;s first carrier-based drone tanker reaches its test base, with carrier trials next</title>
+      <link>https://postedweekly.com/news/2026-12-23-mq25-stingray-ferry-flight.html</link>
+      <guid isPermaLink="true">https://postedweekly.com/news/2026-12-23-mq25-stingray-ferry-flight.html</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 -0700</pubDate>
+      <description>The MQ-25A Stingray&#x27;s 875-mile flight tested remote control across long distances, but the harder test is landing on an aircraft carrier.</description>
+      <category>Defense &amp; Aviation</category>
+      <dc:creator>Posted Weekly</dc:creator>
+    </item>
+  </channel>
+</rss>

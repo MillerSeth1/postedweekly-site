@@ -475,3 +475,13 @@ Twice-weekly routine (Sunday and Wednesday mornings), before writing the next st
    Follow every rule in this file, including "Christian perspective only" and the accuracy rule.
 3. **Never send a reply email to the asker.** If a question seems to deserve a
    personal reply, mention it to Seth instead and let him decide.
+
+## RSS feed (added Dec 24, 2026)
+
+`bible/feed.xml` (https://postedweekly.com/bible/feed.xml) is the RSS 2.0 feed of the Bible studies,
+titled "Posted Weekly Bible Study". It lists one item per study page, newest first, up to the 50 most
+recent, and leaves out the printable guide pages. `bible/build_bible.py` rewrites it on every build
+(one study or `--all`), so the twice-weekly routine needs no manual feed step: just build the study as usual.
+Every Bible page, the guide pages, and the homepage carry a
+`<link rel="alternate" type="application/rss+xml">` tag for it, and the footer of the Bible pages has an "RSS" link.
+The news feed is `news/feed.xml`, rewritten by `news/build_news.py` the same way.

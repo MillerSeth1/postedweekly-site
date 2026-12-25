@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Posted Weekly Bible Study</title>
+    <link>https://postedweekly.com/bible/</link>
+    <description>In-depth Bible studies from Posted Weekly in the King James Version, published twice a week on Sunday and Wednesday mornings as we work through the Bible from Genesis to Revelation.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 07:00:00 -0700</lastBuildDate>
+    <atom:link href="https://postedweekly.com/bible/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>In the Beginning Was the Word: A Bible Study of John 1:1–18 (KJV)</title>
+      <link>https://postedweekly.com/bible/john-01-01-18.html</link>
+      <guid isPermaLink="true">https://postedweekly.com/bible/john-01-01-18.html</guid>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 -0700</pubDate>
+      <description>John opens his Gospel not in Bethlehem or at the Jordan, but before creation itself. Week 1 of our walk through the Gospel of John.</description>
+      <category>The Gospel of John</category>
+      <dc:creator>Posted Weekly</dc:creator>
+    </item>
+    <item>
+      <title>In the Beginning God Created: A Bible Study of Genesis 1:1–2:3 (KJV)</title>
+      <link>https://postedweekly.com/bible/genesis-01-01-02-03.html</link>
+      <guid isPermaLink="true">https://postedweekly.com/bible/genesis-01-01-02-03.html</guid>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 -0700</pubDate>
+      <description>The Bible opens with God, and with a world he calls into being by his word. Through the Bible, Genesis, Study 1.</description>
+      <category>Genesis</category>
+      <dc:creator>Posted Weekly</dc:creator>
+    </item>
+  </channel>
+</rss>

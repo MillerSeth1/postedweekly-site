@@ -16,6 +16,9 @@ twice weekly on Sunday and Wednesday). Series studies carry
 "series": "Through the Bible", "book", and "study" (study number within the book).
 A study with "standalone": true (such as the earlier John 1:1-18 study) is not
 part of the series and is listed under "Standalone studies".
+
+Every build also rewrites bible/feed.xml (RSS 2.0, one item per study page, newest
+first, max 50; printable guides are not included), so the feed needs no manual step.
 """
 import html, json, os, sys, glob, datetime
 
@@ -47,7 +50,7 @@ NAV = """<header class="top"><div class="wrap">
 
 FOOTER = """<footer><div class="wrap">
   <span class="brand">Posted Weekly</span>
-  <span>&copy; 2026 Posted Weekly &middot; <a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a> &middot; <a href="/plans.html">Work with us</a></span>
+  <span>&copy; 2026 Posted Weekly &middot; <a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a> &middot; <a href="/plans.html">Work with us</a> &middot; <a href="/bible/feed.xml" type="application/rss+xml">RSS</a></span>
 </div></footer>"""
 
 SERIES_NAME = "Through the Bible"
@@ -172,6 +175,7 @@ def head(title, desc, canon, ld, og_type):
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{canon}">
+<link rel="alternate" type="application/rss+xml" title="Posted Weekly Bible Study" href="https://postedweekly.com/bible/feed.xml">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -854,6 +858,7 @@ def render_guide(s):
 <meta name="description" content="{E('Printable study guide for ' + s['passage'] + ' (KJV), with the key verse, passage, reflection questions, practices, and prayer.')}">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="{BASE}/bible/{s['slug']}.html">
+<link rel="alternate" type="application/rss+xml" title="Posted Weekly Bible Study" href="https://postedweekly.com/bible/feed.xml">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -914,6 +919,60 @@ def render_guide(s):
 """
 
 
+# ---------------- RSS feed ----------------
+
+FEED_MAX_ITEMS = 50
+FEED_PATH = os.path.join(HERE, "feed.xml")
+
+
+def rfc822(d, hour, minute=0):
+    """RFC 822 date for a YYYY-MM-DD date at a fixed Arizona time (-0700, no DST)."""
+    dt = datetime.datetime.combine(datetime.date.fromisoformat(d), datetime.time(hour, minute))
+    return dt.strftime("%a, %d %b %Y %H:%M:%S") + " -0700"
+
+
+def X(text):
+    return html.escape(str(text), quote=True)
+
+
+def build_feed(studies):
+    """Write bible/feed.xml (RSS 2.0) with one item per study page (not the printable guides)."""
+    studies = [s for s in studies if os.path.exists(os.path.join(HERE, f"{s['slug']}.html"))]
+    studies.sort(key=lambda s: (s["date"], int(s.get("study", s.get("week", 0)) or 0), s["slug"]), reverse=True)
+    studies = studies[:FEED_MAX_ITEMS]
+    newest = studies[0]["date"] if studies else datetime.date.today().isoformat()
+    out = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">',
+        "  <channel>",
+        "    <title>Posted Weekly Bible Study</title>",
+        f"    <link>{BASE}/bible/</link>",
+        "    <description>In-depth Bible studies from Posted Weekly in the King James Version, published twice a week on Sunday and Wednesday mornings as we work through the Bible from Genesis to Revelation.</description>",
+        "    <language>en-us</language>",
+        f"    <lastBuildDate>{rfc822(newest, 7)}</lastBuildDate>",
+        f'    <atom:link href="{BASE}/bible/feed.xml" rel="self" type="application/rss+xml"/>',
+    ]
+    for s in studies:
+        url = f"{BASE}/bible/{s['slug']}.html"
+        desc = s.get("deck") or s.get("description", "")
+        cat = s.get("book") or s.get("series", "Bible study")
+        out += [
+            "    <item>",
+            f"      <title>{X(s['title'])}</title>",
+            f"      <link>{X(url)}</link>",
+            f'      <guid isPermaLink="true">{X(url)}</guid>',
+            f"      <pubDate>{rfc822(s['date'], 7)}</pubDate>",
+            f"      <description>{X(desc)}</description>",
+            f"      <category>{X(cat)}</category>",
+            "      <dc:creator>Posted Weekly</dc:creator>",
+            "    </item>",
+        ]
+    out += ["  </channel>", "</rss>", ""]
+    with open(FEED_PATH, "w", encoding="utf-8") as f:
+        f.write("\n".join(out))
+    print(f"built bible/feed.xml ({len(studies)} items)")
+
+
 def load_all():
     out = []
     for p in sorted(glob.glob(os.path.join(HERE, "data", "*.json"))):
@@ -967,6 +1026,7 @@ def build(targets):
         json.dump(index, f, indent=2, ensure_ascii=False)
         f.write("\n")
     print(f"built bible/index.html; latest={index['latest']}")
+    build_feed(plain)
 
 
 def main():
