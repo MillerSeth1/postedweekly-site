@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-25",
+  "articles": [
+    {
+      "slug": "2026-12-25-ai-chip-export-bill-china-truce",
+      "beat": "science-tech",
+      "headline": "Congress passes stricter AI chip export curbs even as U.S. and China extend tariff truce",
+      "deck": "President Trump said on Christmas Eve he will sign unanimously passed legislation restricting advanced semiconductor shipments and cloud rentals, one day after Washington and Beijing delayed higher tariffs until July.",
+      "summary": "President Trump said Dec. 24 he will sign the Export Controls Modernization Act of 2026, setting two tiers of AI chip export curbs and fines up to $1.2 million, just a day after U.S. and Chinese officials extended their broader tariff truce through July 10, 2027.",
+      "date": "2026-12-25",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Export fines up to $1.2 million per violation and a 10-year enforcement window are headed into federal law just one day after Washington and Beijing agreed to keep broader tariff rates low for another six months.",
+            "Speaking to reporters at Mar-a-Lago on Dec. 24, President Donald Trump said he plans to sign the Export Controls Modernization Act of 2026, known as S. 6088, while noting that much of how the measure is carried out remains in the president's hands. The Senate approved the bill unanimously on Dec. 20, and the House cleared it 331 to 0 on Dec. 21 in the closing stretch of the 119th Congress.",
+            "That bipartisan crackdown lands directly alongside a separate de-escalation on broader trade. On Dec. 23, Secretary of the Treasury Scott Bessent and U.S. Trade Representative Jamieson Greer announced a six-month extension of the U.S.-China trade truce first reached in Busan, South Korea, in October 2025, pushing its expiration to July 10, 2027."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "For U.S. households and businesses that buy electronics, clothing, or industrial parts, the six-month tariff pause keeps import duties from snapping back toward the triple-digit levels seen in early 2025 and preserves Chinese shipments of rare earth minerals used in motors, batteries, and defense gear.",
+            "For American semiconductor makers, cloud computing providers, and investors in tech funds, however, S. 6088 raises compliance costs and narrows overseas sales. President Trump acknowledged earlier in the week that he had weighed whether the legislation could push chipmakers' share prices lower."
+          ]
+        },
+        {
+          "heading": "Two tiers of chips and new cloud rules",
+          "paragraphs": [
+            "Rather than leaving every technical cutoff to agency rulemaking, Congress wrote two statutory tiers for high-end processors. The strictest category, labeled restricted chips, covers top-tier hardware such as Nvidia's Blackwell line and applies to processors with total processing performance of at least 21,000 or memory bandwidth of at least 6,500 gigabytes per second. The Commerce Department would be barred from approving export licenses for restricted chips to companies in China and other countries of concern.",
+            "A second tier, labeled covered chips, includes older data-center processors such as Nvidia's H200. Commerce would require individual licenses for those exports and give Congress 15 days' notice before approving shipments to China.",
+            "The measure also targets a major workaround: overseas firms renting U.S. computing power remotely. Commerce's Bureau of Industry and Security would have 60 days to draft rules requiring licenses for remote cloud access to covered and restricted chips."
+          ]
+        },
+        {
+          "heading": "Stronger enforcement and diversion checks",
+          "paragraphs": [
+            "Lawmakers combined several earlier bills—the Chip Security Act, the MATCH Act, and the AI OVERWATCH Act—into S. 6088 after Commerce blacklisted Singapore-based Megaspeed in November over suspected diversion of Nvidia hardware to China.",
+            "Under the legislation, chipmakers would have one year to add diversion safeguards—such as on-site audits, corporate attestations, or server-based location checks—so regulators can confirm exported data-center chips stay where authorized. Maximum civil fines quadruple to $1.2 million from $300,000, or up to four times a deal's value instead of twice, while the statute of limitations stretches to 10 years. Representative Raja Krishnamoorthi said the package aims to stop U.S. technology from aiding Chinese military modernization and surveillance."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Watch for President Trump's formal signature and any signing statement explaining how the White House will interpret its discretion under the law. After enactment, Commerce faces a 60-day clock on cloud-access rules and a 90-day deadline to report on foreign extraction attacks against U.S. AI models, while U.S. and Chinese negotiators work toward the July 10, 2027 tariff deadline."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ABC News",
+          "title": "Trump says he'll sign chip export control bill that Congress passed unanimously",
+          "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+        },
+        {
+          "name": "Counsel House",
+          "title": "Congress Sends Trump an AI Chip Export Bill With Diversion Safeguards, Fines Up to $1.2 Million and a 10-Year Limitations Period",
+          "url": "https://www.counselhouse.org/news/congress-sends-trump-an-ai-chip-export-bill-with-diversion-safeguards-fines-up"
+        },
+        {
+          "name": "The Guardian",
+          "title": "US and China agree to extend trade truce for another six months",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-25-faa-part-108-drone-rule-review",
+      "beat": "defense-aviation",
+      "headline": "FAA's long-awaited long-range drone rule clears White House review with changes",
+      "deck": "Federal reviewers wrapped up scrutiny of Part 108 on Dec. 22, moving routine beyond-visual-line-of-sight commercial drone flights closer to publication even as rural pilots warn about airspace safety.",
+      "summary": "Federal reviewers at OIRA cleared the FAA's long-range Part 108 drone regulation on Dec. 22 with undisclosed revisions, setting up final publication after a missed Dec. 7 statutory deadline.",
+      "date": "2026-12-25",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "More than five months after reaching the White House—and more than two weeks past a congressional deadline—the federal rule that could bring routine long-range commercial drone flights to U.S. skies has cleared its final interagency review.",
+            "Official regulatory records show the Office of Information and Regulatory Affairs at the White House wrapped up its review of the Federal Aviation Administration's Part 108 regulation on Dec. 22, marking the package consistent with change. The FAA had sent the final rule—covering routine beyond-visual-line-of-sight unmanned aircraft flights—for review on July 10 after publishing its initial draft in August 2025.",
+            "Neither the White House nor the FAA has released the revised text or announced an exact publication date in the Federal Register."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Today, companies that want to fly drones past an operator's eyesight—whether to deliver prescriptions, inspect power lines after a storm, or map farmland—generally must seek individual waivers or exemptions from the FAA.",
+            "Once published and in force, Part 108 is designed to replace that case-by-case patchwork with a standard federal rulebook covering aircraft design, operator qualifications, flight procedures, and safety systems. For consumers and small businesses, that could mean wider availability of drone parcel delivery and faster utility and agricultural inspections; for general-aviation pilots, it means sharing low-altitude airspace with more automated aircraft."
+          ]
+        },
+        {
+          "heading": "Industry pushes for speed after a missed deadline",
+          "paragraphs": [
+            "Under the FAA Reauthorization Act of 2024, Congress instructed the agency to issue a final long-range drone rule by Dec. 7, 2026. When that date passed without publication, drone-industry groups pressed regulators to release both Part 108 and companion Part 146 rules governing third-party automated data service providers that help coordinate drone traffic.",
+            "Alison Wyrick-Mendoza, vice president at the Association for Uncrewed Vehicle Systems International, wrote in November that Part 108 takes a performance-based approach by setting safety outcomes rather than dictating every technical step. Reports earlier in December had raised concern that Defense Department objections during interagency review could push the rule deep into 2027, making the Dec. 22 clearance a notable milestone."
+          ]
+        },
+        {
+          "heading": "Crop dusters and small-plane pilots flag right-of-way risks",
+          "paragraphs": [
+            "Manned-aviation groups remain watchful over what revisions survived the White House review. A central point of dispute in the FAA's 2025 draft was language that could give certain drones right-of-way priority over manned aircraft that are not broadcasting their position electronically.",
+            "In September, the National Agricultural Aviation Association met with federal regulators to argue for comprehensive detect-and-avoid technology across all airspace. The group noted that ground-based ADS-B tracking signals can be unreliable at the very low altitudes where agricultural planes operate. Matt Gill, the association's manager of education, safety, and policy, argued that safety mitigations recognized by the FAA should cover the exact airspace where crop dusters work."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Watch for the FAA to publish the final Part 108 text in the Federal Register, which will reveal what changes were made during White House review—especially regarding right-of-way rules, detect-and-avoid standards, and any Defense Department security conditions—and will start the clock on when operators can begin applying under the new framework."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "AVweb",
+          "title": "FAA's Part 108 Drone Rule Clears White House Review",
+          "url": "https://avweb.com/aviation-news/part-108-clears-white-house-review/"
+        },
+        {
+          "name": "DRONELIFE",
+          "title": "FAA Part 108 BVLOS Rule Clears White House Review",
+          "url": "https://dronelife.com/2026/12/24/faa-part-108-bvlos-white-house-review/"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-25-aps-rate-hike-reconsideration-arizona",
+      "beat": "arizona-southwest",
+      "headline": "APS customers face a 9.65% electric rate hike Jan. 1 as a regulator asks for a redo",
+      "deck": "A Dec. 23 utility filing shows higher residential bills across Arizona Public Service plans starting next week, while Commissioner René Lopez asks colleagues to reconsider their 3-2 vote.",
+      "summary": "Arizona Public Service filed final rate figures showing an average 9.65% residential net increase starting Jan. 1, 2027, as Arizona Corporation Commissioner René Lopez asks the panel to reconsider its Dec. 17 vote.",
+      "date": "2026-12-25",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Roughly 1.5 million Arizona Public Service customers are one week away from higher monthly power bills—unless state utility regulators take the rare step of reopening a rate case they just finished.",
+            "Under a Dec. 23 regulatory filing, APS residential rate schedules face an average 9.65% net increase beginning Friday, Jan. 1, 2027. The numbers follow a 15-hour Dec. 17 meeting in which the Arizona Corporation Commission voted 3 to 2 to approve the rate hike.",
+            "Five days later, Republican Commissioner René Lopez—one of the three votes in favor—sent a letter to fellow commissioners asking to reconsider the decision, raising new uncertainty days before the new charges take effect."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "If the Dec. 17 order stands, most APS households on open residential plans will see higher electric bills starting in January, along with the end of APS's $0.48 monthly AutoPay credit. APS says a typical household using 1,000 kilowatt-hours a month will pay less than $14 more, while consumer advocates cited by KJZZ estimate an average increase closer to $20 a month for heavier users.",
+            "Actual bills will depend on the plan and usage. In APS's Dec. 23 filing, open residential schedules rise between 7.42% for solar customers on the EV Overnight plan and 11.58% for non-solar EV Overnight customers, while fixed-energy plans climb roughly 10% to 10.84%. Legacy plans show small decreases of 1.06% to 2.10%, and extra-large high-load commercial accounts face a 43.44% jump."
+          ]
+        },
+        {
+          "heading": "Why a yes vote wants a second look",
+          "paragraphs": [
+            "Commissioner Lopez joined Chair Nick Myers and Commissioner Kevin Thompson in approving the rate package on Dec. 17, while Commissioners Rachel Walden and Lea Márquez Peterson dissented. Commissioner Walden said she was not convinced APS had supplied enough data to show residential customers were shielded from grid costs driven by large data centers.",
+            "In his Dec. 22 letter, Commissioner Lopez said the order included consumer protections but questioned whether deliberating more than 30 proposed amendments in a single marathon session allowed the commission to weigh the combined effect on residential bills properly."
+          ]
+        },
+        {
+          "heading": "Commission turnover adds urgency before January",
+          "paragraphs": [
+            "Corporation Commission staff member Doug Clark told KJZZ that reconsideration is possible, but the decision to schedule an open meeting rests with Chair Myers. As of early Dec. 25, no meeting had been posted.",
+            "Timing matters because the commission's makeup shifts next month. Both Chair Myers and Commissioner Thompson lost reelection bids and will be replaced in January by Democrats Clara Pratt and Jonathan Hill."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Watch whether Chair Nick Myers calls a special open meeting before Jan. 1 to act on Commissioner René Lopez's request, or whether the 9.65% residential increase takes effect on New Year's Day and faces fresh scrutiny once the newly seated commissioners take office in January."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "KJZZ",
+          "title": "Arizona regulators just approved APS rate hike. One commissioner is asking to reconsider the vote",
+          "url": "https://www.kjzz.org/text/politics/2026-12-23/arizona-regulators-just-approved-aps-rate-hike-one-commissioner-is-asking-to-reconsider-the-vote"
+        },
+        {
+          "name": "Arizona Insiders",
+          "title": "APS Filing Shows a 9.65% Residential Net Increase for Jan. 1 as a Commissioner Asks to Reconsider",
+          "url": "https://arizonainsiders.com/2026/12/25/aps-filing-shows-a-9-65-residential-net-increase-for-jan-1-as-a-commissioner-asks-to-reconsider/"
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "beat": "arizona-southwest",
+      "title": "Arizona delays Medicaid work requirements from Jan. 1 to at least April 1",
+      "summary": "Federal health officials approved Arizona's request to postpone new Medicaid work rules from Jan. 1 to no earlier than April 1, 2027, giving the state time to fix eligibility computer testing issues. Adults in five high-unemployment counties will also receive automatic temporary exemptions once the rules begin.",
+      "date": "2026-12-25",
+      "source": "AHCCCS",
+      "url": "https://www.azahcccs.gov/shared/News/GeneralNews/ArizonaMedicaidWorkRequirementsWillNotBegininJanuaryEarliestStartDateisApril1.html",
+      "slug": "2026-12-25-arizona-medicaid-work-requirements-delayed",
+      "headline": "Arizona delays Medicaid work requirements from Jan. 1 to at least April 1",
+      "deck": "Federal regulators granted AHCCCS more time after testing uncovered unresolved computer issues, while approving automatic exemptions for five high-unemployment counties.",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Arizona residents who received notices saying Medicaid work rules would start on Jan. 1 now have at least three extra months before any new reporting requirement takes effect.",
+            "The Centers for Medicare and Medicaid Services approved Arizona's request for additional implementation time, the Arizona Health Care Cost Containment System announced Dec. 23. Under the approval, work requirements cannot begin before April 1, 2027, and the state agency will announce the exact start date closer to launch."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Enrollees have no work-requirement paperwork to submit today. AHCCCS advises residents to keep using their health coverage normally, verify that their mailing address, email, and phone number are current in Health-e-Arizona Plus, and complete standard eligibility renewals whenever notices arrive.",
+            "Once the federal mandate begins, it will reach only certain adults ages 19 through 64. Exempt groups include children, seniors 65 and older, Medicare beneficiaries, ALTCS long-term care enrollees, tribal members who are American Indian or Alaska Native, and people who are pregnant or postpartum. Residents can check whether the rules may apply to them using the screening tool at KeepMyAHCCCS.com."
+          ]
+        },
+        {
+          "heading": "Why Arizona asked for a delay—and who gets county exemptions",
+          "paragraphs": [
+            "In a Dec. 10 request to federal officials, AHCCCS warned that launching on Jan. 1 could cause eligible Arizonans to lose coverage because of software defects. A Dec. 1 project report showed user acceptance testing was about 60% finished, with 37 of 128 identified issues still unresolved or newly logged; the state had sought a delay to July 1 if needed.",
+            "Federal officials also cleared temporary exemptions for adults living in five high-unemployment counties—Apache, La Paz, Navajo, Santa Cruz, and Yuma—which AHCCCS will apply automatically by home address without extra paperwork."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Watch for AHCCCS to announce a confirmed start date ahead of April 1, 2027, and for any updates to the five-county exemption list if local unemployment rates shift."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "AHCCCS",
+          "title": "Arizona Medicaid Work Requirements Will Not Begin in January; Earliest Start Date is April 1",
+          "url": "https://www.azahcccs.gov/shared/News/GeneralNews/ArizonaMedicaidWorkRequirementsWillNotBegininJanuaryEarliestStartDateisApril1.html"
+        },
+        {
+          "name": "AZFamily",
+          "title": "Start of Arizona Medicaid work requirements postponed until April",
+          "url": "https://www.azfamily.com/2026/12/24/start-arizona-medicaid-work-requirements-postponed-until-april/"
+        }
+      ]
+    },
+    {
+      "beat": "defense-aviation",
+      "title": "Congress breaks 65-year streak by leaving Washington without passing defense bill",
+      "summary": "The Senate fell four votes short of advancing the roughly $1.15 trillion National Defense Authorization Act before adjourning, halting a 65-year annual run. Lawmakers are set to revisit troop pay raises and Pentagon policy when the new Congress convenes Jan. 3.",
+      "date": "2026-12-25",
+      "source": "Military Times",
+      "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress/",
+      "slug": "2026-12-25-congress-fails-to-pass-ndaa-defense-bill",
+      "headline": "Congress breaks 65-year streak by leaving Washington without passing defense bill",
+      "deck": "A 56-42 Senate vote stalled the annual National Defense Authorization Act amid disputes over U.S. military operations against Iran, punting the measure to January.",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "For the first time in 65 years, Congress closed its annual session without approving the National Defense Authorization Act, the sweeping measure that sets military pay raises, troop strength, and weapons-buying policy.",
+            "In an early-morning vote on Dec. 20, the Senate voted 56 to 42 on a motion to advance the legislation, falling four votes short of the 60 needed to move forward. The House had also failed to clear its version days earlier after opposition from both Democrats and some conservative Republicans."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "The stall does not shut down the Pentagon overnight, since separate appropriations bills fund day-to-day operations, but it leaves annual military pay-structure updates, new procurement authorities, and defense policy directives unresolved until January.",
+            "For service members, military families, and defense contractors, that means waiting on the incoming Congress to settle pay-raise provisions and multi-year equipment plans that normally become law before year's end."
+          ]
+        },
+        {
+          "heading": "Iran war dispute and a $1.15 trillion price tag",
+          "paragraphs": [
+            "President Donald Trump backed a major increase in defense authorization—estimated by the Congressional Budget Office in June at $252 billion above the prior year's roughly $900 billion level, pushing the package to about $1.15 trillion.",
+            "Most Senate Democrats opposed advancing the bill as they pressed for language limiting U.S. offensive military operations against Iran, which began in late February. A handful of Democrats—including Rhode Island Senator Jack Reed, the Armed Services Committee's ranking Democrat—joined Republicans in voting yes, but the late-night effort still fell short after weeks of start-and-stop delays on Capitol Hill."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Watch the opening weeks after Jan. 3, 2027, when Democrats take control of both chambers of Congress and plan to draft a new defense authorization bill that could include restrictions on Iran operations—testing whether President Trump will sign or veto it."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Military Times",
+          "title": "Defense bill stalls in Senate, leaving it for Democratic-controlled Congress",
+          "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress/"
+        },
+        {
+          "name": "ABC News (AP)",
+          "title": "Defense bill fails to advance despite a six-decade streak of passage in Congress",
+          "url": "https://abcnews.com/US/wireStory/defense-bill-fails-advance-despite-decade-streak-passage-139070796"
+        }
+      ]
+    },
+    {
+      "beat": "national",
+      "title": "Federal judge orders ICE to restore thousands of detainees to public online locator",
+      "summary": "U.S. District Judge Allison D. Burroughs halted an unannounced September policy change that removed immigrants with final deportation orders from ICE's public tracking tool. The stay stays in effect while a lawsuit by four legal-aid groups proceeds in Massachusetts federal court.",
+      "date": "2026-12-25",
+      "source": "CNN (AP)",
+      "url": "https://www.cnn.com/2026/12/24/us/ice-detainee-locator-ruling",
+      "slug": "2026-12-25-judge-orders-ice-restore-detainee-locator",
+      "headline": "Federal judge orders ICE to restore thousands of detainees to public online locator",
+      "deck": "A Massachusetts federal court blocked an unannounced September DHS change that stopped showing where people with final removal orders were being held.",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Thousands of people held in federal immigration custody must be listed again on the government's public tracking website after a federal judge in Massachusetts stepped in on Christmas Eve.",
+            "On Dec. 24, U.S. District Judge Allison D. Burroughs ordered U.S. Immigration and Customs Enforcement to pause an unannounced policy shift adopted in September that stopped displaying the locations of detainees subject to final deportation orders on the Online Detainee Locator System."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Before September, family members and attorneys could search the federal online locator to find people held by ICE or detained by U.S. Customs and Border Protection for more than 48 hours.",
+            "Restoring those listings lets relatives confirm where a detained family member is being held and lets legal-aid attorneys locate clients without spending hours calling Department of Homeland Security offices."
+          ]
+        },
+        {
+          "heading": "Why legal-aid groups sued—and how DHS responded",
+          "paragraphs": [
+            "Four immigrant legal-services organizations—Greater Boston Legal Services, the Rian Immigrant Center, the Florence Immigrant and Refugee Rights Project, and the Amica Center for Immigrant Rights—sued in October.",
+            "They argued that hiding detainee locations violated the Administrative Procedure Act because the agency changed course without explanation, and infringed First Amendment rights by blocking lawyers from advising clients on how to challenge removal orders. ACLU senior staff attorney Kyle Virgien said the ruling ensures families and attorneys can promptly locate detainees.",
+            "Attorneys representing the Department of Homeland Security contended in court papers that judicial-branch orders should not direct how the executive branch administers its custody database. Judge Burroughs rejected that position in a 16-page ruling, noting the government failed to justify the abrupt policy shift, and kept the earlier public disclosure practice in place while the underlying lawsuit moves forward."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Watch whether the Department of Homeland Security appeals Judge Burroughs' stay to the First Circuit and how quickly ICE updates the Online Detainee Locator System to reflect the court order."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNN (AP)",
+          "title": "A judge orders ICE to restore detainee locations after immigrants 'disappeared' from online tracker",
+          "url": "https://www.cnn.com/2026/12/24/us/ice-detainee-locator-ruling"
+        },
+        {
+          "name": "The Guardian",
+          "title": "ICE must disclose location of detainees subject to final removal, judge rules",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/ice-detainee-location-final-removal"
+        }
+      ]
+    },
+    {
+      "beat": "arizona-southwest",
+      "title": "Interior orders closure of every BLM district office, including four in Arizona",
+      "summary": "Interior Secretary Doug Burgum issued two orders closing all Bureau of Land Management district offices nationwide and consolidating regional management across the National Park Service and Fish and Wildlife Service. Conservation groups warn the shakeup could cut local rangers and face legal challenges.",
+      "date": "2026-12-25",
+      "source": "KJZZ",
+      "url": "https://www.kjzz.org/text/politics/2026-12-23/bureau-of-land-management-to-close-4-offices-in-arizona",
+      "slug": "2026-12-25-interior-closes-blm-district-offices",
+      "headline": "Interior orders closure of every BLM district office, including four in Arizona",
+      "deck": "Secretarial Orders 3458 and 3459 reshape four federal land agencies and trim BLM directorates from seven to four, drawing pushback from public-lands advocates.",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Four Bureau of Land Management district offices in Arizona—along with every other BLM district office across the American West—are slated to close under a sweeping federal reorganization announced Dec. 21.",
+            "Interior Secretary Doug Burgum signed Secretarial Orders 3458 and 3459 to restructure four federal land agencies: the Bureau of Land Management, the National Park Service, the U.S. Fish and Wildlife Service, and the federal surface-mining reclamation office. Currently, BLM runs 12 state offices that supervise district offices and local field operations across the West."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "BLM manages 245 million acres of federal land across the West, including grazing allotments, recreation areas, and national monuments such as Grand Canyon-Parashant in Arizona. District offices sit between state headquarters and local field offices, coordinating public outreach and local land decisions.",
+            "For ranchers, hunters, energy developers, and outdoor visitors, closing district offices could change where permits, maps, and local management questions are handled—though the orders do not yet spell out how many staffers will relocate or lose positions."
+          ]
+        },
+        {
+          "heading": "Efficiency goals meet legal warnings",
+          "paragraphs": [
+            "Secretary Burgum's directives describe the overhaul as a modernization push aimed at efficiency and stronger performance. Inside BLM, Order 3458 trims seven directorates down to four, folding conservation and community partnerships into resource planning while giving energy development, minerals, and realty dedicated focus. Separate directives consolidate regional oversight at the Fish and Wildlife Service and group some smaller national parks under larger hub parks.",
+            "The Center for Western Priorities criticized the move, warning it could reduce the number of scientists and rangers stationed in local communities and arguing it may violate congressional spending rules—pointing to an October federal ruling that blocked a similar U.S. Forest Service reorganization, which the administration is appealing."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Watch for Interior to release closure timelines and staffing plans for Arizona's four district offices, and for potential court challenges modeled on the Forest Service case."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "KJZZ",
+          "title": "Bureau of Land Management to close 4 offices in Arizona",
+          "url": "https://www.kjzz.org/text/politics/2026-12-23/bureau-of-land-management-to-close-4-offices-in-arizona"
+        },
+        {
+          "name": "Outdoor Life",
+          "title": "Interior to Close Every BLM District Office in Major Public-Lands Shakeup, Reorganize USFWS and Park Service",
+          "url": "https://www.outdoorlife.com/conservation/interior-reorganization-public-land-agencies/"
+        }
+      ]
+    },
+    {
+      "beat": "economy",
+      "title": "Minimum wages rise in 16 states Jan. 1, lifting pay for 6.6 million workers",
+      "summary": "Sixteen states raise hourly minimum wages on Jan. 1, 2027, including a 50-cent jump in Arizona to $15.65 and a $1.27 jump in Michigan to $15.00. Employers must also update workplace wage notices and check higher city or overtime-exemption thresholds.",
+      "date": "2026-12-25",
+      "source": "US Business News",
+      "url": "https://usbusinessnews.com/state-minimum-wage-increases-2027/",
+      "slug": "2026-12-25-state-minimum-wage-increases-jan-2027",
+      "headline": "Minimum wages rise in 16 states Jan. 1, lifting pay for 6.6 million workers",
+      "deck": "Arizona moves to $15.65 an hour and Washington reaches $17.73 on New Year's Day as inflation formulas and state laws reset 2027 payroll floors.",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "About 6.6 million U.S. workers are scheduled for a pay bump on Jan. 1, 2027, when 16 states raise their statewide minimum wages.",
+            "According to an Economic Policy Institute tally compiled from state agencies and statutes, Washington will set the highest statewide floor at $17.73 an hour, up 60 cents, while Michigan posts the biggest jump—$1.27—to reach $15.00. In Arizona, the minimum wage climbs 50 cents from $15.15 to $15.65."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Hourly workers earning at or near the state floor in participating states should see higher base pay starting with hours worked on Jan. 1, alongside higher tipped cash wages in states such as Michigan ($6.30), Maine ($7.85), Ohio ($5.70), and Colorado ($12.69).",
+            "Small-business owners and payroll managers face more than a base-rate tweak. Several states require updated workplace posters—including Arizona's updated 2027 Fair Wages and Healthy Families workplace notice—or advance written wage notices in Minnesota, and cities can enforce higher local floors than the state rate."
+          ]
+        },
+        {
+          "heading": "Inflation formulas drive most 2027 increases",
+          "paragraphs": [
+            "Thirteen of the 16 Jan. 1 increases are automatic inflation adjustments, two stem from scheduled legislation, and one is a fixed step. Connecticut's 54-cent rise to $17.48 follows a 3.2% increase in the federal Employment Cost Index; Connecticut Labor Commissioner Danté Bartolomeo said the formula helps lower-paid workers keep pace with economic growth.",
+            "Other Jan. 1 rates include California at $17.40 (where the exempt-salary floor rises to $72,384 a year), Rhode Island at $17.00, New Jersey at $16.48, Colorado at $15.71, Maine at $15.70, Nebraska at $15.26, Vermont at $14.91, Virginia at $13.75, South Dakota at $12.30, Minnesota at $11.87, Ohio at $11.40, and Montana at $11.20. New York's general rate remains unchanged at $17 downstate and $16 upstate after meeting an off-ramp condition."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Watch mid-year wage resets in July 2027—including Alaska's scheduled climb to $15.00 and local adjustments in cities such as Saint Paul—as well as Virginia's next statutory step toward $15.00 in January 2028."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "US Business News",
+          "title": "Minimum Wage Increases in 16 States Start January 1, 2027",
+          "url": "https://usbusinessnews.com/state-minimum-wage-increases-2027/"
+        },
+        {
+          "name": "Experian Employer Services",
+          "title": "2027 State-by-State & Local Minimum Wage Changes and Posting Updates",
+          "url": "https://www.experian.com/blogs/employer-services/2027-state-by-state-local-minimum-wage-changes-and-posting-updates/"
+        }
+      ]
+    }
+  ]
+}

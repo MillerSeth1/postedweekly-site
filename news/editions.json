@@ -1,5 +1,5 @@
 {
-  "latest": "2026-12-24",
+  "latest": "2026-12-25",
   "editions": [
     {
       "date": "2026-12-23",
@@ -30,6 +30,25 @@
         "news/2026-12-24-faa-holiday-maintenance-pause.html",
         "news/2026-12-24-nrc-advanced-reactor-permits-2026.html",
         "news/2026-12-24-california-backs-arizona-tribal-water-settlement.html"
+      ],
+      "brief_article_count": 5
+    },
+    {
+      "date": "2026-12-25",
+      "file": "news/2026-12-25.html",
+      "data": "news/data/2026-12-25.json",
+      "article_count": 3,
+      "brief_count": 5,
+      "headline_count": 8,
+      "articles": [
+        "news/2026-12-25-ai-chip-export-bill-china-truce.html",
+        "news/2026-12-25-faa-part-108-drone-rule-review.html",
+        "news/2026-12-25-aps-rate-hike-reconsideration-arizona.html",
+        "news/2026-12-25-arizona-medicaid-work-requirements-delayed.html",
+        "news/2026-12-25-congress-fails-to-pass-ndaa-defense-bill.html",
+        "news/2026-12-25-judge-orders-ice-restore-detainee-locator.html",
+        "news/2026-12-25-interior-closes-blm-district-offices.html",
+        "news/2026-12-25-state-minimum-wage-increases-jan-2027.html"
       ],
       "brief_article_count": 5
     }
