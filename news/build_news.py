@@ -100,16 +100,32 @@ SCRIPT = """<script>
 SIGNUP_ENDPOINT = "https://formsubmit.co/ajax/74b4c137e1f6a2fa906029097512ca05"
 
 
-def signup_box(compact=False, uid="brief"):
+def signup_box(compact=False, uid="brief", default="news"):
+    """Email sign-up box with two list checkboxes.
+
+    default="news"  -> "Morning news brief (daily)" pre-checked (news pages)
+    default="bible" -> "Bible study (Sundays & Wednesdays)" pre-checked (Bible pages)
+    The checked choices are sent to FormSubmit as one field, e.g. "lists: news,bible".
+    """
     cls = "brief-signup brief-signup-compact" if compact else "brief-signup"
     tid = f"{uid}-signup-title"
     eid = f"{uid}-signup-email"
     sid = f"{uid}-signup-status"
+    news_checked = " checked" if default == "news" else ""
+    bible_checked = " checked" if default == "bible" else ""
+    if default == "bible":
+        eyebrow = "Bible study"
+        heading = "Get each Bible study by email"
+        line = "New studies in our Through the Bible series arrive Sunday and Wednesday mornings, in the King James Version. You can also get the daily morning news brief. Free to unsubscribe anytime."
+    else:
+        eyebrow = "Email updates"
+        heading = "Get Posted Weekly by email"
+        line = "Every morning at 8 AM, our top original U.S. stories and a five-item brief, plus our Bible study on Sunday and Wednesday mornings if you choose it. No celebrity gossip, no clickbait, free to unsubscribe anytime."
     return f"""  <section class="{cls}" aria-labelledby="{tid}">
     <div class="brief-signup-copy">
-      <p class="eyebrow">Morning brief</p>
-      <h2 id="{tid}">Get the morning brief by email</h2>
-      <p class="brief-signup-line">Every morning at 8 AM, our top original U.S. stories and a five-item brief&mdash;no celebrity gossip, no clickbait, free to unsubscribe anytime.</p>
+      <p class="eyebrow">{eyebrow}</p>
+      <h2 id="{tid}">{heading}</h2>
+      <p class="brief-signup-line">{line}</p>
     </div>
     <form class="brief-signup-form" action="{SIGNUP_ENDPOINT}" method="post" novalidate>
       <label class="brief-signup-label" for="{eid}">Email address</label>
@@ -117,6 +133,12 @@ def signup_box(compact=False, uid="brief"):
         <input class="brief-signup-input" type="email" id="{eid}" name="email" placeholder="you@example.com" autocomplete="email" inputmode="email" required aria-describedby="{sid}">
         <button class="brief-signup-btn" type="submit">Subscribe</button>
       </div>
+      <fieldset class="brief-signup-lists">
+        <legend>Send me:</legend>
+        <label class="brief-signup-check"><input type="checkbox" name="list_news" value="news"{news_checked}> <span>Morning news brief (daily)</span></label>
+        <label class="brief-signup-check"><input type="checkbox" name="list_bible" value="bible"{bible_checked}> <span>Bible study (Sundays &amp; Wednesdays)</span></label>
+      </fieldset>
+      <input type="hidden" name="lists" value="{default}">
       <div class="brief-signup-hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
       <p class="brief-signup-status" id="{sid}" role="status" aria-live="polite"></p>
       <noscript><p class="brief-signup-status">Please turn on JavaScript to subscribe, or email <a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a>.</p></noscript>
@@ -127,16 +149,26 @@ def signup_box(compact=False, uid="brief"):
 SIGNUP_SCRIPT = """<script>
 (function(){
   var ENDPOINT="https://formsubmit.co/ajax/74b4c137e1f6a2fa906029097512ca05";
-  var OK="You\\u2019re in\\u2014watch for tomorrow\\u2019s morning brief.";
   var forms=[].slice.call(document.querySelectorAll(".brief-signup-form"));
   var EMAIL_RE=/^[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}$/;
+  function okMessage(lists){
+    var news=lists.indexOf("news")>=0, bible=lists.indexOf("bible")>=0;
+    if(news && bible) return "You\u2019re in\u2014watch for tomorrow\u2019s morning news brief and the next Bible study on Sunday or Wednesday.";
+    if(bible) return "You\u2019re in\u2014watch for the next Bible study on Sunday or Wednesday morning.";
+    return "You\u2019re in\u2014watch for tomorrow\u2019s morning news brief.";
+  }
   forms.forEach(function(form){
     var input=form.querySelector(".brief-signup-input");
     var btn=form.querySelector(".brief-signup-btn");
     var status=form.querySelector(".brief-signup-status");
     var honey=form.querySelector('input[name="_honey"]');
+    var newsBox=form.querySelector('input[name="list_news"]');
+    var bibleBox=form.querySelector('input[name="list_bible"]');
+    var listsField=form.querySelector('input[name="lists"]');
     function setStatus(msg, kind){ status.textContent=msg; status.className="brief-signup-status"+(kind?" is-"+kind:""); }
+    function chosen(){ var l=[]; if(newsBox && newsBox.checked) l.push("news"); if(bibleBox && bibleBox.checked) l.push("bible"); return l; }
     input.addEventListener("input", function(){ input.removeAttribute("aria-invalid"); if(status.classList.contains("is-error")) setStatus(""); });
+    [newsBox,bibleBox].forEach(function(b){ if(b) b.addEventListener("change", function(){ if(chosen().length && status.classList.contains("is-error")) setStatus(""); }); });
     form.addEventListener("submit", function(ev){
       ev.preventDefault();
       var email=(input.value||"").trim();
@@ -146,9 +178,18 @@ SIGNUP_SCRIPT = """<script>
         input.focus();
         return;
       }
+      var lists=chosen();
+      if(!lists.length){
+        setStatus("Please check at least one option: the morning news brief, the Bible study, or both.","error");
+        if(newsBox) newsBox.focus();
+        return;
+      }
+      var listsValue=lists.join(",");
+      if(listsField) listsField.value=listsValue;
+      var OK=okMessage(lists);
       if(honey && honey.value){ setStatus(OK,"ok"); form.classList.add("is-done"); return; }
       btn.disabled=true; input.disabled=true;
-      var label=btn.textContent; btn.textContent="Subscribing\\u2026";
+      var label=btn.textContent; btn.textContent="Subscribing\u2026";
       setStatus("");
       var ctrl=window.AbortController?new AbortController():null;
       var timer=ctrl?setTimeout(function(){ ctrl.abort(); },120000):null;
@@ -157,11 +198,12 @@ SIGNUP_SCRIPT = """<script>
         headers:{"Content-Type":"application/json","Accept":"application/json"},
         body:JSON.stringify({
           email:email,
-          _subject:"New morning brief signup: "+email,
+          lists:listsValue,
+          _subject:"New Posted Weekly signup ("+listsValue+"): "+email,
           _template:"table",
           _captcha:"false",
           _honey:honey?honey.value:"",
-          source:"Posted Weekly morning brief signup",
+          source:"Posted Weekly email signup",
           page:location.href
         }),
         signal:ctrl?ctrl.signal:undefined
@@ -173,10 +215,10 @@ SIGNUP_SCRIPT = """<script>
       }).then(function(){
         form.classList.add("is-done");
         setStatus(OK,"ok");
-        if(window.gtag) gtag("event","news_brief_signup",{page_path:location.pathname});
+        if(window.gtag) gtag("event","email_signup",{page_path:location.pathname,lists:listsValue});
       }).catch(function(){
         btn.disabled=false; input.disabled=false; btn.textContent=label;
-        setStatus("Sorry, we couldn\\u2019t save your email just now. Please try again in a minute.","error");
+        setStatus("Sorry, we couldn\u2019t save your email just now. Please try again in a minute.","error");
       }).then(function(){ if(timer) clearTimeout(timer); });
     });
   });

@@ -25,6 +25,10 @@ BASE = "https://postedweekly.com"
 E = html.escape
 INDEX_PATH = os.path.join(HERE, "studies.json")
 
+# Shared email sign-up box (same FormSubmit endpoint and script as the news pages).
+sys.path.insert(0, os.path.join(SITE, "news"))
+from build_news import signup_box, SIGNUP_SCRIPT, SIGNUP_ENDPOINT  # noqa: E402
+
 GA = ('<script async src="https://www.googletagmanager.com/gtag/js?id=G-X2KCDVCK8C"></script>'
       "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
       "gtag('js',new Date());gtag('config','G-X2KCDVCK8C');</script>")
@@ -250,9 +254,11 @@ def render_study(s, studies):
   <nav class="bible-study-nav" aria-label="Bible study navigation">
 {chr(10).join(nav_links)}
   </nav>
+{signup_box(compact=True, default="bible", uid="bible-study")}
 </article>
 </main>
 {FOOTER}
+{SIGNUP_SCRIPT}
 </body>
 </html>
 """
@@ -335,9 +341,11 @@ def render_index(studies):
 {past_html}
     </div>
   </section>
-{standalone_html}</div>
+{standalone_html}{signup_box(default="bible", uid="bible")}
+</div>
 </main>
 {FOOTER}
+{SIGNUP_SCRIPT}
 </body>
 </html>
 """

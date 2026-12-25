@@ -345,3 +345,42 @@ page is live.
    spam. If it landed in Spam, move it to the inbox with unmark_email_spam.
 7. Log the send to `/workspace/sgl-legado/blog-service/bible-email/send-log.csv`
    (`slug,date,email,resend_id,status,placement`).
+
+
+## Two email lists: morning news brief and Bible study (added Dec 24, 2026)
+
+The sign-up box (built by news/build_news.py, and reused by bible/build_bible.py)
+now has two checkboxes:
+- "Morning news brief (daily)", checked by default on news pages
+- "Bible study (Sundays & Wednesdays)", checked by default on /bible/ and every Bible study page
+
+At least one must be checked. The honeypot and inline confirmation are unchanged;
+the confirmation text says which list or lists the reader picked. The choices are
+sent to FormSubmit as one field, for example `lists: news,bible`, and the
+notification subject reads "New Posted Weekly signup (news,bible): <email>".
+
+Lists (both outside the site):
+- news:  /workspace/sgl-legado/blog-service/news-subscribers.csv
+- bible: /workspace/sgl-legado/blog-service/bible-subscribers.csv
+Both use the columns email,subscribed_at,source,status. Only status=active rows are sent.
+
+news/sync_subscribers.py now updates both lists:
+- Sign-ups: the address goes to each list named in the `lists` field. A
+  notification with no `lists` field (older sign-ups) counts as news only.
+  Test addresses (subjects starting with TEST, example.com/.org/.net, "+test",
+  "pw-signup-test", and similar) are skipped. Someone who unsubscribed earlier
+  is reported under previously_unsubscribed and not re-activated automatically.
+- Unsubscribes are per list. A reply to a "Posted Weekly Bible Study" email
+  removes the sender from the Bible list only; a reply to a "Posted Weekly
+  Morning Brief" email removes them from the news list only. The list is read
+  from the reply subject, then the quoted original. If the reply says "all"
+  (for example "unsubscribe from all" or "remove me from everything"), the
+  sender is removed from both lists. If the list cannot be identified, the
+  sender is removed from whichever list(s) they are on and reported under
+  unsub_list_unknown.
+
+Suggested unsubscribe search (includeSpamTrash true):
+  in:anywhere newer_than:7d (subject:"Morning Brief" OR subject:"Bible Study" OR subject:unsubscribe OR subject:remove) -from:formsubmit.co
+Read each reply in full so the quoted original can be used to tell the lists apart.
+
+Sign-up box on Bible pages: bible/build_bible.py imports signup_box from news/build_news.py and calls it with default="bible".
