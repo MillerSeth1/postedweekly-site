@@ -25,6 +25,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="/styles.css">
+<style>
+.bible-standalone{padding-top:8px}
+.bible-standalone .bible-feed-head h2{font-size:clamp(21px,2.4vw,26px)}
+.bible-standalone .bible-card{padding:18px 20px 16px}
+.bible-standalone .bible-card-title{font-size:20px}
+.bible-chapter{font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin:18px 0 8px}
+.bible-passage-text .bible-chapter:first-child{margin-top:0}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -43,7 +51,7 @@
   },
   "isPartOf": {
     "@type": "CreativeWorkSeries",
-    "name": "The Gospel of John",
+    "name": "Standalone studies",
     "url": "https://postedweekly.com/bible/"
   },
   "author": {

@@ -1,0 +1,306 @@
+{
+  "slug": "genesis-01-01-02-03",
+  "series": "Through the Bible",
+  "book": "Genesis",
+  "study": 1,
+  "date": "2026-12-24",
+  "title": "In the Beginning God Created: A Bible Study of Genesis 1:1–2:3 (KJV)",
+  "short_title": "In the Beginning God Created",
+  "seo_title": "Genesis 1:1–2:3 Bible Study (KJV): In the Beginning God Created | Posted Weekly",
+  "description": "A KJV Bible study of Genesis 1:1–2:3, the creation week: God speaks light, sky, land, and living creatures into being, makes mankind in his image, and rests.",
+  "deck": "The Bible opens with God, and with a world he calls into being by his word. Through the Bible, Genesis, Study 1.",
+  "passage": "Genesis 1:1–2:3",
+  "translation": "King James Version",
+  "verses": [
+    {
+      "chapter": 1,
+      "n": 1,
+      "text": "In the beginning God created the heaven and the earth."
+    },
+    {
+      "chapter": 1,
+      "n": 2,
+      "text": "And the earth was without form, and void; and darkness was upon the face of the deep. And the Spirit of God moved upon the face of the waters."
+    },
+    {
+      "chapter": 1,
+      "n": 3,
+      "text": "And God said, Let there be light: and there was light."
+    },
+    {
+      "chapter": 1,
+      "n": 4,
+      "text": "And God saw the light, that it was good: and God divided the light from the darkness."
+    },
+    {
+      "chapter": 1,
+      "n": 5,
+      "text": "And God called the light Day, and the darkness he called Night. And the evening and the morning were the first day."
+    },
+    {
+      "chapter": 1,
+      "n": 6,
+      "text": "And God said, Let there be a firmament in the midst of the waters, and let it divide the waters from the waters."
+    },
+    {
+      "chapter": 1,
+      "n": 7,
+      "text": "And God made the firmament, and divided the waters which were under the firmament from the waters which were above the firmament: and it was so."
+    },
+    {
+      "chapter": 1,
+      "n": 8,
+      "text": "And God called the firmament Heaven. And the evening and the morning were the second day."
+    },
+    {
+      "chapter": 1,
+      "n": 9,
+      "text": "And God said, Let the waters under the heaven be gathered together unto one place, and let the dry land appear: and it was so."
+    },
+    {
+      "chapter": 1,
+      "n": 10,
+      "text": "And God called the dry land Earth; and the gathering together of the waters called he Seas: and God saw that it was good."
+    },
+    {
+      "chapter": 1,
+      "n": 11,
+      "text": "And God said, Let the earth bring forth grass, the herb yielding seed, and the fruit tree yielding fruit after his kind, whose seed is in itself, upon the earth: and it was so."
+    },
+    {
+      "chapter": 1,
+      "n": 12,
+      "text": "And the earth brought forth grass, and herb yielding seed after his kind, and the tree yielding fruit, whose seed was in itself, after his kind: and God saw that it was good."
+    },
+    {
+      "chapter": 1,
+      "n": 13,
+      "text": "And the evening and the morning were the third day."
+    },
+    {
+      "chapter": 1,
+      "n": 14,
+      "text": "And God said, Let there be lights in the firmament of the heaven to divide the day from the night; and let them be for signs, and for seasons, and for days, and years:"
+    },
+    {
+      "chapter": 1,
+      "n": 15,
+      "text": "And let them be for lights in the firmament of the heaven to give light upon the earth: and it was so."
+    },
+    {
+      "chapter": 1,
+      "n": 16,
+      "text": "And God made two great lights; the greater light to rule the day, and the lesser light to rule the night: he made the stars also."
+    },
+    {
+      "chapter": 1,
+      "n": 17,
+      "text": "And God set them in the firmament of the heaven to give light upon the earth,"
+    },
+    {
+      "chapter": 1,
+      "n": 18,
+      "text": "And to rule over the day and over the night, and to divide the light from the darkness: and God saw that it was good."
+    },
+    {
+      "chapter": 1,
+      "n": 19,
+      "text": "And the evening and the morning were the fourth day."
+    },
+    {
+      "chapter": 1,
+      "n": 20,
+      "text": "And God said, Let the waters bring forth abundantly the moving creature that hath life, and fowl that may fly above the earth in the open firmament of heaven."
+    },
+    {
+      "chapter": 1,
+      "n": 21,
+      "text": "And God created great whales, and every living creature that moveth, which the waters brought forth abundantly, after their kind, and every winged fowl after his kind: and God saw that it was good."
+    },
+    {
+      "chapter": 1,
+      "n": 22,
+      "text": "And God blessed them, saying, Be fruitful, and multiply, and fill the waters in the seas, and let fowl multiply in the earth."
+    },
+    {
+      "chapter": 1,
+      "n": 23,
+      "text": "And the evening and the morning were the fifth day."
+    },
+    {
+      "chapter": 1,
+      "n": 24,
+      "text": "And God said, Let the earth bring forth the living creature after his kind, cattle, and creeping thing, and beast of the earth after his kind: and it was so."
+    },
+    {
+      "chapter": 1,
+      "n": 25,
+      "text": "And God made the beast of the earth after his kind, and cattle after their kind, and every thing that creepeth upon the earth after his kind: and God saw that it was good."
+    },
+    {
+      "chapter": 1,
+      "n": 26,
+      "text": "And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth."
+    },
+    {
+      "chapter": 1,
+      "n": 27,
+      "text": "So God created man in his own image, in the image of God created he him; male and female created he them."
+    },
+    {
+      "chapter": 1,
+      "n": 28,
+      "text": "And God blessed them, and God said unto them, Be fruitful, and multiply, and replenish the earth, and subdue it: and have dominion over the fish of the sea, and over the fowl of the air, and over every living thing that moveth upon the earth."
+    },
+    {
+      "chapter": 1,
+      "n": 29,
+      "text": "And God said, Behold, I have given you every herb bearing seed, which is upon the face of all the earth, and every tree, in the which is the fruit of a tree yielding seed; to you it shall be for meat."
+    },
+    {
+      "chapter": 1,
+      "n": 30,
+      "text": "And to every beast of the earth, and to every fowl of the air, and to every thing that creepeth upon the earth, wherein there is life, I have given every green herb for meat: and it was so."
+    },
+    {
+      "chapter": 1,
+      "n": 31,
+      "text": "And God saw every thing that he had made, and, behold, it was very good. And the evening and the morning were the sixth day."
+    },
+    {
+      "chapter": 2,
+      "n": 1,
+      "text": "Thus the heavens and the earth were finished, and all the host of them."
+    },
+    {
+      "chapter": 2,
+      "n": 2,
+      "text": "And on the seventh day God ended his work which he had made; and he rested on the seventh day from all his work which he had made."
+    },
+    {
+      "chapter": 2,
+      "n": 3,
+      "text": "And God blessed the seventh day, and sanctified it: because that in it he had rested from all his work which God created and made."
+    }
+  ],
+  "intro": {
+    "heading": "Before we begin: Genesis, the book of beginnings",
+    "paragraphs": [
+      "Genesis is the first book of the Bible, and its name fits it. The word \"genesis\" means origin or beginning, and this book tells of the beginning of the heavens and the earth, of mankind, of marriage, of sin, and of God's promise to bless the nations through one family. Everything that follows in Scripture, all the way to Revelation, builds on what Genesis sets in place.",
+      "Jewish and Christian tradition has long associated Genesis, with the other four books of the Law, with Moses. The book itself does not name its author, so we will not press beyond what Scripture says. Its first readers were the people of Israel, who received the Law and were called to know the LORD as the one true God, the Maker of all things.",
+      "Our passage runs from Genesis 1:1 through Genesis 2:3. The chapter division falls between 1:31 and 2:1, but the seventh day belongs with the six days before it, so the creation account is best read as one whole. It is written with a steady, repeated pattern: God speaks, it is so, God sees that it is good, and the evening and the morning close the day. As we read, notice how the passage moves from an unformed earth to a finished and blessed creation, and how everything leads up to mankind, made in God's image, and then to God's rest."
+    ]
+  },
+  "sections": [
+    {
+      "heading": "In the beginning God created (1:1–2)",
+      "paragraphs": [
+        "\"In the beginning God created the heaven and the earth.\" The Bible begins not with an argument but with a declaration. Before anything else existed, God was there, and everything that exists came from him. The verse names the whole of creation, \"the heaven and the earth,\" and places God at the start of it all. Psalm 90:2 looks back to this same truth: \"Before the mountains were brought forth, or ever thou hadst formed the earth and the world, even from everlasting to everlasting, thou art God.\"",
+        "The New Testament opens its own account of Jesus with the same words, \"In the beginning,\" and tells us that the Word \"was God\" and that \"all things were made by him\" (John 1:1, 3). Hebrews adds, \"Through faith we understand that the worlds were framed by the word of God, so that things which are seen were not made of things which do appear\" (Hebrews 11:3).",
+        "Verse 2 describes the earth before God shaped and filled it: \"And the earth was without form, and void; and darkness was upon the face of the deep.\" Yet even here God is present and active: \"And the Spirit of God moved upon the face of the waters.\" The rest of the chapter shows God bringing form to what was \"without form\" and filling what was \"void.\""
+      ]
+    },
+    {
+      "heading": "The first day: light (1:3–5)",
+      "paragraphs": [
+        "\"And God said, Let there be light: and there was light.\" God's first recorded words are a command, and creation obeys at once. There is no struggle and no effort. \"For he spake, and it was done; he commanded, and it stood fast\" (Psalm 33:9).",
+        "\"And God saw the light, that it was good.\" This is the first time the passage says that something is good, and the phrase will return again and again. What God makes is good because it comes from him and serves his purpose. God divides the light from the darkness and names them Day and Night. Naming, in this chapter, is an act of authority: the One who names has the right to rule.",
+        "\"And the evening and the morning were the first day.\" This refrain marks the close of each day of creation."
+      ]
+    },
+    {
+      "heading": "The second and third days: sky, land, and plants (1:6–13)",
+      "paragraphs": [
+        "On the second day God makes \"a firmament in the midst of the waters,\" dividing the waters below from the waters above, and calls it Heaven. Here \"Heaven\" refers to the sky above the earth.",
+        "On the third day God gathers the waters under the heaven \"unto one place\" so that dry land appears. He names the dry land Earth and the gathered waters Seas, \"and God saw that it was good.\" Then he speaks again, and the earth brings forth vegetation: grass, seed-bearing plants, and fruit trees, each \"after his kind.\" The phrase \"after his kind\" appears repeatedly in this chapter. God creates an ordered world in which living things reproduce according to their kinds.",
+        "The third day is unusual because God declares his work good twice, once for the land and seas and once for the plants. The earth is now a prepared and fruitful place, ready for the creatures that will fill it."
+      ]
+    },
+    {
+      "heading": "The fourth day: lights in the heavens (1:14–19)",
+      "paragraphs": [
+        "On the fourth day God sets lights in the firmament \"to divide the day from the night\" and to be \"for signs, and for seasons, and for days, and years.\" He makes \"two great lights; the greater light to rule the day, and the lesser light to rule the night: he made the stars also.\"",
+        "The passage does not name the sun and moon here. It calls them the greater and lesser lights, and it describes them by what they do: they rule, they give light, and they mark time. In a world where many nations worshiped the sun, moon, and stars, Genesis presents them simply as created things, made by God and set in place by him. \"The heavens declare the glory of God; and the firmament sheweth his handywork\" (Psalm 19:1)."
+      ]
+    },
+    {
+      "heading": "The fifth day: creatures of the waters and the sky (1:20–23)",
+      "paragraphs": [
+        "On the fifth day God fills the waters and the sky. \"Let the waters bring forth abundantly the moving creature that hath life, and fowl that may fly above the earth.\" The word \"created\" appears again in verse 21, as it did in verse 1: \"And God created great whales, and every living creature that moveth.\"",
+        "For the first time, God blesses his creatures: \"And God blessed them, saying, Be fruitful, and multiply, and fill the waters in the seas, and let fowl multiply in the earth.\" God's blessing is a gift of life and fruitfulness. The creatures are not only made; they are blessed to flourish and fill the places prepared for them."
+      ]
+    },
+    {
+      "heading": "The sixth day: land animals and mankind (1:24–31)",
+      "paragraphs": [
+        "On the sixth day God makes the land animals: cattle, creeping things, and beasts of the earth, each \"after his kind.\" Then the pattern changes. Instead of \"Let there be\" or \"Let the earth bring forth,\" God says, \"Let us make man in our image, after our likeness.\" The words \"Let us\" and \"our\" have been understood in different ways. Christians have often heard in them a hint of the triune God, Father, Son, and Holy Spirit, while others read them as God speaking in the plural of majesty or addressing his heavenly court. Whatever the nuance, the passage is clear that mankind is made by God's deliberate decision, and made uniquely.",
+        "\"So God created man in his own image, in the image of God created he him; male and female created he them.\" The verse is poetic and repeats \"the image of God\" for emphasis. Both male and female are made in God's image. To be made in God's image means that human beings are created to represent God and to reflect something of him in the world. This is why human life has such dignity: \"for in the image of God made he man\" (Genesis 9:6).",
+        "God blesses them and gives them a task: \"Be fruitful, and multiply, and replenish the earth, and subdue it: and have dominion over the fish of the sea, and over the fowl of the air, and over every living thing that moveth upon the earth.\" Dominion here is a responsibility given by God, to be exercised under him, as stewards of what he has made. God also provides food: seed-bearing plants and fruit for people, and green plants for the animals and birds.",
+        "\"And God saw every thing that he had made, and, behold, it was very good.\" Before, God saw that each part was good. Now, looking at the whole, he calls it very good. The sixth day ends, and creation is complete."
+      ]
+    },
+    {
+      "heading": "The seventh day: God rests (2:1–3)",
+      "paragraphs": [
+        "\"Thus the heavens and the earth were finished, and all the host of them.\" The work is done. \"And on the seventh day God ended his work which he had made; and he rested on the seventh day from all his work which he had made.\" God does not rest because he is tired. Isaiah says that the Creator \"fainteth not, neither is weary\" (Isaiah 40:28). He rests because his work is finished.",
+        "\"And God blessed the seventh day, and sanctified it.\" The seventh day is the only day that God blesses and sets apart as holy. Later, the fourth commandment looks back to this day: \"For in six days the LORD made heaven and earth, the sea, and all that in them is, and rested the seventh day: wherefore the LORD blessed the sabbath day, and hallowed it\" (Exodus 20:11). Christians have understood the Sabbath and the Lord's Day in different ways, but all can agree that God's rest sets a pattern of worship, gratitude, and trust in the God who provides.",
+        "The account ends with a summary: God rested \"from all his work which God created and made.\" The world is finished, blessed, and at rest in the presence of its Maker."
+      ]
+    }
+  ],
+  "cross_references": [
+    {
+      "ref": "Psalm 33:9",
+      "text": "For he spake, and it was done; he commanded, and it stood fast."
+    },
+    {
+      "ref": "John 1:1",
+      "text": "In the beginning was the Word, and the Word was with God, and the Word was God."
+    },
+    {
+      "ref": "John 1:3",
+      "text": "All things were made by him; and without him was not any thing made that was made."
+    },
+    {
+      "ref": "Hebrews 11:3",
+      "text": "Through faith we understand that the worlds were framed by the word of God, so that things which are seen were not made of things which do appear."
+    },
+    {
+      "ref": "Psalm 19:1",
+      "text": "The heavens declare the glory of God; and the firmament sheweth his handywork."
+    },
+    {
+      "ref": "Genesis 9:6",
+      "text": "Whoso sheddeth man’s blood, by man shall his blood be shed: for in the image of God made he man."
+    },
+    {
+      "ref": "Exodus 20:11",
+      "text": "For in six days the LORD made heaven and earth, the sea, and all that in them is, and rested the seventh day: wherefore the LORD blessed the sabbath day, and hallowed it."
+    },
+    {
+      "ref": "Psalm 90:2",
+      "text": "Before the mountains were brought forth, or ever thou hadst formed the earth and the world, even from everlasting to everlasting, thou art God."
+    }
+  ],
+  "today": {
+    "heading": "What this means for us today",
+    "paragraphs": [
+      "Genesis 1 tells us who God is before it tells us who we are. He is eternal, powerful, and good. He speaks, and the world comes into being. He looks at what he has made and calls it good. When we read this passage, we are invited first of all to worship: \"O come, let us worship and bow down: let us kneel before the LORD our maker\" (Psalm 95:6).",
+      "This passage also tells us who we are. Every person is made in the image of God. That gives dignity to every human life, whatever a person's age, abilities, or background, and it calls us to treat others with honor. It also gives us a purpose: to live as God's representatives, caring for his world and reflecting his goodness.",
+      "Finally, the seventh day reminds us that life is not only work. God finished his work and rested, and he blessed that rest. In a busy world, setting aside time to rest, to worship, and to thank God for his gifts is a way of trusting him rather than ourselves."
+    ]
+  },
+  "questions": [
+    "What does Genesis 1:1 tell us about God before it tells us anything about the world?",
+    "God creates by speaking: \"And God said... and it was so.\" What does this show us about God's power?",
+    "The passage repeats \"and God saw that it was good.\" Why is it important that God calls his creation good?",
+    "What does it mean to be made \"in the image of God\"? How should that shape the way we see ourselves and other people?",
+    "God gave mankind \"dominion\" over the earth. What does it look like to care for God's creation as a steward under him?",
+    "Why do you think God blessed and sanctified the seventh day? How can you make room for rest and worship in your own week?"
+  ],
+  "prayer": "Lord God, Creator of heaven and earth, we praise you for the world you made and for calling it very good. Thank you for making us in your image and for entrusting us with the care of your creation. Teach us to worship you as our Maker, to honor every person as one made in your image, and to rest in you with thankful hearts. In Jesus' name we pray. Amen.",
+  "next": {
+    "passage": "Genesis 2:4–25",
+    "note": "A closer look at the creation of man and woman, the garden of Eden, and the first marriage."
+  }
+}

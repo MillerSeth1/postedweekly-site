@@ -8,8 +8,14 @@ Usage:
 Study data format (bible/data/<slug>.json): see bible/STYLE.md.
 
 Writes bible/<slug>.html for the study, rewrites bible/index.html (series header,
-newest study featured, earlier studies listed), and updates bible/studies.json.
-Studies are ordered by their "week" number (then date).
+newest series study featured, earlier series studies listed, and standalone
+studies under their own heading), and updates bible/studies.json.
+
+Since Dec 24, 2026 the main series is "Through the Bible" (Genesis to Revelation,
+twice weekly on Sunday and Wednesday). Series studies carry
+"series": "Through the Bible", "book", and "study" (study number within the book).
+A study with "standalone": true (such as the earlier John 1:1-18 study) is not
+part of the series and is listed under "Standalone studies".
 """
 import html, json, os, sys, glob, datetime
 
@@ -40,10 +46,23 @@ FOOTER = """<footer><div class="wrap">
   <span>&copy; 2026 Posted Weekly &middot; <a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a> &middot; <a href="/plans.html">Work with us</a></span>
 </div></footer>"""
 
-SERIES_BLURB = ("A weekly, in-depth Bible study from Posted Weekly. Each week we walk through a passage "
-                "of the Gospel of John, reading the full text in the King James Version and then "
-                "working through it section by section, with cross-references, reflection questions, "
-                "and a closing prayer.")
+SERIES_NAME = "Through the Bible"
+SERIES_BLURB = ("An in-depth Bible study from Posted Weekly, published twice a week on Sunday and Wednesday "
+                "mornings. Starting at Genesis 1, we work through every book of the Bible in order, from "
+                "Genesis to Revelation, reading the full text in the King James Version and then working "
+                "through it section by section, with cross-references, reflection questions, and a closing prayer.")
+
+PAGE_CSS = """<style>
+.bible-standalone{padding-top:8px}
+.bible-standalone .bible-feed-head h2{font-size:clamp(21px,2.4vw,26px)}
+.bible-standalone .bible-card{padding:18px 20px 16px}
+.bible-standalone .bible-card-title{font-size:20px}
+.bible-chapter{font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin:18px 0 8px}
+.bible-passage-text .bible-chapter:first-child{margin-top:0}
+</style>"""
+
+def with_css(page):
+    return page.replace('<link rel="stylesheet" href="/styles.css">', '<link rel="stylesheet" href="/styles.css">\n' + PAGE_CSS, 1)
 
 
 def long_date(d):
@@ -96,14 +115,41 @@ def word_count(s):
     return n
 
 
+def is_standalone(s):
+    return bool(s.get("standalone"))
+
+
 def label(s):
-    return f"{E(s['series'])} &middot; Week {int(s['week'])}"
+    if is_standalone(s):
+        if s.get("label"):
+            return E(s["label"])
+        return f"{E(s['series'])} &middot; Week {int(s['week'])}"
+    return f"{E(s['book'])}, Study {int(s['study'])}"
+
+
+def series_key(s):
+    return (s["date"], int(s.get("study", 0)), s["slug"])
+
+
+def split(studies):
+    series = sorted([s for s in studies if not is_standalone(s)], key=series_key)
+    standalone = sorted([s for s in studies if is_standalone(s)], key=lambda x: (x["date"], x["slug"]), reverse=True)
+    return series, standalone
 
 
 def scripture_block(s):
-    lines = "\n".join(
-        f'      <p class="bible-verse"><sup class="bible-vn">{int(v["n"])}</sup>{E(v["text"])}</p>'
-        for v in s["verses"])
+    chapters = {v.get("chapter", 1) for v in s["verses"]}
+    multi = len(chapters) > 1
+    out = []
+    current = None
+    for v in s["verses"]:
+        ch = v.get("chapter", 1)
+        if multi and ch != current:
+            out.append(f'      <p class="bible-chapter">Chapter {ch}</p>')
+            current = ch
+        num = f'{ch}:{int(v["n"])}' if multi else f'{int(v["n"])}'
+        out.append(f'      <p class="bible-verse"><sup class="bible-vn">{num}</sup>{E(v["text"])}</p>')
+    lines = "\n".join(out)
     return f"""  <section class="bible-passage" aria-labelledby="passage-title">
     <h2 id="passage-title" class="bible-passage-ref">{E(s['passage'])} <span class="bible-translation">({E(s.get('translation', 'King James Version'))})</span></h2>
     <div class="bible-passage-text">
@@ -124,7 +170,7 @@ def render_study(s, studies):
         "mainEntityOfPage": canon, "url": canon, "isAccessibleForFree": True,
         "articleSection": "Bible",
         "about": {"@type": "Thing", "name": s["passage"]},
-        "isPartOf": {"@type": "CreativeWorkSeries", "name": s["series"], "url": BASE + "/bible/"},
+        "isPartOf": {"@type": "CreativeWorkSeries", "name": ("Standalone studies" if is_standalone(s) else s["series"]), "url": BASE + "/bible/"},
         "author": {"@type": "Organization", "name": "Posted Weekly", "url": BASE + "/"},
         "publisher": {"@type": "Organization", "name": "Posted Weekly", "url": BASE + "/",
                       "logo": {"@type": "ImageObject", "url": BASE + "/apple-touch-icon.png"}},
@@ -139,12 +185,15 @@ def render_study(s, studies):
         for x in s["cross_references"])
     qs = "\n".join(f"      <li>{E(q)}</li>" for q in s["questions"])
 
-    ordered = sorted(studies, key=lambda x: (int(x["week"]), x["date"]))
+    series, standalone = split(studies)
+    ordered = standalone if is_standalone(s) else series
     pos = [x["slug"] for x in ordered].index(s["slug"])
     prev_s = ordered[pos - 1] if pos > 0 else None
     nav_links = []
     if prev_s:
-        nav_links.append(f'    <p class="bible-prev"><a href="/bible/{prev_s["slug"]}.html">&larr; Previous: Week {int(prev_s["week"])}, {E(prev_s["passage"])}</a></p>')
+        prev_label = f"Week {int(prev_s['week'])}" if is_standalone(prev_s) else f"{prev_s['book']}, Study {int(prev_s['study'])}"
+        nav_links.append(f'    <p class="bible-prev"><a href="/bible/{prev_s["slug"]}.html">&larr; Previous: {E(prev_label)}, {E(prev_s["passage"])}</a></p>')
+    next_word = "Next week" if is_standalone(s) else "Next"
     nav_links.append('    <p class="bible-prev"><a href="/bible/">All Bible studies</a></p>')
 
     cover = ""
@@ -153,7 +202,7 @@ def render_study(s, studies):
         cover = (f'  <figure class="bible-cover"><img src="{E(c["src"])}" alt="{E(c["alt"])}" width="1200" height="750" fetchpriority="high">'
                  + (f'<figcaption>{E(c["credit"])}</figcaption>' if c.get("credit") else "") + "</figure>\n")
 
-    return f"""{head(s["seo_title"], s["description"], canon, ld, "article")}
+    page = f"""{head(s["seo_title"], s["description"], canon, ld, "article")}
 <body class="bible-page bible-study-page">
 <a class="skip" href="#main">Skip to content</a>
 {NAV}
@@ -194,8 +243,8 @@ def render_study(s, studies):
     <p>{E(s['prayer'])}</p>
   </section>
   <aside class="bible-next" aria-labelledby="next-title">
-    <p class="eyebrow" id="next-title">Next week</p>
-    <p class="bible-next-passage">Next week: {E(s['next']['passage'])}</p>
+    <p class="eyebrow" id="next-title">{next_word}</p>
+    <p class="bible-next-passage">{next_word}: {E(s['next']['passage'])}</p>
     <p>{E(s['next']['note'])}</p>
   </aside>
   <nav class="bible-study-nav" aria-label="Bible study navigation">
@@ -207,12 +256,13 @@ def render_study(s, studies):
 </body>
 </html>
 """
+    return with_css(page)
 
 
 def card(s, featured=False):
     cls = "bible-card bible-featured" if featured else "bible-card"
     h = "h2" if featured else "h3"
-    cta = "Read this week's study" if featured else "Read the study"
+    cta = "Read the latest study" if featured else "Read the study"
     return f"""      <article class="{cls}">
         <p class="bible-label"><span class="beat beat-bible">{label(s)}</span><time datetime="{s['date']}">{long_date(s['date'])}</time></p>
         <{h} class="bible-card-title"><a href="/bible/{s['slug']}.html">{E(s['title'])}</a></{h}>
@@ -224,45 +274,57 @@ def card(s, featured=False):
 
 def render_index(studies):
     canon = f"{BASE}/bible/"
-    ordered = sorted(studies, key=lambda x: (int(x["week"]), x["date"]), reverse=True)
-    newest = ordered[0]
-    past = ordered[1:]
-    series = newest["series"]
-    title = "Bible Study: The Gospel of John (KJV) | Posted Weekly"
-    desc = "Weekly in-depth Bible studies from Posted Weekly, walking through the Gospel of John in the King James Version with commentary, cross-references, and questions."
+    series, standalone = split(studies)
+    newest = series[-1] if series else standalone[0]
+    past = list(reversed(series[:-1])) if series else []
+    title = "Through the Bible: KJV Bible Study from Genesis to Revelation | Posted Weekly"
+    desc = "Twice-weekly in-depth Bible studies from Posted Weekly, working through every book of the Bible from Genesis to Revelation in the King James Version."
+    assert len(desc) <= 160
     ld = {
         "@context": "https://schema.org", "@type": "CollectionPage",
         "name": "Posted Weekly Bible Study", "description": desc, "url": canon,
         "isPartOf": {"@type": "WebSite", "name": "Posted Weekly", "url": BASE + "/"},
-        "hasPart": [{"@type": "Article", "headline": s["title"], "url": f"{BASE}/bible/{s['slug']}.html"} for s in ordered],
+        "hasPart": [{"@type": "Article", "headline": s["title"], "url": f"{BASE}/bible/{s['slug']}.html"} for s in list(reversed(series)) + standalone],
     }
     if past:
         past_html = "\n".join(card(s) for s in past)
     else:
-        past_html = '      <p class="bible-empty">This is the first study in the series. Earlier studies will be listed here as new ones are published each week.</p>'
+        past_html = '      <p class="bible-empty">This is the first study in the series. Earlier studies will be listed here as new ones are published on Sunday and Wednesday mornings.</p>'
+    standalone_html = ""
+    if standalone:
+        standalone_html = f"""
+  <section class="bible-feed bible-standalone" aria-labelledby="standalone-title">
+    <div class="bible-feed-head">
+      <h2 id="standalone-title">Standalone studies</h2>
+    </div>
+    <div class="bible-list">
+{chr(10).join(card(s) for s in standalone)}
+    </div>
+  </section>
+"""
     nxt = newest["next"]
-    return f"""{head(title, desc, canon, ld, "website")}
+    page = f"""{head(title, desc, canon, ld, "website")}
 <body class="bible-page">
 <a class="skip" href="#main">Skip to content</a>
 {NAV}
 <main id="main">
 <div class="wrap">
   <div class="bible-mast">
-    <p class="eyebrow">Weekly Bible study &middot; King James Version</p>
+    <p class="eyebrow">Bible study &middot; Sunday and Wednesday &middot; King James Version</p>
     <h1 class="bible-name">Bible</h1>
     <div class="bible-series">
       <p class="bible-series-label">Current series</p>
-      <h2 class="bible-series-name">{E(series)}</h2>
+      <h2 class="bible-series-name">{E(SERIES_NAME)}</h2>
       <p class="bible-series-blurb">{E(SERIES_BLURB)}</p>
     </div>
   </div>
 
   <section class="bible-feed" aria-labelledby="latest-title">
     <div class="bible-feed-head">
-      <h2 id="latest-title">This week's study</h2>
+      <h2 id="latest-title">Latest study</h2>
     </div>
 {card(newest, featured=True)}
-    <p class="bible-upcoming">Coming next: {E(nxt['passage'])}. {E(nxt['note'])}</p>
+    <p class="bible-upcoming">Next: {E(nxt['passage'])}. {E(nxt['note'])}</p>
   </section>
 
   <section class="bible-feed bible-past" aria-labelledby="past-title">
@@ -273,12 +335,13 @@ def render_index(studies):
 {past_html}
     </div>
   </section>
-</div>
+{standalone_html}</div>
 </main>
 {FOOTER}
 </body>
 </html>
 """
+    return with_css(page)
 
 
 def load_all():
@@ -310,15 +373,22 @@ def build(targets):
         print(f"built bible/{slug}.html")
     with open(os.path.join(HERE, "index.html"), "w", encoding="utf-8") as f:
         f.write(render_index(plain))
-    ordered = sorted(studies, key=lambda x: (int(x["week"]), x["date"]))
+    series, standalone = split(studies)
+    latest = series[-1] if series else None
     index = {
-        "series": ordered[-1]["series"],
-        "latest": ordered[-1]["slug"],
+        "series": SERIES_NAME,
+        "cadence": "Twice weekly, Sunday and Wednesday mornings",
+        "latest": latest["slug"] if latest else None,
+        "next": latest["next"]["passage"] if latest else None,
         "studies": [{
-            "slug": s["slug"], "week": int(s["week"]), "series": s["series"], "passage": s["passage"],
+            "slug": s["slug"], "book": s["book"], "study": int(s["study"]), "series": s["series"], "passage": s["passage"],
             "title": s["title"], "date": s["date"], "file": f"bible/{s['slug']}.html", "data": s["_data"],
             "next": s["next"]["passage"],
-        } for s in ordered],
+        } for s in series],
+        "standalone": [{
+            "slug": s["slug"], "series": s["series"], "passage": s["passage"],
+            "title": s["title"], "date": s["date"], "file": f"bible/{s['slug']}.html", "data": s["_data"],
+        } for s in standalone],
     }
     with open(INDEX_PATH, "w", encoding="utf-8") as f:
         json.dump(index, f, indent=2, ensure_ascii=False)
