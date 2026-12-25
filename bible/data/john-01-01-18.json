@@ -13,75 +13,93 @@
   "verses": [
     {
       "n": 1,
-      "text": "In the beginning was the Word, and the Word was with God, and the Word was God."
+      "text": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+      "chapter": 1
     },
     {
       "n": 2,
-      "text": "The same was in the beginning with God."
+      "text": "The same was in the beginning with God.",
+      "chapter": 1
     },
     {
       "n": 3,
-      "text": "All things were made by him; and without him was not any thing made that was made."
+      "text": "All things were made by him; and without him was not any thing made that was made.",
+      "chapter": 1
     },
     {
       "n": 4,
-      "text": "In him was life; and the life was the light of men."
+      "text": "In him was life; and the life was the light of men.",
+      "chapter": 1
     },
     {
       "n": 5,
-      "text": "And the light shineth in darkness; and the darkness comprehended it not."
+      "text": "And the light shineth in darkness; and the darkness comprehended it not.",
+      "chapter": 1
     },
     {
       "n": 6,
-      "text": "There was a man sent from God, whose name was John."
+      "text": "There was a man sent from God, whose name was John.",
+      "chapter": 1
     },
     {
       "n": 7,
-      "text": "The same came for a witness, to bear witness of the Light, that all men through him might believe."
+      "text": "The same came for a witness, to bear witness of the Light, that all men through him might believe.",
+      "chapter": 1
     },
     {
       "n": 8,
-      "text": "He was not that Light, but was sent to bear witness of that Light."
+      "text": "He was not that Light, but was sent to bear witness of that Light.",
+      "chapter": 1
     },
     {
       "n": 9,
-      "text": "That was the true Light, which lighteth every man that cometh into the world."
+      "text": "That was the true Light, which lighteth every man that cometh into the world.",
+      "chapter": 1
     },
     {
       "n": 10,
-      "text": "He was in the world, and the world was made by him, and the world knew him not."
+      "text": "He was in the world, and the world was made by him, and the world knew him not.",
+      "chapter": 1
     },
     {
       "n": 11,
-      "text": "He came unto his own, and his own received him not."
+      "text": "He came unto his own, and his own received him not.",
+      "chapter": 1
     },
     {
       "n": 12,
-      "text": "But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name:"
+      "text": "But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name:",
+      "chapter": 1
     },
     {
       "n": 13,
-      "text": "Which were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God."
+      "text": "Which were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God.",
+      "chapter": 1
     },
     {
       "n": 14,
-      "text": "And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth."
+      "text": "And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.",
+      "chapter": 1
     },
     {
       "n": 15,
-      "text": "John bare witness of him, and cried, saying, This was he of whom I spake, He that cometh after me is preferred before me: for he was before me."
+      "text": "John bare witness of him, and cried, saying, This was he of whom I spake, He that cometh after me is preferred before me: for he was before me.",
+      "chapter": 1
     },
     {
       "n": 16,
-      "text": "And of his fulness have all we received, and grace for grace."
+      "text": "And of his fulness have all we received, and grace for grace.",
+      "chapter": 1
     },
     {
       "n": 17,
-      "text": "For the law was given by Moses, but grace and truth came by Jesus Christ."
+      "text": "For the law was given by Moses, but grace and truth came by Jesus Christ.",
+      "chapter": 1
     },
     {
       "n": 18,
-      "text": "No man hath seen God at any time; the only begotten Son, which is in the bosom of the Father, he hath declared him."
+      "text": "No man hath seen God at any time; the only begotten Son, which is in the bosom of the Father, he hath declared him.",
+      "chapter": 1
     }
   ],
   "intro": {
@@ -99,14 +117,32 @@
         "\"In the beginning was the Word, and the Word was with God, and the Word was God.\" These opening words echo Genesis 1:1, \"In the beginning God created the heaven and the earth.\" But notice the difference. Genesis says that in the beginning God created. John says that in the beginning the Word already was. Creation had a starting point; the Word did not. He was already there.",
         "The Greek word translated \"Word\" is logos. In everyday Greek it could mean a word, a message, or an account. Jewish readers would also hear echoes of God's powerful word in the Old Testament: \"By the word of the LORD were the heavens made\" (Psalm 33:6). John uses this rich word for a person, and he does not leave us guessing who that person is: in verse 14 the Word becomes flesh, and in verse 17 he is named, Jesus Christ.",
         "John then says two things that must be held together. \"The Word was with God\" tells us that the Word is distinct from God, in relationship with him. \"And the Word was God\" tells us that the Word is himself fully divine. Verse 2 repeats the first point, as if to make sure we do not miss the eternal fellowship between the Word and God."
-      ]
+      ],
+      "verses": [
+        {
+          "chapter": 1,
+          "n": 1
+        },
+        {
+          "chapter": 1,
+          "n": 2
+        }
+      ],
+      "verses_ref": "John 1:1–2"
     },
     {
       "heading": "All things were made by him (verse 3)",
       "paragraphs": [
         "If the Word was there in the beginning, what was he doing? John answers: \"All things were made by him; and without him was not any thing made that was made.\" The second half of the verse says the same thing from the other side, so that nothing is left out. Everything that came into being came into being through the Word.",
         "The rest of the New Testament agrees. Paul writes of the Son, \"For by him were all things created, that are in heaven, and that are in earth, visible and invisible... all things were created by him, and for him\" (Colossians 1:16). The world is not an accident, and it is not foreign to Jesus. The hands later nailed to a cross are the hands through which all things were made."
-      ]
+      ],
+      "verses": [
+        {
+          "chapter": 1,
+          "n": 3
+        }
+      ],
+      "verses_ref": "John 1:3"
     },
     {
       "heading": "Life and light in the darkness (verses 4–5)",
@@ -114,7 +150,18 @@
         "\"In him was life; and the life was the light of men.\" Throughout John's Gospel, \"life\" points especially to the eternal life that comes through believing in Jesus. That life shines as light for people. Light in Scripture often stands for God's truth, guidance, and saving presence: \"The LORD is my light and my salvation; whom shall I fear?\" (Psalm 27:1).",
         "\"And the light shineth in darkness; and the darkness comprehended it not.\" The present tense \"shineth\" is worth noticing: the light keeps shining. \"Comprehended\" can mean that the darkness did not understand the light, or that it did not overcome it, and both fit. John's Gospel will show both: many do not recognize Jesus, yet the darkness never puts out his light.",
         "Later Jesus will say of himself, \"I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life\" (John 8:12). The prologue prepares us for that claim."
-      ]
+      ],
+      "verses": [
+        {
+          "chapter": 1,
+          "n": 4
+        },
+        {
+          "chapter": 1,
+          "n": 5
+        }
+      ],
+      "verses_ref": "John 1:4–5"
     },
     {
       "heading": "A witness to the Light (verses 6–8)",
@@ -122,7 +169,22 @@
         "The scene shifts from eternity to history. \"There was a man sent from God, whose name was John.\" This is John the Baptist, not the author of the Gospel. He is introduced simply, as a man with a commission from God.",
         "His purpose is witness: \"The same came for a witness, to bear witness of the Light, that all men through him might believe.\" Then John adds a careful clarification: \"He was not that Light, but was sent to bear witness of that Light.\" John the Baptist was great, but he was not the Light.",
         "There is a pattern here for every believer. A witness does not draw attention to himself; he tells the truth about someone else."
-      ]
+      ],
+      "verses": [
+        {
+          "chapter": 1,
+          "n": 6
+        },
+        {
+          "chapter": 1,
+          "n": 7
+        },
+        {
+          "chapter": 1,
+          "n": 8
+        }
+      ],
+      "verses_ref": "John 1:6–8"
     },
     {
       "heading": "The true Light, unknown by the world he made (verses 9–11)",
@@ -130,14 +192,40 @@
         "\"That was the true Light, which lighteth every man that cometh into the world.\" \"True\" here means real or genuine. The phrase \"that cometh into the world\" can describe every person or the Light coming into the world. Either way, the true Light is for everyone.",
         "Then comes one of the saddest statements in Scripture: \"He was in the world, and the world was made by him, and the world knew him not.\" The Maker came into what he had made, and his creation did not recognize him. In John's Gospel, \"the world\" often means human society living apart from God.",
         "Verse 11 narrows the focus: \"He came unto his own, and his own received him not.\" \"His own\" can be heard as his own home or possession, and then as his own people. The One who came to his own was not welcomed by them. John is honest about rejection from the very start, but he does not let rejection be the last word."
-      ]
+      ],
+      "verses": [
+        {
+          "chapter": 1,
+          "n": 9
+        },
+        {
+          "chapter": 1,
+          "n": 10
+        },
+        {
+          "chapter": 1,
+          "n": 11
+        }
+      ],
+      "verses_ref": "John 1:9–11"
     },
     {
       "heading": "The right to become the children of God (verses 12–13)",
       "paragraphs": [
         "\"But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name.\" The word \"But\" turns the page. Not everyone rejected him. To those who received him, he gave the right, or authority, to become God's children. John explains who these people are: \"them that believe on his name.\" To believe on his name is to trust in who he truly is.",
         "Verse 13 makes clear where this new birth comes from: \"Which were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God.\" Being God's child is not inherited through family descent or achieved by human effort. It is God's gift and God's work. Jesus will later tell Nicodemus, \"Except a man be born again, he cannot see the kingdom of God\" (John 3:3)."
-      ]
+      ],
+      "verses": [
+        {
+          "chapter": 1,
+          "n": 12
+        },
+        {
+          "chapter": 1,
+          "n": 13
+        }
+      ],
+      "verses_ref": "John 1:12–13"
     },
     {
       "heading": "The Word was made flesh (verse 14)",
@@ -145,7 +233,14 @@
         "\"And the Word was made flesh, and dwelt among us.\" This is the heart of the prologue. The eternal Word, who was with God and was God, entered human life fully and truly. \"Flesh\" here means real humanity.",
         "The word \"dwelt\" is worth a closer look. The Greek verb is related to the word for a tent or tabernacle, so it can be heard as \"pitched his tent among us.\" God told Moses, \"And let them make me a sanctuary; that I may dwell among them\" (Exodus 25:8), and later \"the glory of the LORD filled the tabernacle\" (Exodus 40:34). John says that God's dwelling with his people has now come in a new and personal way, in the Word made flesh.",
         "\"(and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.\" \"Only begotten\" translates the Greek word monogenes, which means unique or one of a kind. And he is \"full of grace and truth,\" echoing the LORD's own words to Moses, \"abundant in goodness and truth\" (Exodus 34:6)."
-      ]
+      ],
+      "verses": [
+        {
+          "chapter": 1,
+          "n": 14
+        }
+      ],
+      "verses_ref": "John 1:14"
     },
     {
       "heading": "John's testimony and grace upon grace (verses 15–17)",
@@ -153,7 +248,22 @@
         "Verse 15 returns to John the Baptist: \"John bare witness of him, and cried, saying, This was he of whom I spake, He that cometh after me is preferred before me: for he was before me.\" John came first in time, but Jesus ranks ahead of him, because Jesus existed before him. The forerunner gladly takes the lower place.",
         "\"And of his fulness have all we received, and grace for grace.\" Those who receive Christ draw from his fullness, not their own resources. \"Grace for grace\" suggests grace upon grace, one gift of grace following another.",
         "\"For the law was given by Moses, but grace and truth came by Jesus Christ.\" This is not a rejection of the law, which was itself God's gift through Moses, but a comparison of two great gifts. Here, for the first time in the Gospel, the Word is named."
-      ]
+      ],
+      "verses": [
+        {
+          "chapter": 1,
+          "n": 15
+        },
+        {
+          "chapter": 1,
+          "n": 16
+        },
+        {
+          "chapter": 1,
+          "n": 17
+        }
+      ],
+      "verses_ref": "John 1:15–17"
     },
     {
       "heading": "The Son who makes the Father known (verse 18)",
@@ -161,7 +271,14 @@
         "\"No man hath seen God at any time.\" God told Moses, \"Thou canst not see my face: for there shall no man see me, and live\" (Exodus 33:20). God is not unreal because he is unseen; he is holy, and no one has seen him in his full glory.",
         "\"The only begotten Son, which is in the bosom of the Father, he hath declared him.\" The Son is in the closest fellowship with the Father. \"Declared\" means to make known or explain. When Philip asked to see the Father, Jesus answered, \"he that hath seen me hath seen the Father\" (John 14:9).",
         "The prologue began before creation and ends with God made known in his Son. That is the gift at the center of the Christian faith: the eternal Word came near, so that we might know God."
-      ]
+      ],
+      "verses": [
+        {
+          "chapter": 1,
+          "n": 18
+        }
+      ],
+      "verses_ref": "John 1:18"
     }
   ],
   "cross_references": [
@@ -215,5 +332,18 @@
     "passage": "John 1:19–34",
     "note": "John the Baptist answers the priests and Levites sent from Jerusalem, and he points to Jesus as the Lamb of God."
   },
-  "standalone": true
+  "standalone": true,
+  "key_verse": {
+    "ref": "John 1:1, 14",
+    "verses": [
+      {
+        "chapter": 1,
+        "n": 1
+      },
+      {
+        "chapter": 1,
+        "n": 14
+      }
+    ]
+  }
 }

@@ -58,18 +58,27 @@ def button(url, text):
           </td></tr></table>"""
 
 
-def passage_html(s):
-    chapters = {v.get("chapter", 1) for v in s["verses"]}
-    multi = len(chapters) > 1
-    out, current = [], None
-    for v in s["verses"]:
-        ch = v.get("chapter", 1)
-        if multi and ch != current:
-            out.append(f'<p style="margin:14px 0 6px 0;font-family:{SANS};font-size:12px;line-height:16px;letter-spacing:1.2px;text-transform:uppercase;color:{GREEN};font-weight:700;">Chapter {ch}</p>')
-            current = ch
-        num = f"{ch}:{int(v['n'])}" if multi else f"{int(v['n'])}"
-        out.append(f'<p style="margin:0 0 7px 0;font-family:{SERIF};font-size:18px;line-height:28px;color:{INK};"><sup style="font-family:{SANS};font-size:11px;font-weight:700;color:{TERRA};padding-right:5px;">{num}</sup>{E(v["text"])}</p>')
-    return "\n            ".join(out)
+def key_verse(s):
+    """Return (ref, [(number label, exact KJV text)]) for the study's key verse(s)."""
+    kv = s["key_verse"]
+    vm = {(v.get("chapter", 1), int(v["n"])): v["text"] for v in s["verses"]}
+    multi = len({v.get("chapter", 1) for v in s["verses"]}) > 1
+    out = []
+    for r in kv["verses"]:
+        ch, n = int(r["chapter"]), int(r["n"])
+        out.append((f"{ch}:{n}" if multi else f"{n}", vm[(ch, n)]))
+    return kv["ref"], out
+
+
+def key_verse_html(s):
+    ref, vs = key_verse(s)
+    lines = "\n            ".join(
+        f'<p style="margin:0 0 6px 0;font-family:{SERIF};font-style:italic;font-size:20px;line-height:30px;color:{GREEN_DARK};"><sup style="font-family:{SANS};font-style:normal;font-size:11px;font-weight:700;color:{TERRA};padding-right:5px;">{num}</sup>{E(text)}</p>'
+        for num, text in vs)
+    label_ = "Key verses" if len(vs) > 1 else "Key verse"
+    return f"""<div style="font-family:{SANS};font-size:12px;line-height:16px;letter-spacing:1.2px;text-transform:uppercase;color:{TERRA};font-weight:700;margin:0 0 8px 0;">{label_}</div>
+            {lines}
+            <p style="margin:6px 0 0 0;font-family:{SANS};font-size:14px;line-height:20px;font-weight:600;color:{GREEN};">{E(ref)} (KJV)</p>"""
 
 
 def render_html(s):
@@ -107,10 +116,9 @@ def render_html(s):
         <p style="margin:0;font-family:{SERIF};font-size:18px;line-height:27px;color:{MUTED};">{E(s['deck'])}</p>
       </td></tr>
       <tr><td style="padding:22px 32px 0 32px;">
-        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#FFFFFF;border:1px solid {LINE};border-top:4px solid {GREEN};">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:{GREEN_SOFT};border-left:4px solid {GREEN};">
           <tr><td style="padding:20px 22px 14px 22px;">
-            <p style="margin:0 0 12px 0;font-family:{SERIF};font-size:22px;line-height:28px;font-weight:600;color:{INK};">{E(s['passage'])} <span style="font-family:{SANS};font-size:12px;font-weight:600;color:{MUTED};">(King James Version)</span></p>
-            {passage_html(s)}
+            {key_verse_html(s)}
           </td></tr>
         </table>
       </td></tr>
@@ -119,7 +127,7 @@ def render_html(s):
 {intro}
       </td></tr>
       <tr><td align="center" style="padding:8px 32px 28px 32px;">
-        {button(url, "Read the full study")}
+        {button(url, "Read the full study and passage")}
       </td></tr>
       <tr><td style="padding:0 32px 28px 32px;">
         <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#FFFFFF;border:1px solid {LINE};">
@@ -133,7 +141,7 @@ def render_html(s):
         </table>
       </td></tr>
       <tr><td align="center" style="padding:0 32px 30px 32px;">
-        {button(url, "Read the full study")}
+        {button(url, "Read the full study and passage")}
       </td></tr>
       <tr><td style="padding:20px 32px 24px 32px;background-color:{GREEN_SOFT};border-top:1px solid {LINE};font-family:{SANS};font-size:12.5px;line-height:19px;color:{MUTED};">
         {E(FOOT_NOTE)}<br>
@@ -150,24 +158,19 @@ def render_html(s):
 
 def render_text(s):
     url = f"{BASE}/bible/{s['slug']}.html"
-    chapters = {v.get("chapter", 1) for v in s["verses"]}
-    multi = len(chapters) > 1
-    out = ["POSTED WEEKLY - BIBLE STUDY", label(s), "", s["title"], "", f"{s['passage']} (King James Version)", ""]
-    current = None
-    for v in s["verses"]:
-        ch = v.get("chapter", 1)
-        if multi and ch != current:
-            out += [f"Chapter {ch}"]
-            current = ch
-        num = f"{ch}:{int(v['n'])}" if multi else f"{int(v['n'])}"
-        out.append(f"{num} {v['text']}")
+    ref, vs = key_verse(s)
+    out = ["POSTED WEEKLY - BIBLE STUDY", label(s), "", s["title"], "", f"{s['passage']} (King James Version)", "",
+           "KEY VERSE" if len(vs) == 1 else "KEY VERSES", ""]
+    for num, text in vs:
+        out.append(f"{num} {text}")
+    out += [f"({ref}, KJV)"]
     out += ["", s["intro"]["heading"].upper(), ""]
     for p in excerpt(s):
         out += [p, ""]
-    out += [f"Read the full study: {url}", "", "REFLECTION AND DISCUSSION QUESTIONS", ""]
+    out += [f"Read the full study and passage: {url}", "", "REFLECTION AND DISCUSSION QUESTIONS", ""]
     for i, q in enumerate(s["questions"], 1):
         out.append(f"{i}. {q}")
-    out += ["", f"Read the full study: {url}", "", "--", FOOT_NOTE, ADDRESS, ""]
+    out += ["", f"Read the full study and passage: {url}", "", "--", FOOT_NOTE, ADDRESS, ""]
     return "\n".join(out)
 
 

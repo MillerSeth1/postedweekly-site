@@ -45,14 +45,17 @@ data file carries "standalone": true.
 ## Required structure of each study
 
 1. Title, plus the series label by book and study number (for example "Genesis, Study 2").
-2. The passage reference with the full KJV text in a readable block, one verse per line with verse numbers. When a passage crosses a chapter boundary, the generator adds chapter labels and numbers verses as chapter:verse.
-3. An intro on the setting: who wrote, to whom, why, and where this passage sits in the book.
-4. A verse-by-verse or section-by-section walk-through with clear subheads.
-5. Cross-references to other KJV verses, quoted briefly.
-6. "What this means for us today."
-7. 4–6 reflection or discussion questions for personal or small-group use.
-8. A short closing prayer.
-9. "Next: <next passage>."
+2. A short key-verse callout just under the title: one or two verses, the reference, and the exact KJV text (from the `key_verse` field). Choose the verse or verses that best capture the passage.
+3. The full KJV passage in a collapsed "Read the full passage (<passage>, KJV)" section (`<details>`, closed by default), one verse per line with verse numbers. When a passage crosses a chapter boundary, the generator adds chapter labels and numbers verses as chapter:verse.
+4. An intro on the setting: who wrote, to whom, why, and where this passage sits in the book. The intro comes right after the key verse and the collapsed passage.
+5. A verse-by-verse or section-by-section walk-through with clear subheads. Each section opens with only the 1–4 verses it discusses, as a compact quoted block with verse numbers and the reference. The generator copies the exact KJV text from the passage `verses` data, so never retype it. If a section covers many verses, quote the most important 2–4 and give the full range in `verses_ref`.
+
+This layout (changed Dec 24, 2026 at Seth's request) keeps readers from scrolling through the whole passage before the teaching starts. The teaching should begin within about one phone screen of the title.
+6. Cross-references to other KJV verses, quoted briefly.
+7. "What this means for us today."
+8. 4–6 reflection or discussion questions for personal or small-group use.
+9. A short closing prayer.
+10. "Next: <next passage>."
 
 ## SEO requirements
 
@@ -94,8 +97,9 @@ slug, series ("Through the Bible"), book, study (number within the book), date (
 title, short_title, seo_title, description (<=160 chars), deck,
 passage (e.g. "Genesis 1:1–2:3"), translation ("King James Version"),
 verses: [{chapter, n, text}],
+key_verse: {ref (e.g. "Genesis 1:1" or "John 1:1, 14"), verses: [{chapter, n}]} (one or two verses),
 intro: {heading, paragraphs[]},
-sections: [{heading, paragraphs[]}],
+sections: [{heading, verses: [{chapter, n}] (1–4 verses), verses_ref (e.g. "Genesis 1:6–13"), paragraphs[]}],
 cross_references: [{ref, text}],
 today: {heading: "What this means for us today", paragraphs[]},
 questions: [4 to 6 strings],
@@ -321,8 +325,8 @@ page is live.
    This writes `/workspace/sgl-legado/blog-service/bible-email/<slug>.html`,
    `.txt`, and `.meta.json` (which holds the subject,
    `Posted Weekly Bible Study: <study title>`). The body has the series/book label,
-   title, passage reference, full KJV passage, a 2–3 paragraph excerpt of the
-   intro, a "Read the full study" button linking to our page, the reflection
+   title, passage reference, the key verse (not the full passage, since Dec 24, 2026), a 2–3 paragraph excerpt of the
+   intro, a "Read the full study and passage" button linking to our page, the reflection
    questions, and the footer "SGL Legado, LLC · 4539 N 22nd St, Ste R, Phoenix, AZ 85016".
 2. Check the recipient list,
    `/workspace/sgl-legado/blog-service/bible-subscribers.csv`

@@ -63,6 +63,35 @@ PAGE_CSS = """<style>
 .bible-standalone .bible-card-title{font-size:20px}
 .bible-chapter{font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin:18px 0 8px}
 .bible-passage-text .bible-chapter:first-child{margin-top:0}
+.bible-study-head{padding-bottom:0;border-bottom:0;margin-bottom:18px}
+.bible-key{margin:0 0 16px;padding:16px 22px 14px;background:var(--green-soft);border-left:4px solid var(--green);border-radius:0 12px 12px 0}
+.bible-key-label{margin:0 0 6px;font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
+.bible-key-text{margin:0;font-family:var(--serif);font-style:italic;font-size:21px;line-height:1.5;color:var(--green-dark)}
+.bible-key-text .bible-vn{font-style:normal}
+.bible-key-ref{margin:8px 0 0;font-family:var(--sans);font-size:14px;font-weight:600;color:var(--green)}
+details.bible-passage-full{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:0 0 30px;box-shadow:var(--shadow-sm)}
+details.bible-passage-full>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:12px 20px;cursor:pointer;list-style:none;font-family:var(--sans);font-weight:600;font-size:16px;color:var(--green-dark);border-radius:12px}
+details.bible-passage-full>summary::-webkit-details-marker{display:none}
+details.bible-passage-full>summary:hover{background:var(--paper-2)}
+details.bible-passage-full>summary:focus-visible{outline:3px solid var(--ochre);outline-offset:2px}
+.bible-chevron{flex:0 0 auto;width:12px;height:12px;border-right:2.5px solid var(--terra);border-bottom:2.5px solid var(--terra);transform:rotate(45deg);transition:transform .18s ease;margin:-4px 4px 0 0}
+details.bible-passage-full[open]>summary{border-bottom:1px solid var(--line);border-radius:12px 12px 0 0}
+details.bible-passage-full[open]>summary .bible-chevron{transform:rotate(-135deg);margin:4px 4px 0 0}
+details.bible-passage-full .bible-passage-text{padding:16px 20px 4px}
+details.bible-passage-full .bible-passage-note{margin:8px 20px 0;padding:12px 0 16px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.bible-sec-verses{margin:0 0 18px;padding:12px 18px 10px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--terra);border-radius:0 10px 10px 0}
+.bible-sec-ref{margin:0 0 6px;font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:.06em;color:var(--green)}
+.bible-sec-verses p.bible-verse{margin:0 0 4px;font-family:var(--serif);font-size:18px;line-height:1.55;color:#232623}
+.bible-body h3+.bible-sec-verses{margin-top:4px}
+@media (max-width:720px){
+  .bible-key{padding:14px 16px 12px}
+  .bible-key-text{font-size:19px}
+  details.bible-passage-full>summary{padding:12px 16px;font-size:15.5px}
+  details.bible-passage-full .bible-passage-text{padding:14px 16px 4px}
+  details.bible-passage-full .bible-passage-note{margin-left:16px;margin-right:16px}
+  .bible-sec-verses{padding:10px 14px 8px}
+  .bible-sec-verses p.bible-verse{font-size:17px}
+}
 </style>"""
 
 def with_css(page):
@@ -141,6 +170,51 @@ def split(studies):
     return series, standalone
 
 
+def verse_map(s):
+    return {(v.get("chapter", 1), int(v["n"])): v["text"] for v in s["verses"]}
+
+
+def is_multi(s):
+    return len({v.get("chapter", 1) for v in s["verses"]}) > 1
+
+
+def vnum(s, ch, n):
+    return f"{ch}:{n}" if is_multi(s) else f"{n}"
+
+
+def lookup(s, refs):
+    vm = verse_map(s)
+    out = []
+    for r in refs:
+        key = (int(r["chapter"]), int(r["n"]))
+        if key not in vm:
+            raise SystemExit(f"{s['slug']}: verse {key} is not in the passage data")
+        out.append((key[0], key[1], vm[key]))
+    return out
+
+
+def verse_lines(s, refs, indent="      "):
+    return "\n".join(
+        f'{indent}<p class="bible-verse"><sup class="bible-vn">{vnum(s, ch, n)}</sup>{E(text)}</p>'
+        for ch, n, text in lookup(s, refs))
+
+
+def key_verse_block(s):
+    kv = s.get("key_verse")
+    if not kv:
+        raise SystemExit(f"{s['slug']}: missing key_verse")
+    refs = kv["verses"]
+    if not 1 <= len(refs) <= 2:
+        raise SystemExit(f"{s['slug']}: key_verse must be one or two verses")
+    return f"""  <aside class="bible-key" aria-label="Key verse">
+    <p class="bible-key-label">Key verse{"s" if len(refs) > 1 else ""}</p>
+    <blockquote class="bible-key-text">
+{verse_lines(s, refs, "      ")}
+    </blockquote>
+    <p class="bible-key-ref">{E(kv["ref"])} (KJV)</p>
+  </aside>"""
+
+
 def scripture_block(s):
     chapters = {v.get("chapter", 1) for v in s["verses"]}
     multi = len(chapters) > 1
@@ -149,18 +223,31 @@ def scripture_block(s):
     for v in s["verses"]:
         ch = v.get("chapter", 1)
         if multi and ch != current:
-            out.append(f'      <p class="bible-chapter">Chapter {ch}</p>')
+            out.append(f'        <p class="bible-chapter">Chapter {ch}</p>')
             current = ch
         num = f'{ch}:{int(v["n"])}' if multi else f'{int(v["n"])}'
-        out.append(f'      <p class="bible-verse"><sup class="bible-vn">{num}</sup>{E(v["text"])}</p>')
+        out.append(f'        <p class="bible-verse"><sup class="bible-vn">{num}</sup>{E(v["text"])}</p>')
     lines = "\n".join(out)
-    return f"""  <section class="bible-passage" aria-labelledby="passage-title">
-    <h2 id="passage-title" class="bible-passage-ref">{E(s['passage'])} <span class="bible-translation">({E(s.get('translation', 'King James Version'))})</span></h2>
+    return f"""  <details class="bible-passage bible-passage-full">
+    <summary><span>Read the full passage ({E(s['passage'])}, KJV)</span><span class="bible-chevron" aria-hidden="true"></span></summary>
     <div class="bible-passage-text">
 {lines}
     </div>
     <p class="bible-passage-note">Scripture quotations are from the King James Version, which is in the public domain in the United States.</p>
-  </section>"""
+  </details>"""
+
+
+def section_verses(s, sec):
+    sv = sec.get("verses")
+    if not sv:
+        raise SystemExit(f"{s['slug']}: section '{sec['heading']}' has no verses")
+    if len(sv) > 4:
+        raise SystemExit(f"{s['slug']}: section '{sec['heading']}' quotes {len(sv)} verses (max 4)")
+    ref = sec.get("verses_ref") or s["passage"]
+    return f"""    <blockquote class="bible-sec-verses">
+      <p class="bible-sec-ref">{E(ref)} <span class="bible-translation">(KJV)</span></p>
+{verse_lines(s, sv, "      ")}
+    </blockquote>"""
 
 
 def render_study(s, studies):
@@ -183,6 +270,7 @@ def render_study(s, studies):
     walk = []
     for sec in s["sections"]:
         walk.append(f'    <h3>{E(sec["heading"])}</h3>')
+        walk.append(section_verses(s, sec))
         walk.append(paras(sec["paragraphs"]))
     xrefs = "\n".join(
         f'      <li><span class="bible-xref-ref">{E(x["ref"])}</span> <q>{E(x["text"])}</q></li>'
@@ -218,7 +306,8 @@ def render_study(s, studies):
     <h1>{E(s['title'])}</h1>
     <p class="bible-deck">{E(s['deck'])}</p>
   </header>
-{cover}{scripture_block(s)}
+{cover}{key_verse_block(s)}
+{scripture_block(s)}
   <div class="bible-body">
     <h2>{E(s['intro']['heading'])}</h2>
 {paras(s['intro']['paragraphs'])}

@@ -32,6 +32,35 @@
 .bible-standalone .bible-card-title{font-size:20px}
 .bible-chapter{font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin:18px 0 8px}
 .bible-passage-text .bible-chapter:first-child{margin-top:0}
+.bible-study-head{padding-bottom:0;border-bottom:0;margin-bottom:18px}
+.bible-key{margin:0 0 16px;padding:16px 22px 14px;background:var(--green-soft);border-left:4px solid var(--green);border-radius:0 12px 12px 0}
+.bible-key-label{margin:0 0 6px;font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
+.bible-key-text{margin:0;font-family:var(--serif);font-style:italic;font-size:21px;line-height:1.5;color:var(--green-dark)}
+.bible-key-text .bible-vn{font-style:normal}
+.bible-key-ref{margin:8px 0 0;font-family:var(--sans);font-size:14px;font-weight:600;color:var(--green)}
+details.bible-passage-full{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:0 0 30px;box-shadow:var(--shadow-sm)}
+details.bible-passage-full>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:12px 20px;cursor:pointer;list-style:none;font-family:var(--sans);font-weight:600;font-size:16px;color:var(--green-dark);border-radius:12px}
+details.bible-passage-full>summary::-webkit-details-marker{display:none}
+details.bible-passage-full>summary:hover{background:var(--paper-2)}
+details.bible-passage-full>summary:focus-visible{outline:3px solid var(--ochre);outline-offset:2px}
+.bible-chevron{flex:0 0 auto;width:12px;height:12px;border-right:2.5px solid var(--terra);border-bottom:2.5px solid var(--terra);transform:rotate(45deg);transition:transform .18s ease;margin:-4px 4px 0 0}
+details.bible-passage-full[open]>summary{border-bottom:1px solid var(--line);border-radius:12px 12px 0 0}
+details.bible-passage-full[open]>summary .bible-chevron{transform:rotate(-135deg);margin:4px 4px 0 0}
+details.bible-passage-full .bible-passage-text{padding:16px 20px 4px}
+details.bible-passage-full .bible-passage-note{margin:8px 20px 0;padding:12px 0 16px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.bible-sec-verses{margin:0 0 18px;padding:12px 18px 10px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--terra);border-radius:0 10px 10px 0}
+.bible-sec-ref{margin:0 0 6px;font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:.06em;color:var(--green)}
+.bible-sec-verses p.bible-verse{margin:0 0 4px;font-family:var(--serif);font-size:18px;line-height:1.55;color:#232623}
+.bible-body h3+.bible-sec-verses{margin-top:4px}
+@media (max-width:720px){
+  .bible-key{padding:14px 16px 12px}
+  .bible-key-text{font-size:19px}
+  details.bible-passage-full>summary{padding:12px 16px;font-size:15.5px}
+  details.bible-passage-full .bible-passage-text{padding:14px 16px 4px}
+  details.bible-passage-full .bible-passage-note{margin-left:16px;margin-right:16px}
+  .bible-sec-verses{padding:10px 14px 8px}
+  .bible-sec-verses p.bible-verse{font-size:17px}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -93,48 +122,55 @@
     <h1>In the Beginning God Created: A Bible Study of Genesis 1:1–2:3 (KJV)</h1>
     <p class="bible-deck">The Bible opens with God, and with a world he calls into being by his word. Through the Bible, Genesis, Study 1.</p>
   </header>
-  <section class="bible-passage" aria-labelledby="passage-title">
-    <h2 id="passage-title" class="bible-passage-ref">Genesis 1:1–2:3 <span class="bible-translation">(King James Version)</span></h2>
-    <div class="bible-passage-text">
-      <p class="bible-chapter">Chapter 1</p>
+  <aside class="bible-key" aria-label="Key verse">
+    <p class="bible-key-label">Key verse</p>
+    <blockquote class="bible-key-text">
       <p class="bible-verse"><sup class="bible-vn">1:1</sup>In the beginning God created the heaven and the earth.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:2</sup>And the earth was without form, and void; and darkness was upon the face of the deep. And the Spirit of God moved upon the face of the waters.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:3</sup>And God said, Let there be light: and there was light.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:4</sup>And God saw the light, that it was good: and God divided the light from the darkness.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:5</sup>And God called the light Day, and the darkness he called Night. And the evening and the morning were the first day.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:6</sup>And God said, Let there be a firmament in the midst of the waters, and let it divide the waters from the waters.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:7</sup>And God made the firmament, and divided the waters which were under the firmament from the waters which were above the firmament: and it was so.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:8</sup>And God called the firmament Heaven. And the evening and the morning were the second day.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:9</sup>And God said, Let the waters under the heaven be gathered together unto one place, and let the dry land appear: and it was so.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:10</sup>And God called the dry land Earth; and the gathering together of the waters called he Seas: and God saw that it was good.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:11</sup>And God said, Let the earth bring forth grass, the herb yielding seed, and the fruit tree yielding fruit after his kind, whose seed is in itself, upon the earth: and it was so.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:12</sup>And the earth brought forth grass, and herb yielding seed after his kind, and the tree yielding fruit, whose seed was in itself, after his kind: and God saw that it was good.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:13</sup>And the evening and the morning were the third day.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:14</sup>And God said, Let there be lights in the firmament of the heaven to divide the day from the night; and let them be for signs, and for seasons, and for days, and years:</p>
-      <p class="bible-verse"><sup class="bible-vn">1:15</sup>And let them be for lights in the firmament of the heaven to give light upon the earth: and it was so.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:16</sup>And God made two great lights; the greater light to rule the day, and the lesser light to rule the night: he made the stars also.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:17</sup>And God set them in the firmament of the heaven to give light upon the earth,</p>
-      <p class="bible-verse"><sup class="bible-vn">1:18</sup>And to rule over the day and over the night, and to divide the light from the darkness: and God saw that it was good.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:19</sup>And the evening and the morning were the fourth day.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:20</sup>And God said, Let the waters bring forth abundantly the moving creature that hath life, and fowl that may fly above the earth in the open firmament of heaven.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:21</sup>And God created great whales, and every living creature that moveth, which the waters brought forth abundantly, after their kind, and every winged fowl after his kind: and God saw that it was good.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:22</sup>And God blessed them, saying, Be fruitful, and multiply, and fill the waters in the seas, and let fowl multiply in the earth.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:23</sup>And the evening and the morning were the fifth day.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:24</sup>And God said, Let the earth bring forth the living creature after his kind, cattle, and creeping thing, and beast of the earth after his kind: and it was so.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:25</sup>And God made the beast of the earth after his kind, and cattle after their kind, and every thing that creepeth upon the earth after his kind: and God saw that it was good.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:26</sup>And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:27</sup>So God created man in his own image, in the image of God created he him; male and female created he them.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:28</sup>And God blessed them, and God said unto them, Be fruitful, and multiply, and replenish the earth, and subdue it: and have dominion over the fish of the sea, and over the fowl of the air, and over every living thing that moveth upon the earth.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:29</sup>And God said, Behold, I have given you every herb bearing seed, which is upon the face of all the earth, and every tree, in the which is the fruit of a tree yielding seed; to you it shall be for meat.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:30</sup>And to every beast of the earth, and to every fowl of the air, and to every thing that creepeth upon the earth, wherein there is life, I have given every green herb for meat: and it was so.</p>
-      <p class="bible-verse"><sup class="bible-vn">1:31</sup>And God saw every thing that he had made, and, behold, it was very good. And the evening and the morning were the sixth day.</p>
-      <p class="bible-chapter">Chapter 2</p>
-      <p class="bible-verse"><sup class="bible-vn">2:1</sup>Thus the heavens and the earth were finished, and all the host of them.</p>
-      <p class="bible-verse"><sup class="bible-vn">2:2</sup>And on the seventh day God ended his work which he had made; and he rested on the seventh day from all his work which he had made.</p>
-      <p class="bible-verse"><sup class="bible-vn">2:3</sup>And God blessed the seventh day, and sanctified it: because that in it he had rested from all his work which God created and made.</p>
+    </blockquote>
+    <p class="bible-key-ref">Genesis 1:1 (KJV)</p>
+  </aside>
+  <details class="bible-passage bible-passage-full">
+    <summary><span>Read the full passage (Genesis 1:1–2:3, KJV)</span><span class="bible-chevron" aria-hidden="true"></span></summary>
+    <div class="bible-passage-text">
+        <p class="bible-chapter">Chapter 1</p>
+        <p class="bible-verse"><sup class="bible-vn">1:1</sup>In the beginning God created the heaven and the earth.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:2</sup>And the earth was without form, and void; and darkness was upon the face of the deep. And the Spirit of God moved upon the face of the waters.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:3</sup>And God said, Let there be light: and there was light.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:4</sup>And God saw the light, that it was good: and God divided the light from the darkness.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:5</sup>And God called the light Day, and the darkness he called Night. And the evening and the morning were the first day.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:6</sup>And God said, Let there be a firmament in the midst of the waters, and let it divide the waters from the waters.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:7</sup>And God made the firmament, and divided the waters which were under the firmament from the waters which were above the firmament: and it was so.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:8</sup>And God called the firmament Heaven. And the evening and the morning were the second day.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:9</sup>And God said, Let the waters under the heaven be gathered together unto one place, and let the dry land appear: and it was so.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:10</sup>And God called the dry land Earth; and the gathering together of the waters called he Seas: and God saw that it was good.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:11</sup>And God said, Let the earth bring forth grass, the herb yielding seed, and the fruit tree yielding fruit after his kind, whose seed is in itself, upon the earth: and it was so.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:12</sup>And the earth brought forth grass, and herb yielding seed after his kind, and the tree yielding fruit, whose seed was in itself, after his kind: and God saw that it was good.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:13</sup>And the evening and the morning were the third day.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:14</sup>And God said, Let there be lights in the firmament of the heaven to divide the day from the night; and let them be for signs, and for seasons, and for days, and years:</p>
+        <p class="bible-verse"><sup class="bible-vn">1:15</sup>And let them be for lights in the firmament of the heaven to give light upon the earth: and it was so.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:16</sup>And God made two great lights; the greater light to rule the day, and the lesser light to rule the night: he made the stars also.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:17</sup>And God set them in the firmament of the heaven to give light upon the earth,</p>
+        <p class="bible-verse"><sup class="bible-vn">1:18</sup>And to rule over the day and over the night, and to divide the light from the darkness: and God saw that it was good.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:19</sup>And the evening and the morning were the fourth day.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:20</sup>And God said, Let the waters bring forth abundantly the moving creature that hath life, and fowl that may fly above the earth in the open firmament of heaven.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:21</sup>And God created great whales, and every living creature that moveth, which the waters brought forth abundantly, after their kind, and every winged fowl after his kind: and God saw that it was good.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:22</sup>And God blessed them, saying, Be fruitful, and multiply, and fill the waters in the seas, and let fowl multiply in the earth.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:23</sup>And the evening and the morning were the fifth day.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:24</sup>And God said, Let the earth bring forth the living creature after his kind, cattle, and creeping thing, and beast of the earth after his kind: and it was so.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:25</sup>And God made the beast of the earth after his kind, and cattle after their kind, and every thing that creepeth upon the earth after his kind: and God saw that it was good.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:26</sup>And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:27</sup>So God created man in his own image, in the image of God created he him; male and female created he them.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:28</sup>And God blessed them, and God said unto them, Be fruitful, and multiply, and replenish the earth, and subdue it: and have dominion over the fish of the sea, and over the fowl of the air, and over every living thing that moveth upon the earth.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:29</sup>And God said, Behold, I have given you every herb bearing seed, which is upon the face of all the earth, and every tree, in the which is the fruit of a tree yielding seed; to you it shall be for meat.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:30</sup>And to every beast of the earth, and to every fowl of the air, and to every thing that creepeth upon the earth, wherein there is life, I have given every green herb for meat: and it was so.</p>
+        <p class="bible-verse"><sup class="bible-vn">1:31</sup>And God saw every thing that he had made, and, behold, it was very good. And the evening and the morning were the sixth day.</p>
+        <p class="bible-chapter">Chapter 2</p>
+        <p class="bible-verse"><sup class="bible-vn">2:1</sup>Thus the heavens and the earth were finished, and all the host of them.</p>
+        <p class="bible-verse"><sup class="bible-vn">2:2</sup>And on the seventh day God ended his work which he had made; and he rested on the seventh day from all his work which he had made.</p>
+        <p class="bible-verse"><sup class="bible-vn">2:3</sup>And God blessed the seventh day, and sanctified it: because that in it he had rested from all his work which God created and made.</p>
     </div>
     <p class="bible-passage-note">Scripture quotations are from the King James Version, which is in the public domain in the United States.</p>
-  </section>
+  </details>
   <div class="bible-body">
     <h2>Before we begin: Genesis, the book of beginnings</h2>
     <p>Genesis is the first book of the Bible, and its name fits it. The word &quot;genesis&quot; means origin or beginning, and this book tells of the beginning of the heavens and the earth, of mankind, of marriage, of sin, and of God&#x27;s promise to bless the nations through one family. Everything that follows in Scripture, all the way to Revelation, builds on what Genesis sets in place.</p>
@@ -142,29 +178,71 @@
     <p>Our passage runs from Genesis 1:1 through Genesis 2:3. The chapter division falls between 1:31 and 2:1, but the seventh day belongs with the six days before it, so the creation account is best read as one whole. It is written with a steady, repeated pattern: God speaks, it is so, God sees that it is good, and the evening and the morning close the day. As we read, notice how the passage moves from an unformed earth to a finished and blessed creation, and how everything leads up to mankind, made in God&#x27;s image, and then to God&#x27;s rest.</p>
     <h2>Walking through Genesis 1:1–2:3</h2>
     <h3>In the beginning God created (1:1–2)</h3>
+    <blockquote class="bible-sec-verses">
+      <p class="bible-sec-ref">Genesis 1:1–2 <span class="bible-translation">(KJV)</span></p>
+      <p class="bible-verse"><sup class="bible-vn">1:1</sup>In the beginning God created the heaven and the earth.</p>
+      <p class="bible-verse"><sup class="bible-vn">1:2</sup>And the earth was without form, and void; and darkness was upon the face of the deep. And the Spirit of God moved upon the face of the waters.</p>
+    </blockquote>
     <p>&quot;In the beginning God created the heaven and the earth.&quot; The Bible begins not with an argument but with a declaration. Before anything else existed, God was there, and everything that exists came from him. The verse names the whole of creation, &quot;the heaven and the earth,&quot; and places God at the start of it all. Psalm 90:2 looks back to this same truth: &quot;Before the mountains were brought forth, or ever thou hadst formed the earth and the world, even from everlasting to everlasting, thou art God.&quot;</p>
     <p>The New Testament opens its own account of Jesus with the same words, &quot;In the beginning,&quot; and tells us that the Word &quot;was God&quot; and that &quot;all things were made by him&quot; (John 1:1, 3). Hebrews adds, &quot;Through faith we understand that the worlds were framed by the word of God, so that things which are seen were not made of things which do appear&quot; (Hebrews 11:3).</p>
     <p>Verse 2 describes the earth before God shaped and filled it: &quot;And the earth was without form, and void; and darkness was upon the face of the deep.&quot; Yet even here God is present and active: &quot;And the Spirit of God moved upon the face of the waters.&quot; The rest of the chapter shows God bringing form to what was &quot;without form&quot; and filling what was &quot;void.&quot;</p>
     <h3>The first day: light (1:3–5)</h3>
+    <blockquote class="bible-sec-verses">
+      <p class="bible-sec-ref">Genesis 1:3–5 <span class="bible-translation">(KJV)</span></p>
+      <p class="bible-verse"><sup class="bible-vn">1:3</sup>And God said, Let there be light: and there was light.</p>
+      <p class="bible-verse"><sup class="bible-vn">1:4</sup>And God saw the light, that it was good: and God divided the light from the darkness.</p>
+      <p class="bible-verse"><sup class="bible-vn">1:5</sup>And God called the light Day, and the darkness he called Night. And the evening and the morning were the first day.</p>
+    </blockquote>
     <p>&quot;And God said, Let there be light: and there was light.&quot; God&#x27;s first recorded words are a command, and creation obeys at once. There is no struggle and no effort. &quot;For he spake, and it was done; he commanded, and it stood fast&quot; (Psalm 33:9).</p>
     <p>&quot;And God saw the light, that it was good.&quot; This is the first time the passage says that something is good, and the phrase will return again and again. What God makes is good because it comes from him and serves his purpose. God divides the light from the darkness and names them Day and Night. Naming, in this chapter, is an act of authority: the One who names has the right to rule.</p>
     <p>&quot;And the evening and the morning were the first day.&quot; This refrain marks the close of each day of creation.</p>
     <h3>The second and third days: sky, land, and plants (1:6–13)</h3>
+    <blockquote class="bible-sec-verses">
+      <p class="bible-sec-ref">Genesis 1:6–13 <span class="bible-translation">(KJV)</span></p>
+      <p class="bible-verse"><sup class="bible-vn">1:9</sup>And God said, Let the waters under the heaven be gathered together unto one place, and let the dry land appear: and it was so.</p>
+      <p class="bible-verse"><sup class="bible-vn">1:10</sup>And God called the dry land Earth; and the gathering together of the waters called he Seas: and God saw that it was good.</p>
+      <p class="bible-verse"><sup class="bible-vn">1:11</sup>And God said, Let the earth bring forth grass, the herb yielding seed, and the fruit tree yielding fruit after his kind, whose seed is in itself, upon the earth: and it was so.</p>
+      <p class="bible-verse"><sup class="bible-vn">1:12</sup>And the earth brought forth grass, and herb yielding seed after his kind, and the tree yielding fruit, whose seed was in itself, after his kind: and God saw that it was good.</p>
+    </blockquote>
     <p>On the second day God makes &quot;a firmament in the midst of the waters,&quot; dividing the waters below from the waters above, and calls it Heaven. Here &quot;Heaven&quot; refers to the sky above the earth.</p>
     <p>On the third day God gathers the waters under the heaven &quot;unto one place&quot; so that dry land appears. He names the dry land Earth and the gathered waters Seas, &quot;and God saw that it was good.&quot; Then he speaks again, and the earth brings forth vegetation: grass, seed-bearing plants, and fruit trees, each &quot;after his kind.&quot; The phrase &quot;after his kind&quot; appears repeatedly in this chapter. God creates an ordered world in which living things reproduce according to their kinds.</p>
     <p>The third day is unusual because God declares his work good twice, once for the land and seas and once for the plants. The earth is now a prepared and fruitful place, ready for the creatures that will fill it.</p>
     <h3>The fourth day: lights in the heavens (1:14–19)</h3>
+    <blockquote class="bible-sec-verses">
+      <p class="bible-sec-ref">Genesis 1:14–19 <span class="bible-translation">(KJV)</span></p>
+      <p class="bible-verse"><sup class="bible-vn">1:14</sup>And God said, Let there be lights in the firmament of the heaven to divide the day from the night; and let them be for signs, and for seasons, and for days, and years:</p>
+      <p class="bible-verse"><sup class="bible-vn">1:16</sup>And God made two great lights; the greater light to rule the day, and the lesser light to rule the night: he made the stars also.</p>
+    </blockquote>
     <p>On the fourth day God sets lights in the firmament &quot;to divide the day from the night&quot; and to be &quot;for signs, and for seasons, and for days, and years.&quot; He makes &quot;two great lights; the greater light to rule the day, and the lesser light to rule the night: he made the stars also.&quot;</p>
     <p>The passage does not name the sun and moon here. It calls them the greater and lesser lights, and it describes them by what they do: they rule, they give light, and they mark time. In a world where many nations worshiped the sun, moon, and stars, Genesis presents them simply as created things, made by God and set in place by him. &quot;The heavens declare the glory of God; and the firmament sheweth his handywork&quot; (Psalm 19:1).</p>
     <h3>The fifth day: creatures of the waters and the sky (1:20–23)</h3>
+    <blockquote class="bible-sec-verses">
+      <p class="bible-sec-ref">Genesis 1:20–23 <span class="bible-translation">(KJV)</span></p>
+      <p class="bible-verse"><sup class="bible-vn">1:20</sup>And God said, Let the waters bring forth abundantly the moving creature that hath life, and fowl that may fly above the earth in the open firmament of heaven.</p>
+      <p class="bible-verse"><sup class="bible-vn">1:21</sup>And God created great whales, and every living creature that moveth, which the waters brought forth abundantly, after their kind, and every winged fowl after his kind: and God saw that it was good.</p>
+      <p class="bible-verse"><sup class="bible-vn">1:22</sup>And God blessed them, saying, Be fruitful, and multiply, and fill the waters in the seas, and let fowl multiply in the earth.</p>
+    </blockquote>
     <p>On the fifth day God fills the waters and the sky. &quot;Let the waters bring forth abundantly the moving creature that hath life, and fowl that may fly above the earth.&quot; The word &quot;created&quot; appears again in verse 21, as it did in verse 1: &quot;And God created great whales, and every living creature that moveth.&quot;</p>
     <p>For the first time, God blesses his creatures: &quot;And God blessed them, saying, Be fruitful, and multiply, and fill the waters in the seas, and let fowl multiply in the earth.&quot; God&#x27;s blessing is a gift of life and fruitfulness. The creatures are not only made; they are blessed to flourish and fill the places prepared for them.</p>
     <h3>The sixth day: land animals and mankind (1:24–31)</h3>
+    <blockquote class="bible-sec-verses">
+      <p class="bible-sec-ref">Genesis 1:24–31 <span class="bible-translation">(KJV)</span></p>
+      <p class="bible-verse"><sup class="bible-vn">1:26</sup>And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth.</p>
+      <p class="bible-verse"><sup class="bible-vn">1:27</sup>So God created man in his own image, in the image of God created he him; male and female created he them.</p>
+      <p class="bible-verse"><sup class="bible-vn">1:28</sup>And God blessed them, and God said unto them, Be fruitful, and multiply, and replenish the earth, and subdue it: and have dominion over the fish of the sea, and over the fowl of the air, and over every living thing that moveth upon the earth.</p>
+      <p class="bible-verse"><sup class="bible-vn">1:31</sup>And God saw every thing that he had made, and, behold, it was very good. And the evening and the morning were the sixth day.</p>
+    </blockquote>
     <p>On the sixth day God makes the land animals: cattle, creeping things, and beasts of the earth, each &quot;after his kind.&quot; Then the pattern changes. Instead of &quot;Let there be&quot; or &quot;Let the earth bring forth,&quot; God says, &quot;Let us make man in our image, after our likeness.&quot; The words &quot;Let us&quot; and &quot;our&quot; have been understood in different ways. Christians have often heard in them a hint of the triune God, Father, Son, and Holy Spirit, while others read them as God speaking in the plural of majesty or addressing his heavenly court. Whatever the nuance, the passage is clear that mankind is made by God&#x27;s deliberate decision, and made uniquely.</p>
     <p>&quot;So God created man in his own image, in the image of God created he him; male and female created he them.&quot; The verse is poetic and repeats &quot;the image of God&quot; for emphasis. Both male and female are made in God&#x27;s image. To be made in God&#x27;s image means that human beings are created to represent God and to reflect something of him in the world. This is why human life has such dignity: &quot;for in the image of God made he man&quot; (Genesis 9:6).</p>
     <p>God blesses them and gives them a task: &quot;Be fruitful, and multiply, and replenish the earth, and subdue it: and have dominion over the fish of the sea, and over the fowl of the air, and over every living thing that moveth upon the earth.&quot; Dominion here is a responsibility given by God, to be exercised under him, as stewards of what he has made. God also provides food: seed-bearing plants and fruit for people, and green plants for the animals and birds.</p>
     <p>&quot;And God saw every thing that he had made, and, behold, it was very good.&quot; Before, God saw that each part was good. Now, looking at the whole, he calls it very good. The sixth day ends, and creation is complete.</p>
     <h3>The seventh day: God rests (2:1–3)</h3>
+    <blockquote class="bible-sec-verses">
+      <p class="bible-sec-ref">Genesis 2:1–3 <span class="bible-translation">(KJV)</span></p>
+      <p class="bible-verse"><sup class="bible-vn">2:1</sup>Thus the heavens and the earth were finished, and all the host of them.</p>
+      <p class="bible-verse"><sup class="bible-vn">2:2</sup>And on the seventh day God ended his work which he had made; and he rested on the seventh day from all his work which he had made.</p>
+      <p class="bible-verse"><sup class="bible-vn">2:3</sup>And God blessed the seventh day, and sanctified it: because that in it he had rested from all his work which God created and made.</p>
+    </blockquote>
     <p>&quot;Thus the heavens and the earth were finished, and all the host of them.&quot; The work is done. &quot;And on the seventh day God ended his work which he had made; and he rested on the seventh day from all his work which he had made.&quot; God does not rest because he is tired. Isaiah says that the Creator &quot;fainteth not, neither is weary&quot; (Isaiah 40:28). He rests because his work is finished.</p>
     <p>&quot;And God blessed the seventh day, and sanctified it.&quot; The seventh day is the only day that God blesses and sets apart as holy. Later, the fourth commandment looks back to this day: &quot;For in six days the LORD made heaven and earth, the sea, and all that in them is, and rested the seventh day: wherefore the LORD blessed the sabbath day, and hallowed it&quot; (Exodus 20:11). Christians have understood the Sabbath and the Lord&#x27;s Day in different ways, but all can agree that God&#x27;s rest sets a pattern of worship, gratitude, and trust in the God who provides.</p>
     <p>The account ends with a summary: God rested &quot;from all his work which God created and made.&quot; The world is finished, blessed, and at rest in the presence of its Maker.</p>
