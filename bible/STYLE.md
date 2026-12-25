@@ -485,3 +485,18 @@ recent, and leaves out the printable guide pages. `bible/build_bible.py` rewrite
 Every Bible page, the guide pages, and the homepage carry a
 `<link rel="alternate" type="application/rss+xml">` tag for it, and the footer of the Bible pages has an "RSS" link.
 The news feed is `news/feed.xml`, rewritten by `news/build_news.py` the same way.
+
+## Share buttons and share previews (added Dec 25, 2026)
+
+Seth asked for share buttons on every Bible study. `bible/build_bible.py` adds them automatically, so the
+twice-weekly routine needs no extra step: just build the study as usual.
+
+- Every study page gets a "Share" row under the headline/deck and again near the end (after the
+  "Print the study guide" button). The printable guide pages (`<slug>-guide.html`) do not get share buttons.
+- Buttons: Facebook, X, Text (phones and touch screens only), Email, Copy link (copies the canonical URL
+  and shows "Link copied"), and Share… (only where the browser supports `navigator.share`).
+- The markup comes from `share.py` at the site root; the behavior is in `/assets/share.js`. No third-party
+  share scripts, SDKs or tracking pixels.
+- Each click sends a GA4 event: `gtag('event','share',{method:'facebook'|'x'|'sms'|'email'|'copy'|'native', content_type:'bible', item_id:<study slug>})`.
+- Share previews: study pages use `og:type=article`, `og:site_name` "Posted Weekly", and the default share
+  image `https://postedweekly.com/assets/share-default.png` (1200x630), with `twitter:card` `summary_large_image`.

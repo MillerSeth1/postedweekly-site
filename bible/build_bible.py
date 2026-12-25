@@ -30,6 +30,8 @@ INDEX_PATH = os.path.join(HERE, "studies.json")
 
 # Shared email sign-up box (same FormSubmit endpoint and script as the news pages).
 sys.path.insert(0, os.path.join(SITE, "news"))
+sys.path.insert(0, SITE)
+from share import share_row, share_script  # noqa: E402
 from build_news import signup_box, SIGNUP_SCRIPT, SIGNUP_ENDPOINT  # noqa: E402
 
 GA = ('<script async src="https://www.googletagmanager.com/gtag/js?id=G-X2KCDVCK8C"></script>'
@@ -182,11 +184,14 @@ def head(title, desc, canon, ld, og_type):
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{canon}">
-<meta property="og:image" content="{BASE}/og-image.png">
+<meta property="og:image" content="{BASE}/assets/share-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Posted Weekly: news, Bible studies, and articles">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{E(title)}">
 <meta name="twitter:description" content="{E(desc)}">
-<meta name="twitter:image" content="{BASE}/og-image.png">
+<meta name="twitter:image" content="{BASE}/assets/share-default.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
@@ -640,6 +645,7 @@ def render_study(s, studies):
     <p class="bible-label"><span class="beat beat-bible">{label(s)}</span><time datetime="{s['date']}">{long_date(s['date'])}</time><span class="dot" aria-hidden="true">&middot;</span><span>{minutes} min read</span></p>
     <h1>{E(s['title'])}</h1>
     <p class="bible-deck">{E(s['deck'])}</p>
+{share_row(canon, s['title'], "bible", s['slug'], "top", label="Share this study")}
   </header>
 {cover}{key_verse_block(s)}
 {scripture_block(s)}
@@ -671,6 +677,7 @@ def render_study(s, studies):
   </aside>
 {read_ahead_block(s)}
 {print_button(s)}
+{share_row(canon, s['title'], "bible", s['slug'], "bottom", label="Share this study")}
   <nav class="bible-study-nav" aria-label="Bible study navigation">
 {chr(10).join(nav_links)}
   </nav>
@@ -681,6 +688,7 @@ def render_study(s, studies):
 {FOOTER}
 {QUESTION_SCRIPT}
 {SIGNUP_SCRIPT}
+{share_script()}
 </body>
 </html>
 """

@@ -29,6 +29,9 @@ the original layout.
 """
 import html, json, os, re, sys, datetime
 
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from share import share_row, share_script  # noqa: E402
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(HERE)
 BASE = "https://postedweekly.com"
@@ -264,11 +267,14 @@ def head(title, desc, canon, ld, og_type="website"):
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{canon}">
-<meta property="og:image" content="{BASE}/og-image.png">
+<meta property="og:image" content="{BASE}/assets/share-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Posted Weekly: news, Bible studies, and articles">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{E(title)}">
 <meta name="twitter:description" content="{E(desc)}">
-<meta name="twitter:image" content="{BASE}/og-image.png">
+<meta name="twitter:image" content="{BASE}/assets/share-default.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
@@ -348,6 +354,10 @@ def brief_card(s):
       </article>"""
 
 
+def edition_share_title(d):
+    return f"Posted Weekly News: {long_date(d).split(', ', 1)[1]} edition"
+
+
 def render_v2(ed, editions, canonical_path):
     d = ed["date"]
     arts, briefs = ed["articles"], ed["briefs"]
@@ -367,7 +377,7 @@ def render_v2(ed, editions, canonical_path):
         "hasPart": [{"@type": "NewsArticle", "headline": a["headline"], "url": f"{BASE}/news/{a['slug']}.html", "datePublished": a["date"]} for a in arts]
                    + [{"@type": "NewsArticle", "headline": b["title"], "url": (f"{BASE}/news/{b['slug']}.html" if brief_has_article(b) else b["url"]), "datePublished": b["date"]} for b in briefs],
     }
-    return f"""{head(title, desc, canon, ld)}
+    return f"""{head(title, desc, canon, ld, "article")}
 <body class="news-page">
 <a class="skip" href="#main">Skip to content</a>
 {NAV}
@@ -379,6 +389,9 @@ def render_v2(ed, editions, canonical_path):
       <p class="news-edition"><time datetime="{d}">{long_date(d)}</time> edition</p>
     </div>
     <p class="news-standard">Real news, no fluff. Original U.S. reporting first, a short daily brief below, and zero celebrity or lifestyle clickbait.</p>
+    <div class="news-edition-share-top">
+{share_row(canon, edition_share_title(d), "news", d, "top", label="Share this edition")}
+    </div>
   </div>
 
   <div class="filters news-filters news-filters-top" role="group" aria-label="Filter stories by beat" hidden>
@@ -422,11 +435,16 @@ def render_v2(ed, editions, canonical_path):
 {archive(editions, d)}
     </ul>
   </section>
+
+  <div class="news-edition-share-bottom">
+{share_row(canon, edition_share_title(d), "news", d, "bottom", label="Share this edition")}
+  </div>
 </div>
 </main>
 {FOOTER}
 {SCRIPT}
 {SIGNUP_SCRIPT}
+{share_script()}
 </body>
 </html>
 """
@@ -480,6 +498,7 @@ def render_article(a, ed, editions, edition_all=None):
     <h1>{E(a['headline'])}</h1>
     <p class="news-deck">{E(a['deck'])}</p>
     <p class="news-byline">By Posted Weekly &middot; {long_date(d).split(", ", 1)[1]} edition &middot; Based on {len(a['sources'])} sources</p>
+{share_row(canon, a['headline'], "news", a['slug'], "top", label="Share this article")}
   </header>
   <div class="news-article-body">
 {chr(10).join(body)}
@@ -491,6 +510,7 @@ def render_article(a, ed, editions, edition_all=None):
 {src_items}
     </ol>
   </aside>
+{share_row(canon, a['headline'], "news", a['slug'], "bottom", label="Share this article")}
   <nav class="news-more" aria-labelledby="more-title">
     <h2 id="more-title">More from this edition</h2>
     <ul>
@@ -503,6 +523,7 @@ def render_article(a, ed, editions, edition_all=None):
 </main>
 {FOOTER}
 {SIGNUP_SCRIPT}
+{share_script()}
 </body>
 </html>
 """
@@ -540,11 +561,14 @@ def render_v1(ed, editions, canonical_path):
     lead = story_card(ups[0], lead=True)
     rest = "\n".join(story_card(s) for s in ups[1:])
     ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": canon, "datePublished": d}
-    return f"""{head(title, desc, canon, ld)}
+    return f"""{head(title, desc, canon, ld, "article")}
 <body class="news-page">
 <a class="skip" href="#main">Skip to content</a>
 {NAV}
 <main id="main"><div class="wrap">
+  <div class="news-edition-share-top">
+{share_row(canon, edition_share_title(d), "news", d, "top", label="Share this edition")}
+  </div>
   <section class="brief-strip"><ol class="brief-list">
 {major}
   </ol></section>
@@ -556,10 +580,14 @@ def render_v1(ed, editions, canonical_path):
     </div>
   </section>
 {signup_box()}
+  <div class="news-edition-share-bottom">
+{share_row(canon, edition_share_title(d), "news", d, "bottom", label="Share this edition")}
+  </div>
 </div></main>
 {FOOTER}
 {SCRIPT}
 {SIGNUP_SCRIPT}
+{share_script()}
 </body>
 </html>
 """
