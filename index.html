@@ -117,9 +117,6 @@
     <a href="/news/">News</a>
     <a href="/bible/">Bible</a>
     <a href="/" aria-current="page">Articles</a>
-    <a href="/#golf">Golf</a>
-    <a href="/#aviation">Aviation</a>
-    <a href="/#small-business">Small Business</a>
   </nav>
 </div></header>
 <main id="main">
@@ -266,19 +263,23 @@
     btns.forEach(function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-filter")===cat ? "true":"false"); });
     title.textContent = cat==="all" ? "Latest articles" : names[cat];
     empty.hidden = shown>0;
-    [].slice.call(document.querySelectorAll('nav[aria-label="Primary"] a')).forEach(function(a){
-      var h=a.getAttribute("href");
-      if(h==="/#"+cat) a.setAttribute("aria-current","true"); else if(h.indexOf("/#")===0) a.removeAttribute("aria-current");
-    });
   }
-  function fromHash(){ var h=(location.hash||"").replace("#",""); apply(h||"all"); }
+  function fromUrl(){
+    var h=(location.hash||"").replace("#","").toLowerCase();
+    var q="";
+    try { q=(new URLSearchParams(location.search).get("cat")||"").toLowerCase(); } catch(e) {}
+    q=q.replace(/\s+/g,"-").replace(/&/g,"");
+    if(q==="homehealth"||q==="home-and-health") q="home-health";
+    if(q==="smallbusiness") q="small-business";
+    apply(valid.indexOf(h)>0 ? h : (valid.indexOf(q)>0 ? q : "all"));
+  }
   btns.forEach(function(b){ b.addEventListener("click", function(){
     var c=b.getAttribute("data-filter");
     if(history.replaceState) history.replaceState(null,"", c==="all" ? location.pathname : "#"+c); else location.hash = c==="all" ? "" : c;
     apply(c);
   }); });
-  window.addEventListener("hashchange", fromHash);
-  fromHash();
+  window.addEventListener("hashchange", fromUrl);
+  fromUrl();
 })();
 </script>
 </body>

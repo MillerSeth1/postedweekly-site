@@ -52,9 +52,6 @@ NAV = """<header class="top"><div class="wrap">
     <a href="/news/" aria-current="page">News</a>
     <a href="/bible/">Bible</a>
     <a href="/">Articles</a>
-    <a href="/#golf">Golf</a>
-    <a href="/#aviation">Aviation</a>
-    <a href="/#small-business">Small Business</a>
   </nav>
 </div></header>"""
 

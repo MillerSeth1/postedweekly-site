@@ -42,9 +42,6 @@ NAV = """<header class="top"><div class="wrap">
     <a href="/news/">News</a>
     <a href="/bible/" aria-current="page">Bible</a>
     <a href="/">Articles</a>
-    <a href="/#golf">Golf</a>
-    <a href="/#aviation">Aviation</a>
-    <a href="/#small-business">Small Business</a>
   </nav>
 </div></header>"""
 
@@ -864,6 +861,7 @@ def render_guide(s):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
 <style>{GUIDE_CSS}</style>
+{GA}
 </head>
 <body class="guide-page">
 <div class="toolbar">
