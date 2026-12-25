@@ -426,3 +426,6 @@ Suggested unsubscribe search (includeSpamTrash true):
 Read each reply in full so the quoted original can be used to tell the lists apart.
 
 Sign-up box on Bible pages: bible/build_bible.py imports signup_box from news/build_news.py and calls it with default="bible".
+
+## Accuracy rule (Seth, Dec 24, 2026)
+State only what Scripture says or what historic Christian teaching holds, and say which is which. Never present tradition as if the text itself says it (for example, Genesis does not name its author; say Christians have long received it as the work of Moses). When citing a verse as support, make sure it actually says what you claim, and quote it in exact KJV wording.
