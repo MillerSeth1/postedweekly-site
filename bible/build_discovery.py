@@ -368,7 +368,7 @@ def render_index(studies):
   <section class="bible-feed" aria-labelledby="dbs-list-title">
     <div class="bible-feed-head"><h2 id="dbs-list-title">Studies</h2></div>
     <div class="bible-list">
-{chr(10).join(cards) if cards else '      <p class="bible-empty">The first Discovery Bible Study, on prayer (Matthew 6:5–15), is coming Friday, January 1.</p>'}
+{chr(10).join(cards) if cards else '      <p class="bible-empty">The first Discover the Bible study, on prayer (Matthew 6:5–15), is coming Friday, January 1.</p>'}
     </div>
   </section>
 {bb.question_box("discovery-index", "dbs")}

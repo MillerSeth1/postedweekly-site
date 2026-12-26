@@ -779,7 +779,7 @@ def discovery_section():
     """Separate Discover the Bible section on /bible/."""
     studies = discovery_studies()
     if not studies:
-        card_html = """    <p class="dbs-card-line">The first Discovery Bible Study, on prayer (Matthew 6:5–15), is coming Friday, January 1.</p>"""
+        card_html = """    <p class="dbs-card-line">The first Discover the Bible study, on prayer (Matthew 6:5–15), is coming Friday, January 1.</p>"""
         # The sentence Seth asked for still says Discovery Bible Study.
     else:
         latest = sorted(studies, key=lambda s: (s["date"], int(s["number"])))[-1]
