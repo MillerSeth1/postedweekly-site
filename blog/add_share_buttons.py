@@ -9,7 +9,14 @@ For every blog/<slug>.html except blog/index.html:
   - adds <script src="/assets/share.js" defer></script> before </body>;
   - fills in any missing Open Graph / Twitter card tags. If og:image is missing
     or is the old sales og-image.png, it uses the post's cover image, or
-    assets/share-default.png when the post has no cover.
+    assets/share-default.png when the post has no cover;
+  - adds the email sign-up box (the same one the news pages use, from
+    news/build_news.py signup_box, with "Morning news brief" checked and
+    "Bible study" unchecked) after the end share row and before the
+    "Keep reading" box, plus its script before </body>.
+
+Pages that are redirects (a meta refresh, such as the old Christmas article
+address) are skipped.
 
 The shared URL is the page's canonical URL. Safe to run again: existing share
 rows are replaced, never duplicated. Run it after adding a new blog post.
@@ -20,9 +27,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(HERE)
 sys.path.insert(0, SITE)
 from share import share_row, share_script  # noqa: E402
+sys.path.insert(0, os.path.join(SITE, "news"))
+from build_news import signup_box, SIGNUP_SCRIPT  # noqa: E402
 
 BASE = "https://postedweekly.com"
 E = html.escape
+SIGNUP_RE = re.compile(r'\n?[ \t]*<section class="brief-signup[^"]*" aria-labelledby="[^"]*">.*?</section>', re.S)
 ROW_RE = re.compile(r'\n?<div class="share-row share-row-(?:top|bottom)" data-share .*?</div>', re.S)
 
 
@@ -81,6 +91,11 @@ def process(path):
     slug = os.path.splitext(os.path.basename(path))[0]
     page = open(path, encoding="utf-8").read()
     orig = page
+    if 'http-equiv="refresh"' in page or "<article" not in page:
+        print("skipped (redirect) " + os.path.relpath(path, SITE))
+        return
+    page = SIGNUP_RE.sub("", page)
+    page = page.replace("\n" + SIGNUP_SCRIPT, "").replace(SIGNUP_SCRIPT + "\n", "").replace(SIGNUP_SCRIPT, "")
     page = ROW_RE.sub("", page)
     page, canon = fix_og(page, slug)
     h1 = re.search(r"<h1[^>]*>(.*?)</h1>", page, re.S)
@@ -95,8 +110,13 @@ def process(path):
     else:
         i = page.index("</article>")
     page = page[:i] + bottom + "\n" + page[i:]
+    j = page.index(bottom) + len(bottom)
+    signup = signup_box(compact=True, uid="blog-" + slug, default="news")
+    page = page[:j] + "\n" + signup + page[j:]
     if share_script() not in page:
         page = page.replace("</body>", share_script() + "\n</body>", 1)
+    if SIGNUP_SCRIPT not in page:
+        page = page.replace("</body>", SIGNUP_SCRIPT + "\n</body>", 1)
     if page != orig:
         open(path, "w", encoding="utf-8").write(page)
     print(("updated " if page != orig else "unchanged ") + os.path.relpath(path, SITE))

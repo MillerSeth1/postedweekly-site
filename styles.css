@@ -611,3 +611,8 @@ article.post > .share-row-top{margin:-6px 0 26px}
   .share-label{flex-basis:100%;margin:0 0 2px}
 }
 @media print{.share-row{display:none!important}}
+
+/* Email sign-up on the homepage and the articles list (Dec 25, 2026) */
+.signup-wrap{padding-bottom:56px}
+.signup-wrap .brief-signup{margin-top:48px}
+@media (max-width:720px){.signup-wrap{padding-bottom:40px}.signup-wrap .brief-signup{margin-top:36px}}
