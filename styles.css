@@ -96,7 +96,6 @@ h2{font-size:clamp(26px,3vw,34px);line-height:1.15;letter-spacing:-.015em;margin
 .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .blog-grid{grid-template-columns:repeat(2,1fr)}
 .blog-grid .card h3{font-size:25px}
-.samples{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .post-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
 
 /* ---------- Homepage masthead + featured ---------- */
@@ -236,7 +235,7 @@ article.post blockquote{border-left:3px solid var(--terra);margin-top:24px;margi
   .featured{grid-template-columns:1fr}
   .featured .thumb{border-right:0;border-bottom:1px solid var(--line)}
   .featured .body{padding:32px 32px 36px}
-  .grid-3,.samples,.blog-grid{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.blog-grid{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:720px){
   .wrap{padding:0 20px}
@@ -248,7 +247,7 @@ article.post blockquote{border-left:3px solid var(--terra);margin-top:24px;margi
   nav[aria-label="Primary"] a.nav-cta{padding:9px 14px;font-size:14px}
   .hero{padding:44px 0 28px}
   section{padding:48px 0}
-  .steps,.plans,.samples,.grid-3,.post-grid,.showcase{grid-template-columns:1fr}
+  .steps,.plans,.grid-3,.post-grid,.showcase{grid-template-columns:1fr}
   .masthead{padding-top:24px}
   .featured-wrap{padding:26px 0 40px}
   .featured .body{padding:26px 22px 28px}

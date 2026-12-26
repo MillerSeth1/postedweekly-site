@@ -60,7 +60,7 @@ NAV = """<header class="top"><div class="wrap">
 
 FOOTER = """<footer><div class="wrap">
   <span class="brand">Posted Weekly</span>
-  <span>&copy; 2026 Posted Weekly &middot; <a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a> &middot; <a href="/plans.html">Work with us</a> &middot; <a href="/news/feed.xml" type="application/rss+xml">RSS</a></span>
+  <span>&copy; 2026 Posted Weekly &middot; <a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a> &middot; <a href="/news/feed.xml" type="application/rss+xml">RSS</a></span>
 </div></footer>"""
 
 SCRIPT = """<script>
