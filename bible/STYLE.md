@@ -63,9 +63,8 @@ rule, and each study should be reviewed against it before it is published.
   GitHub). Keep the KJV wording and punctuation exactly; collapse line breaks
   inside a verse into single spaces. Never quote the NIV, ESV, NKJV, or any other
   copyrighted translation, not even a phrase.
-- **Original writing.** Write about 1,800–2,400 words (Connect, Discover, Multiply format, including the full walk-through) of original commentary
-  (count the intro, the walk-through, and the "about God" and "about people"
-  summaries; do not
+- **Original writing.** Write about 1,200–1,800 words of original commentary
+  (count the intro, the walk-through, and "What this means for us today"; do not
   count the passage text, cross-reference list, questions, or prayer). Use a warm,
   reverent, clear voice that is faithful to the text and broadly Christian, not
   tied to one denomination. Do not copy or closely paraphrase any commentary,
@@ -83,33 +82,27 @@ rule, and each study should be reviewed against it before it is published.
 
 ## Required structure of each study
 
-**Discovery Bible Study format (Seth, Dec 25, 2026).** Every study follows the
-Connect, Discover, Multiply format from the bookmark Seth shared. Its three boxes say:
-- CONNECT: "What are you thankful for? What is a stress or need in your life? What is a stress or need in your community? How can this group help?" and, after the first week, "Who did you discuss last week's passage with? How did it go? How did you do with last week's 'I will' statement?"
-- DISCOVER: "Read the passage out loud. Retell the passage in your own words. What does this passage say about God? What does this passage say about people?"
-- MULTIPLY: "What must you do to obey this passage? Use 'I will' statements. Who can you share this week's passage with?"
+The verse-by-verse studies in "Through the Bible" do not use the Connect/Discover/Multiply format. Each study is the teaching itself, in the order below, and keeps its own "For small groups" questions inside "Reflect on Your Life". (Restored Dec 25, 2026 at Seth's request, after the Discovery Bible Study format was tried and set aside for these studies.)
 
-The page order is:
+1. Title, plus the series label by book and study number (for example "Genesis, Study 2").
+2. A short key-verse callout just under the title: one or two verses, the reference, and the exact KJV text (from the `key_verse` field). Choose the verse or verses that best capture the passage.
+3. The full KJV passage in a collapsed "Read the full passage (<passage>, KJV)" section (`<details>`, closed by default), one verse per line with verse numbers. When a passage crosses a chapter boundary, the generator adds chapter labels and numbers verses as chapter:verse.
+4. An intro on the setting: who wrote, to whom, why, and where this passage sits in the book. The intro comes right after the key verse and the collapsed passage.
+5. A verse-by-verse or section-by-section walk-through with clear subheads. Each section opens with only the 1–4 verses it discusses, as a compact quoted block with verse numbers and the reference. The generator copies the exact KJV text from the passage `verses` data, so never retype it. If a section covers many verses, quote the most important 2–4 and give the full range in `verses_ref`.
 
-1. **Header.** The series/book label, the title, one line under the title: "Use this study alone or with a group: Connect, Discover, Multiply." Then the deck, the key-verse callout (one or two verses, the reference, and the exact KJV text from `key_verse`), and the top share row.
-2. **Connect.** The bookmark's Connect questions, lightly adapted so they work for one reader or a group (`connect.questions`). Then a "Since the last study" box. The builder fills it automatically from the previous study in the same series: it names that study, lists its "I will" examples, and asks how the reader did with their "I will" statement and who they shared that passage with. For the first study in the series (and a standalone study with no earlier standalone study), it shows the short welcome line in `connect.welcome` instead.
-3. **Discover.**
-   - **Read the passage out loud.** The full KJV passage in the collapsed "Read the full passage (<passage>, KJV)" box (`<details>`, closed by default), with a prompt to read it aloud, twice if in a group. One verse per line with verse numbers; when a passage crosses a chapter boundary, the generator adds chapter labels and numbers verses as chapter:verse.
-   - The intro on the setting: who wrote, to whom, why, and where this passage sits in the book.
-   - **Retell it in your own words.** A short prompt plus a brief model retelling of 3–5 plain sentences (`discover.retell`).
-   - **Walk through the passage.** The full section-by-section walk-through, kept fully visible: never collapsed, never shortened, and each section keeps its own heading (for example "In the beginning God created (1:1–2)"). Each section opens with only the 1–4 verses it discusses, as a compact quoted block with verse numbers and the reference. The generator copies the exact KJV text from the passage `verses` data, so never retype it. If a section covers many verses, quote the most important 2–4 and give the full range in `verses_ref`.
-   - **What does this passage say about God?** A summary that looks back over the walk-through and adds to it, focused on what the passage reveals about God. It does not replace the walk-through.
-   - **What does this passage say about people?** What the passage reveals about mankind, such as our design, sin, need, and calling. Biblical teaching on marriage and sexuality belongs here (for Genesis 1:27, that God created mankind male and female, and that marriage is the lifelong covenant of one man and one woman), in a gracious tone.
-   - Keep cross-references and historical or language notes woven into the teaching. The cross-reference list follows Discover.
-4. **Multiply.**
-   - **What must you do to obey this passage?** A short explanation of "I will" statements, 3 example "I will…" statements tied to the passage (`multiply.i_will`), a line for the reader to write their own, and the heart questions as prompts for writing it (`multiply.heart_questions`, 4–5 personal, searching questions in the second person, tied to the passage). Keep the tone gracious, never preachy or condemning, and point readers to grace, repentance, and growth in Christ.
-   - **Who can you share this passage with?** A line encouraging them to share it this week (`multiply.share_prompt`), with a share row right there.
+This layout (changed Dec 24, 2026 at Seth's request) keeps readers from scrolling through the whole passage before the teaching starts. The teaching should begin within about one phone screen of the title.
+6. Cross-references to other KJV verses, quoted briefly.
+7. "What this means for us today."
+8. **"Reflect on Your Life"**, the personal application section (added Dec 24, 2026 at Seth's request, so every study helps the reader reflect on their own life and grow as a Christian). It has four parts:
+   - **Look at your heart.** 4–5 personal, searching questions in the second person ("you"), tied directly to this passage, for example "Where in your life are you trying to bring order without inviting God in?" These replace the old reflection questions. Keep the tone gracious, never preachy or condemning, and point readers to grace, repentance, and growth in Christ.
+   - **Live it this week.** 2–3 concrete, doable practices grounded in the passage, such as resting on the Lord's Day, thanking God for one part of his creation each morning, or reading the next passage ahead.
    - **Memory verse.** The study's key verse, set apart, with a short encouragement to memorize it this week. The generator copies the exact KJV text from the passage data.
-5. **End of the page.** The closing prayer, written in the first person ("I", "me", "my") so readers can pray it as their own; "Next: <next passage>"; **"Read ahead before the next study"**; the "Print the study guide" button; the **"Send a question"** box; the closing share row; study navigation; and the email sign-up box.
-
-The separate "What this means for us today" and "Reflect on Your Life" headings and the "For small groups" list are no longer used (removed Dec 25, 2026). Their content is folded into Discover and Multiply.
-
-**"Read ahead before the next study."** A short box that splits the next passage into daily readings, one per day until the next study: Sunday to Wednesday is 3 days, Wednesday to Sunday is 4. Each day shows its reference, linked to that passage in the KJV on BibleGateway. Use the optional `read_ahead` field to choose the split at natural breaks; otherwise the builder divides the next passage evenly and works out the days from the study date and the Sunday/Wednesday schedule.
+   - **For small groups.** 2–3 discussion questions, shown as a separate, smaller list.
+9. A short closing prayer, written in the **first person** ("I", "me", "my") so readers can pray it as their own.
+10. "Next: <next passage>."
+11. **"Read ahead before the next study."** A short box that splits the next passage into daily readings, one per day until the next study: Sunday to Wednesday is 3 days, Wednesday to Sunday is 4. Each day shows its reference, linked to that passage in the KJV on BibleGateway. Use the optional `read_ahead` field to choose the split at natural breaks; otherwise the builder divides the next passage evenly and works out the days from the study date and the Sunday/Wednesday schedule.
+12. A **"Print the study guide"** button that opens `bible/<slug>-guide.html`, a print-optimized guide generated by `build_bible.py`.
+13. A **"Send a question"** box (see "Reader questions" below), then the email sign-up box.
 
 ## SEO requirements
 
@@ -153,18 +146,12 @@ passage (e.g. "Genesis 1:1–2:3"), translation ("King James Version"),
 verses: [{chapter, n, text}],
 key_verse: {ref (e.g. "Genesis 1:1" or "John 1:1, 14"), verses: [{chapter, n}]} (one or two verses),
 intro: {heading, paragraphs[]},
-connect: {questions: [the 4 Connect questions], welcome: string (shown when there is no previous study)},
-discover: {
-  read_prompt: string,
-  retell: {prompt, model: [3 to 5 sentences]},
-  walkthrough: {heading: "Walk through the passage", prompt,
-                sections: [{heading, verses: [{chapter, n}] (1–4 verses), verses_ref (e.g. "Genesis 1:6–13"), paragraphs[]}]},
-  about_god: {prompt, sections: [{heading, verses, verses_ref, paragraphs[]}]},
-  about_people: {prompt, sections: [{heading, verses, verses_ref, paragraphs[]}]}
-},
+sections: [{heading, verses: [{chapter, n}] (1–4 verses), verses_ref (e.g. "Genesis 1:6–13"), paragraphs[]}],
 cross_references: [{ref, text}],
-multiply: {obey_intro, i_will: [3 "I will…" statements], heart_prompt,
-           heart_questions: [4 to 5 strings, second person], share_prompt, memory_encouragement},
+today: {heading: "What this means for us today", paragraphs[]},
+reflect: {heading: "Reflect on Your Life", heart_questions: [4 to 5 strings, second person],
+          practices: [2 to 3 strings], memory_encouragement: string},
+group_questions: [2 to 3 strings],
 prayer: string (first person),
 next: {passage, note},
 read_ahead (optional): {passage, next_study_date (YYYY-MM-DD, optional),
@@ -338,12 +325,12 @@ Run everything from the repo root, `/workspace/sgl-legado/postedweekly-site`.
    cp bible/data/genesis-01-01-02-03.json bible/data/genesis-02-04-25.json
    ```
    Then edit `bible/data/genesis-02-04-25.json`: slug, book, study, date, titles,
-   description, deck, passage, verses, key_verse, intro, connect, discover (read_prompt,
-   retell, walkthrough, about_god, about_people), cross_references, multiply, prayer, next, and read_ahead. Keep `series` as "Through the Bible". Do not add
+   description, deck, passage, verses, key_verse, intro, sections, cross_references, today,
+   reflect, group_questions, prayer, next, and read_ahead. Keep `series` as "Through the Bible". Do not add
    `standalone`.
-4. Check the commentary word count (target 1,800–2,400) and the description length:
+4. Check the commentary word count (target 1,200–1,800) and the description length:
    ```
-   python3 -c "import json;s=json.load(open('bible/data/genesis-02-04-25.json'));w=sum(len(p.split()) for p in s['intro']['paragraphs'])+sum(len(p.split()) for part in ('walkthrough','about_god','about_people') for x in s['discover'][part]['sections'] for p in x['paragraphs']);print('words',w,'desc',len(s['description']),'i will',len(s['multiply']['i_will']),'heart questions',len(s['multiply']['heart_questions']))"
+   python3 -c "import json;s=json.load(open('bible/data/genesis-02-04-25.json'));w=sum(len(p.split()) for p in s['intro']['paragraphs'])+sum(len(p.split()) for x in s['sections'] for p in x['paragraphs'])+sum(len(p.split()) for p in s['today']['paragraphs']);print('words',w,'desc',len(s['description']),'heart questions',len(s['reflect']['heart_questions']),'practices',len(s['reflect']['practices']),'group',len(s['group_questions']))"
    ```
 5. Build the study page, the index, and studies.json:
    ```
@@ -390,9 +377,8 @@ page is live.
    `.txt`, and `.meta.json` (which holds the subject,
    `Posted Weekly Bible Study: <study title>`). The body has the series/book label,
    title, passage reference, the key verse (not the full passage, since Dec 24, 2026), a 2–3 paragraph excerpt of the
-   intro, a "Read the full study" button linking to our page, the Connect questions, the
-   "about God" and "about people" questions with a short excerpt of each, the "I will"
-   examples, the share prompt, the memory verse, the read-ahead plan,
+   intro, a "Read the full study" button linking to our page, the "Reflect on Your Life"
+   section (heart questions, practices, memory verse, and prayer), the read-ahead plan,
    and the footer "SGL Legado, LLC · 4539 N 22nd St, Ste R, Phoenix, AZ 85016".
 2. Check the recipient list,
    `/workspace/sgl-legado/blog-service/bible-subscribers.csv`
@@ -463,13 +449,9 @@ State only what Scripture says or what historic Christian teaching holds, and sa
 `python3 bible/build_bible.py --all` (or a single data file) also writes
 `bible/<slug>-guide.html` for each study. Each study page links to it with a
 "Print the study guide" button. The guide is real HTML, not a PDF. It holds the
-title and reference, the key verse, and the same three-part bookmark layout:
-Connect (the Connect questions), Discover (the full KJV passage in a compact two-column
-layout, blank lines for retelling, the walk-through section list, and blank lines under
-"What does this passage say about God?" and "What does this passage say about people?"),
-and Multiply (the "I will" examples with blank "I will" lines, the heart questions, a
-blank line for who to share with, and the memory verse). Then come the prayer and the
-read-ahead plan, with
+title and reference, the key verse, the full KJV passage in a compact two-column
+layout, the heart questions, the practices, the small-group questions, the memory
+verse, the prayer, the read-ahead plan, and blank lines for notes, with
 "postedweekly.com/bible" at the bottom. Print CSS (`@media print`) removes the
 on-screen toolbar, and the guide has no site nav or footer. It is meant to fit
 about 1–2 printed Letter pages; check it with a print preview (for example
@@ -490,8 +472,8 @@ Twice-weekly routine (Sunday and Wednesday mornings), before writing the next st
 1. Check sgllegado@gmail.com, **including Spam**, for messages with the subject
    "Bible study question". Ignore obvious spam and anything marked as a test.
 2. If a good question fits the next passage, answer it in that study in a short
-   **"You asked"** note, placed where it fits best (for example in Multiply, before
-   the prayer). Never name the person or include their email.
+   **"You asked"** note, placed where it fits best (for example just before
+   "Reflect on Your Life"). Never name the person or include their email.
    Follow every rule in this file, including "Christian perspective only" and the accuracy rule.
 3. **Never send a reply email to the asker.** If a question seems to deserve a
    personal reply, mention it to Seth instead and let him decide.
@@ -511,8 +493,8 @@ The news feed is `news/feed.xml`, rewritten by `news/build_news.py` the same way
 Seth asked for share buttons on every Bible study. `bible/build_bible.py` adds them automatically, so the
 twice-weekly routine needs no extra step: just build the study as usual.
 
-- Every study page gets a "Share" row under the key-verse callout, in Multiply under "Who can you share this passage with?",
-  and again near the end (after the "Send a question" box). The printable guide pages (`<slug>-guide.html`) do not get share buttons.
+- Every study page gets a "Share" row under the headline/deck and again near the end (after the
+  "Print the study guide" button). The printable guide pages (`<slug>-guide.html`) do not get share buttons.
 - Buttons: Facebook, X, Text (phones and touch screens only), Email, Copy link (copies the canonical URL
   and shows "Link copied"), and Share… (only where the browser supports `navigator.share`).
 - The markup comes from `share.py` at the site root; the behavior is in `/assets/share.js`. No third-party
