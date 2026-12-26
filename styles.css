@@ -612,7 +612,38 @@ article.post > .share-row-top{margin:-6px 0 26px}
 }
 @media print{.share-row{display:none!important}}
 
-/* Email sign-up on the homepage and the articles list (Dec 25, 2026) */
-.signup-wrap{padding-bottom:56px}
-.signup-wrap .brief-signup{margin-top:48px}
-@media (max-width:720px){.signup-wrap{padding-bottom:40px}.signup-wrap .brief-signup{margin-top:36px}}
+/* Slim email sign-up bar under the title on landing pages (Dec 25, 2026) */
+.signup-bar{padding:0;margin:18px 0 0}
+.signup-bar-wrap{margin-top:0}
+.signup-bar-form{position:relative;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0 10px}
+.signup-bar-row{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.signup-bar-line{margin:0 auto 0 0;font-family:var(--serif);font-size:19px;line-height:1.25;font-weight:600;color:var(--ink);letter-spacing:-.005em}
+.signup-bar-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.signup-bar-input{flex:0 1 300px;min-width:0;font-family:var(--sans);font-size:15.5px;color:var(--ink);background:#fff;border:1px solid var(--line-strong);border-radius:8px;padding:9px 12px;line-height:1.3}
+.signup-bar-input::placeholder{color:#8A8D89}
+.signup-bar-input:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px rgba(31,81,67,.16)}
+.signup-bar-input[aria-invalid="true"]{border-color:var(--terra)}
+.signup-bar-btn{flex:0 0 auto;font-family:var(--sans);font-weight:600;font-size:15px;color:#fff;background:var(--green);border:1.5px solid var(--green);border-radius:8px;padding:9px 18px;cursor:pointer;line-height:1.3}
+.signup-bar-btn:hover{background:var(--green-dark);border-color:var(--green-dark)}
+.signup-bar-btn:focus-visible{outline:3px solid rgba(31,81,67,.3);outline-offset:2px}
+.signup-bar-btn:disabled{opacity:.75;cursor:progress}
+.signup-bar-lists{border:0;margin:6px 0 0;padding:0;display:flex;align-items:center;gap:4px 18px;flex-wrap:wrap;min-width:0}
+.signup-bar-lists legend{float:left;font-size:13.5px;font-weight:600;color:var(--muted);padding:0;margin:0 14px 0 0;line-height:26px}
+.signup-bar-lists .brief-signup-check{font-size:14.5px;min-height:26px;gap:7px}
+.signup-bar-form .brief-signup-status{margin:6px 0 0}
+.signup-bar-form.is-done .signup-bar-row,.signup-bar-form.is-done .signup-bar-lists{display:none}
+.signup-bar-form.is-done .brief-signup-status{margin:0;padding:8px 12px;background:var(--green-soft);border-radius:8px}
+.news-mast .signup-bar{margin-top:16px}
+.bible-land-head + .signup-bar{margin-top:18px}
+@media (max-width:720px){
+  .signup-bar,.news-mast .signup-bar,.bible-land-head + .signup-bar{margin-top:8px}
+  .signup-bar-form{padding:6px 0 5px}
+  .signup-bar-input,.signup-bar-btn{padding-top:7px;padding-bottom:7px}
+  .signup-bar-lists .brief-signup-check{min-height:24px}
+  .signup-bar-lists legend{line-height:24px}
+  .signup-bar-line{flex:1 1 100%;font-size:17.5px;margin:0}
+  .signup-bar-row{gap:6px 8px}
+  .signup-bar-input{flex:1 1 auto;width:auto;padding:9px 11px;font-size:16px}
+  .signup-bar-btn{padding:9px 16px;width:auto}
+  .signup-bar-lists{margin-top:3px;gap:2px 16px}
+}

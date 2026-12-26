@@ -229,6 +229,25 @@ textarea.bible-ask-input{resize:vertical;min-height:96px}
     <h1>Special Articles</h1>
     <p>Occasional articles for special days. No study questions.</p>
   </header>
+  <section class="signup-bar" aria-labelledby="special-bar-signup-title">
+    <form class="brief-signup-form signup-bar-form" action="https://formsubmit.co/ajax/74b4c137e1f6a2fa906029097512ca05" method="post" novalidate>
+      <div class="signup-bar-row">
+        <p class="signup-bar-line" id="special-bar-signup-title">Get Posted Weekly free by email</p>
+        <label class="signup-bar-label" for="special-bar-signup-email">Email address</label>
+        <input class="brief-signup-input signup-bar-input" type="email" id="special-bar-signup-email" name="email" placeholder="you@example.com" autocomplete="email" inputmode="email" required aria-describedby="special-bar-signup-status">
+        <button class="brief-signup-btn signup-bar-btn" type="submit">Subscribe</button>
+      </div>
+      <fieldset class="signup-bar-lists">
+        <legend>Send me:</legend>
+        <label class="brief-signup-check"><input type="checkbox" name="list_news" value="news"> <span>News</span></label>
+        <label class="brief-signup-check"><input type="checkbox" name="list_bible" value="bible" checked> <span>Bible</span></label>
+      </fieldset>
+      <input type="hidden" name="lists" value="bible">
+      <div class="brief-signup-hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+      <p class="brief-signup-status" id="special-bar-signup-status" role="status" aria-live="polite"></p>
+      <noscript><p class="brief-signup-status">Please turn on JavaScript to subscribe, or email <a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a>.</p></noscript>
+    </form>
+  </section>
   <section class="bible-land" aria-label="Special Articles">
     <div class="bible-land-cards">
       <article class="bible-land-card bible-land-card-photo">
@@ -248,5 +267,83 @@ textarea.bible-ask-input{resize:vertical;min-height:96px}
   <span class="brand">Posted Weekly</span>
   <span>&copy; 2026 Posted Weekly &middot; <a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a> &middot; <a href="/bible/feed.xml" type="application/rss+xml">RSS</a></span>
 </div></footer>
+<script>
+(function(){
+  var ENDPOINT="https://formsubmit.co/ajax/74b4c137e1f6a2fa906029097512ca05";
+  var forms=[].slice.call(document.querySelectorAll(".brief-signup-form"));
+  var EMAIL_RE=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  function okMessage(lists){
+    var news=lists.indexOf("news")>=0, bible=lists.indexOf("bible")>=0;
+    if(news && bible) return "You’re in—watch for tomorrow’s morning news brief and the next Bible study on Sunday or Wednesday.";
+    if(bible) return "You’re in—watch for the next Bible study on Sunday or Wednesday morning.";
+    return "You’re in—watch for tomorrow’s morning news brief.";
+  }
+  forms.forEach(function(form){
+    var input=form.querySelector(".brief-signup-input");
+    var btn=form.querySelector(".brief-signup-btn");
+    var status=form.querySelector(".brief-signup-status");
+    var honey=form.querySelector('input[name="_honey"]');
+    var newsBox=form.querySelector('input[name="list_news"]');
+    var bibleBox=form.querySelector('input[name="list_bible"]');
+    var listsField=form.querySelector('input[name="lists"]');
+    function setStatus(msg, kind){ status.textContent=msg; status.className="brief-signup-status"+(kind?" is-"+kind:""); }
+    function chosen(){ var l=[]; if(newsBox && newsBox.checked) l.push("news"); if(bibleBox && bibleBox.checked) l.push("bible"); return l; }
+    input.addEventListener("input", function(){ input.removeAttribute("aria-invalid"); if(status.classList.contains("is-error")) setStatus(""); });
+    [newsBox,bibleBox].forEach(function(b){ if(b) b.addEventListener("change", function(){ if(chosen().length && status.classList.contains("is-error")) setStatus(""); }); });
+    form.addEventListener("submit", function(ev){
+      ev.preventDefault();
+      var email=(input.value||"").trim();
+      if(!EMAIL_RE.test(email) || email.length>254){
+        input.setAttribute("aria-invalid","true");
+        setStatus("Please enter a valid email address.","error");
+        input.focus();
+        return;
+      }
+      var lists=chosen();
+      if(!lists.length){
+        setStatus("Please check at least one option: the morning news brief, the Bible study, or both.","error");
+        if(newsBox) newsBox.focus();
+        return;
+      }
+      var listsValue=lists.join(",");
+      if(listsField) listsField.value=listsValue;
+      var OK=okMessage(lists);
+      if(honey && honey.value){ setStatus(OK,"ok"); form.classList.add("is-done"); return; }
+      btn.disabled=true; input.disabled=true;
+      var label=btn.textContent; btn.textContent="Subscribing…";
+      setStatus("");
+      var ctrl=window.AbortController?new AbortController():null;
+      var timer=ctrl?setTimeout(function(){ ctrl.abort(); },120000):null;
+      fetch(ENDPOINT,{
+        method:"POST",
+        headers:{"Content-Type":"application/json","Accept":"application/json"},
+        body:JSON.stringify({
+          email:email,
+          lists:listsValue,
+          _subject:"New Posted Weekly signup ("+listsValue+"): "+email,
+          _template:"table",
+          _captcha:"false",
+          _honey:honey?honey.value:"",
+          source:"Posted Weekly email signup",
+          page:location.href
+        }),
+        signal:ctrl?ctrl.signal:undefined
+      }).then(function(r){
+        return r.json().catch(function(){ return {}; }).then(function(j){
+          if(r.ok && String(j.success)==="true") return true;
+          throw new Error("submit failed "+r.status);
+        });
+      }).then(function(){
+        form.classList.add("is-done");
+        setStatus(OK,"ok");
+        if(window.gtag) gtag("event","email_signup",{page_path:location.pathname,lists:listsValue});
+      }).catch(function(){
+        btn.disabled=false; input.disabled=false; btn.textContent=label;
+        setStatus("Sorry, we couldn’t save your email just now. Please try again in a minute.","error");
+      }).then(function(){ if(timer) clearTimeout(timer); });
+    });
+  });
+})();
+</script>
 </body>
 </html>

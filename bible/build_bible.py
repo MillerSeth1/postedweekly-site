@@ -33,7 +33,7 @@ sys.path.insert(0, os.path.join(SITE, "news"))
 sys.path.insert(0, SITE)
 from share import share_row, share_script  # noqa: E402
 import word_help  # noqa: E402
-from build_news import signup_box, SIGNUP_SCRIPT, SIGNUP_ENDPOINT  # noqa: E402
+from build_news import signup_box, signup_bar, SIGNUP_SCRIPT, SIGNUP_ENDPOINT  # noqa: E402
 
 GA = ('<script async src="https://www.googletagmanager.com/gtag/js?id=G-X2KCDVCK8C"></script>'
       "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
@@ -803,10 +803,10 @@ def render_study(s, studies):
   </aside>
 {read_ahead_block(s)}
 {print_button(s)}
+{signup_box(compact=True, default="bible", uid="bible-study")}
 {share_row(canon, s['title'], "bible", s['slug'], "bottom", label="Share this study")}
 {pager}
 {question_box(s['slug'], "bible-study")}
-{signup_box(compact=True, default="bible", uid="bible-study")}
 </article>
 </main>
 {FOOTER}
@@ -1039,10 +1039,10 @@ def render_index(studies):
     <h1>Bible</h1>
     <p>Scripture-centered studies in the King James Version.</p>
   </header>
+{signup_bar(uid="bible-bar", default="bible")}
 {verse}
 {archive_html()}  <p class="bible-land-also"><a href="/bible/discovery/">Also: Discover the Bible, Fridays &rarr;</a></p>
 {question_box("bible-index", "bible")}
-{signup_box(compact=True, default="bible", uid="bible")}
 </div>
 </main>
 {FOOTER}

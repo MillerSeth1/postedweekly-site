@@ -23,7 +23,7 @@ sys.path.insert(0, os.path.join(SITE, "news"))
 import build_bible as bb  # noqa: E402
 import word_help  # noqa: E402
 from share import share_row, share_script  # noqa: E402
-from build_news import signup_box, SIGNUP_SCRIPT  # noqa: E402
+from build_news import signup_box, signup_bar, SIGNUP_SCRIPT  # noqa: E402
 
 E = html.escape
 BASE = bb.BASE
@@ -204,11 +204,11 @@ def render_article(s):
   <h2>A prayer for Christmas</h2>
   <p>Father, thank you that you sent your Son, born in Bethlehem, to be my Saviour. Thank you that the Word was made flesh and dwelt among us, full of grace and truth. Help me to ponder these things in my heart, to glorify and praise you, and to share the good tidings of great joy. Let me trust Jesus Christ, the true Light, and walk in his grace. In his name I pray. Amen.</p>
 
+{signup_box(compact=True, default="bible", uid="special-christmas")}
   {share_bottom}
   <nav class="bible-study-nav" aria-label="Special article navigation">
     <p class="bible-all"><a href="/bible/special/">See all studies</a></p>
   </nav>
-{signup_box(compact=True, default="bible", uid="special-christmas")}
 </article>
 </main>
 {bb.FOOTER}
@@ -258,6 +258,7 @@ def render_index(s):
     <h1>Special Articles</h1>
     <p>Occasional articles for special days. No study questions.</p>
   </header>
+{signup_bar(uid="special-bar", default="bible")}
   <section class="bible-land" aria-label="Special Articles">
     <div class="bible-land-cards">
 {bb.landing_card(
@@ -274,6 +275,7 @@ def render_index(s):
 </div>
 </main>
 {bb.FOOTER}
+{SIGNUP_SCRIPT}
 </body>
 </html>
 """

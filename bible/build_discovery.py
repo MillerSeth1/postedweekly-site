@@ -39,7 +39,7 @@ sys.path.insert(0, SITE)
 import build_bible as bb  # noqa: E402
 import word_help  # noqa: E402
 from share import share_row, share_script  # noqa: E402
-from build_news import signup_box, SIGNUP_SCRIPT  # noqa: E402
+from build_news import signup_box, signup_bar, SIGNUP_SCRIPT  # noqa: E402
 
 CONNECT = [
     "What are you thankful for?",
@@ -223,10 +223,10 @@ def render_study(s, studies):
     <p>{E(s['prayer'])}</p>
   </section>
   <p class="dbs-print bible-print-link"><a class="bible-print-btn" href="/bible/discovery/{s['slug']}-guide.html">Print the study guide</a></p>
+{signup_box(compact=True, default="bible", uid="dbs-study")}
 {share_row(canon, s['title'], "bible", s['slug'], "bottom", label="Share this study")}
 {pager}
 {bb.question_box("discovery-" + s['slug'], "dbs-study")}
-{signup_box(compact=True, default="bible", uid="dbs-study")}
 </article>
 </main>
 {bb.FOOTER}
@@ -389,13 +389,13 @@ def render_index(studies):
     <h1>Discover the Bible</h1>
     <p>A weekly topic study using Connect · Discover · Multiply. New studies Fridays.</p>
   </header>
+{signup_bar(uid="dbs-bar", default="bible")}
   <section class="bible-land" aria-label="Discover the Bible studies">
     <div class="bible-land-cards">
 {cards_html}
     </div>
   </section>
 {bb.question_box("discovery-index", "dbs")}
-{signup_box(default="bible", uid="dbs")}
 </div>
 </main>
 {bb.FOOTER}

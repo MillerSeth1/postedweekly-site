@@ -148,6 +148,40 @@ def signup_box(compact=False, uid="brief", default="news"):
   </section>"""
 
 
+def signup_bar(uid="bar", default="news"):
+    """Slim single-row sign-up bar for landing pages, placed under the page title and intro.
+
+    Same form fields and submit script as signup_box(): the FormSubmit endpoint,
+    the list_news / list_bible checkboxes, the hidden "lists" field, the honeypot,
+    the at-least-one check and the inline confirmation.
+    default="news" pre-checks News; default="bible" pre-checks Bible.
+    """
+    tid = f"{uid}-signup-title"
+    eid = f"{uid}-signup-email"
+    sid = f"{uid}-signup-status"
+    news_checked = " checked" if default == "news" else ""
+    bible_checked = " checked" if default == "bible" else ""
+    return f"""  <section class="signup-bar" aria-labelledby="{tid}">
+    <form class="brief-signup-form signup-bar-form" action="{SIGNUP_ENDPOINT}" method="post" novalidate>
+      <div class="signup-bar-row">
+        <p class="signup-bar-line" id="{tid}">Get Posted Weekly free by email</p>
+        <label class="signup-bar-label" for="{eid}">Email address</label>
+        <input class="brief-signup-input signup-bar-input" type="email" id="{eid}" name="email" placeholder="you@example.com" autocomplete="email" inputmode="email" required aria-describedby="{sid}">
+        <button class="brief-signup-btn signup-bar-btn" type="submit">Subscribe</button>
+      </div>
+      <fieldset class="signup-bar-lists">
+        <legend>Send me:</legend>
+        <label class="brief-signup-check"><input type="checkbox" name="list_news" value="news"{news_checked}> <span>News</span></label>
+        <label class="brief-signup-check"><input type="checkbox" name="list_bible" value="bible"{bible_checked}> <span>Bible</span></label>
+      </fieldset>
+      <input type="hidden" name="lists" value="{default}">
+      <div class="brief-signup-hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+      <p class="brief-signup-status" id="{sid}" role="status" aria-live="polite"></p>
+      <noscript><p class="brief-signup-status">Please turn on JavaScript to subscribe, or email <a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a>.</p></noscript>
+    </form>
+  </section>"""
+
+
 SIGNUP_SCRIPT = """<script>
 (function(){
   var ENDPOINT="https://formsubmit.co/ajax/74b4c137e1f6a2fa906029097512ca05";
@@ -389,6 +423,7 @@ def render_v2(ed, editions, canonical_path):
       <p class="news-edition"><time datetime="{d}">{long_date(d)}</time> edition</p>
     </div>
     <p class="news-standard">Real news, no fluff. Original U.S. reporting first, a short daily brief below, and zero celebrity or lifestyle clickbait.</p>
+{signup_bar(uid="news-bar", default="news")}
     <div class="news-edition-share-top">
 {share_row(canon, edition_share_title(d), "news", d, "top", label="Share this edition")}
     </div>
@@ -412,8 +447,6 @@ def render_v2(ed, editions, canonical_path):
 {rest}
     </div>
   </section>
-
-{signup_box()}
 
   <section class="news-feed brief-feed" aria-labelledby="brief-title" data-group>
     <div class="news-feed-head">
@@ -510,6 +543,7 @@ def render_article(a, ed, editions, edition_all=None):
 {src_items}
     </ol>
   </aside>
+{signup_box(compact=True, uid="article")}
 {share_row(canon, a['headline'], "news", a['slug'], "bottom", label="Share this article")}
   <nav class="news-more" aria-labelledby="more-title">
     <h2 id="more-title">More from this edition</h2>
@@ -518,7 +552,6 @@ def render_article(a, ed, editions, edition_all=None):
     </ul>
     <p class="news-back"><a href="/news/{d}.html">&larr; Back to the {long_date(d).split(", ", 1)[1]} edition</a></p>
   </nav>
-{signup_box(compact=True, uid="article")}
 </article>
 </main>
 {FOOTER}
@@ -569,6 +602,7 @@ def render_v1(ed, editions, canonical_path):
   <div class="news-edition-share-top">
 {share_row(canon, edition_share_title(d), "news", d, "top", label="Share this edition")}
   </div>
+{signup_bar(uid="news-bar", default="news")}
   <section class="brief-strip"><ol class="brief-list">
 {major}
   </ol></section>
@@ -579,7 +613,6 @@ def render_v1(ed, editions, canonical_path):
 {rest}
     </div>
   </section>
-{signup_box()}
   <div class="news-edition-share-bottom">
 {share_row(canon, edition_share_title(d), "news", d, "bottom", label="Share this edition")}
   </div>

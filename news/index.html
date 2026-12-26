@@ -113,6 +113,25 @@
       <p class="news-edition"><time datetime="2026-12-25">Friday, December 25, 2026</time> edition</p>
     </div>
     <p class="news-standard">Real news, no fluff. Original U.S. reporting first, a short daily brief below, and zero celebrity or lifestyle clickbait.</p>
+  <section class="signup-bar" aria-labelledby="news-bar-signup-title">
+    <form class="brief-signup-form signup-bar-form" action="https://formsubmit.co/ajax/74b4c137e1f6a2fa906029097512ca05" method="post" novalidate>
+      <div class="signup-bar-row">
+        <p class="signup-bar-line" id="news-bar-signup-title">Get Posted Weekly free by email</p>
+        <label class="signup-bar-label" for="news-bar-signup-email">Email address</label>
+        <input class="brief-signup-input signup-bar-input" type="email" id="news-bar-signup-email" name="email" placeholder="you@example.com" autocomplete="email" inputmode="email" required aria-describedby="news-bar-signup-status">
+        <button class="brief-signup-btn signup-bar-btn" type="submit">Subscribe</button>
+      </div>
+      <fieldset class="signup-bar-lists">
+        <legend>Send me:</legend>
+        <label class="brief-signup-check"><input type="checkbox" name="list_news" value="news" checked> <span>News</span></label>
+        <label class="brief-signup-check"><input type="checkbox" name="list_bible" value="bible"> <span>Bible</span></label>
+      </fieldset>
+      <input type="hidden" name="lists" value="news">
+      <div class="brief-signup-hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+      <p class="brief-signup-status" id="news-bar-signup-status" role="status" aria-live="polite"></p>
+      <noscript><p class="brief-signup-status">Please turn on JavaScript to subscribe, or email <a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a>.</p></noscript>
+    </form>
+  </section>
     <div class="news-edition-share-top">
 <div class="share-row share-row-top" data-share data-share-url="https://postedweekly.com/news/" data-share-title="Posted Weekly News: December 25, 2026 edition" data-share-type="news" data-share-id="2026-12-25" role="group" aria-label="Share this edition">
   <span class="share-label" aria-hidden="true">Share</span>
@@ -163,30 +182,6 @@
         <p class="feature-foot"><span class="src-count">Based on 2 sources</span><a class="read-full" href="/news/2026-12-25-aps-rate-hike-reconsideration-arizona.html">Read full article <span aria-hidden="true">&rarr;</span></a></p>
       </article>
     </div>
-  </section>
-
-  <section class="brief-signup" aria-labelledby="brief-signup-title">
-    <div class="brief-signup-copy">
-      <p class="eyebrow">Email updates</p>
-      <h2 id="brief-signup-title">Get Posted Weekly by email</h2>
-      <p class="brief-signup-line">Every morning at 8 AM, our top original U.S. stories and a five-item brief, plus our Bible study on Sunday and Wednesday mornings if you choose it. No celebrity gossip, no clickbait, free to unsubscribe anytime.</p>
-    </div>
-    <form class="brief-signup-form" action="https://formsubmit.co/ajax/74b4c137e1f6a2fa906029097512ca05" method="post" novalidate>
-      <label class="brief-signup-label" for="brief-signup-email">Email address</label>
-      <div class="brief-signup-row">
-        <input class="brief-signup-input" type="email" id="brief-signup-email" name="email" placeholder="you@example.com" autocomplete="email" inputmode="email" required aria-describedby="brief-signup-status">
-        <button class="brief-signup-btn" type="submit">Subscribe</button>
-      </div>
-      <fieldset class="brief-signup-lists">
-        <legend>Send me:</legend>
-        <label class="brief-signup-check"><input type="checkbox" name="list_news" value="news" checked> <span>Morning news brief (daily)</span></label>
-        <label class="brief-signup-check"><input type="checkbox" name="list_bible" value="bible"> <span>Bible study (Sundays &amp; Wednesdays)</span></label>
-      </fieldset>
-      <input type="hidden" name="lists" value="news">
-      <div class="brief-signup-hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
-      <p class="brief-signup-status" id="brief-signup-status" role="status" aria-live="polite"></p>
-      <noscript><p class="brief-signup-status">Please turn on JavaScript to subscribe, or email <a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a>.</p></noscript>
-    </form>
   </section>
 
   <section class="news-feed brief-feed" aria-labelledby="brief-title" data-group>

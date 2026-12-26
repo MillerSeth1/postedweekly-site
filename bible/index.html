@@ -244,6 +244,25 @@ textarea.bible-ask-input{resize:vertical;min-height:96px}
     <h1>Bible</h1>
     <p>Scripture-centered studies in the King James Version.</p>
   </header>
+  <section class="signup-bar" aria-labelledby="bible-bar-signup-title">
+    <form class="brief-signup-form signup-bar-form" action="https://formsubmit.co/ajax/74b4c137e1f6a2fa906029097512ca05" method="post" novalidate>
+      <div class="signup-bar-row">
+        <p class="signup-bar-line" id="bible-bar-signup-title">Get Posted Weekly free by email</p>
+        <label class="signup-bar-label" for="bible-bar-signup-email">Email address</label>
+        <input class="brief-signup-input signup-bar-input" type="email" id="bible-bar-signup-email" name="email" placeholder="you@example.com" autocomplete="email" inputmode="email" required aria-describedby="bible-bar-signup-status">
+        <button class="brief-signup-btn signup-bar-btn" type="submit">Subscribe</button>
+      </div>
+      <fieldset class="signup-bar-lists">
+        <legend>Send me:</legend>
+        <label class="brief-signup-check"><input type="checkbox" name="list_news" value="news"> <span>News</span></label>
+        <label class="brief-signup-check"><input type="checkbox" name="list_bible" value="bible" checked> <span>Bible</span></label>
+      </fieldset>
+      <input type="hidden" name="lists" value="bible">
+      <div class="brief-signup-hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+      <p class="brief-signup-status" id="bible-bar-signup-status" role="status" aria-live="polite"></p>
+      <noscript><p class="brief-signup-status">Please turn on JavaScript to subscribe, or email <a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a>.</p></noscript>
+    </form>
+  </section>
 
   <section class="bible-land" id="verse-by-verse" aria-labelledby="verse-by-verse-title">
     <h2 id="verse-by-verse-title">Verse by Verse</h2>
@@ -296,29 +315,6 @@ textarea.bible-ask-input{resize:vertical;min-height:96px}
       <noscript><p class="bible-ask-status">Please turn on JavaScript to send a question.</p></noscript>
     </form>
     <p class="bible-ask-note">Good questions may be answered in a future study, without using your name.</p>
-  </section>
-  <section class="brief-signup brief-signup-compact" aria-labelledby="bible-signup-title">
-    <div class="brief-signup-copy">
-      <p class="eyebrow">Bible study</p>
-      <h2 id="bible-signup-title">Get each Bible study by email</h2>
-      <p class="brief-signup-line">New studies in our Through the Bible series arrive Sunday and Wednesday mornings, in the King James Version. You can also get the daily morning news brief. Free to unsubscribe anytime.</p>
-    </div>
-    <form class="brief-signup-form" action="https://formsubmit.co/ajax/74b4c137e1f6a2fa906029097512ca05" method="post" novalidate>
-      <label class="brief-signup-label" for="bible-signup-email">Email address</label>
-      <div class="brief-signup-row">
-        <input class="brief-signup-input" type="email" id="bible-signup-email" name="email" placeholder="you@example.com" autocomplete="email" inputmode="email" required aria-describedby="bible-signup-status">
-        <button class="brief-signup-btn" type="submit">Subscribe</button>
-      </div>
-      <fieldset class="brief-signup-lists">
-        <legend>Send me:</legend>
-        <label class="brief-signup-check"><input type="checkbox" name="list_news" value="news"> <span>Morning news brief (daily)</span></label>
-        <label class="brief-signup-check"><input type="checkbox" name="list_bible" value="bible" checked> <span>Bible study (Sundays &amp; Wednesdays)</span></label>
-      </fieldset>
-      <input type="hidden" name="lists" value="bible">
-      <div class="brief-signup-hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
-      <p class="brief-signup-status" id="bible-signup-status" role="status" aria-live="polite"></p>
-      <noscript><p class="brief-signup-status">Please turn on JavaScript to subscribe, or email <a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a>.</p></noscript>
-    </form>
   </section>
 </div>
 </main>
