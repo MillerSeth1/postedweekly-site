@@ -63,7 +63,7 @@ rule, and each study should be reviewed against it before it is published.
   GitHub). Keep the KJV wording and punctuation exactly; collapse line breaks
   inside a verse into single spaces. Never quote the NIV, ESV, NKJV, or any other
   copyrighted translation, not even a phrase.
-- **Original writing.** Write about 1,200–1,800 words of original commentary
+- **Original writing.** Write about 1,800–2,400 words (Connect, Discover, Multiply format, including the full walk-through) of original commentary
   (count the intro, the walk-through, and the "about God" and "about people"
   summaries; do not
   count the passage text, cross-reference list, questions, or prayer). Use a warm,
@@ -341,7 +341,7 @@ Run everything from the repo root, `/workspace/sgl-legado/postedweekly-site`.
    description, deck, passage, verses, key_verse, intro, connect, discover (read_prompt,
    retell, walkthrough, about_god, about_people), cross_references, multiply, prayer, next, and read_ahead. Keep `series` as "Through the Bible". Do not add
    `standalone`.
-4. Check the commentary word count (target 1,200–1,800) and the description length:
+4. Check the commentary word count (target 1,800–2,400) and the description length:
    ```
    python3 -c "import json;s=json.load(open('bible/data/genesis-02-04-25.json'));w=sum(len(p.split()) for p in s['intro']['paragraphs'])+sum(len(p.split()) for part in ('walkthrough','about_god','about_people') for x in s['discover'][part]['sections'] for p in x['paragraphs']);print('words',w,'desc',len(s['description']),'i will',len(s['multiply']['i_will']),'heart questions',len(s['multiply']['heart_questions']))"
    ```
