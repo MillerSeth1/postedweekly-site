@@ -147,6 +147,7 @@ def box_html(study, heading_id="word-help-title"):
     <ul class="wh-list">
 {chr(10).join(rows)}
     </ul>
+    <p class="wh-credit">Definitions from James Strong's Exhaustive Concordance (public domain), via the <a href="https://github.com/openscriptures/strongs" rel="noopener" target="_blank">Open Scriptures Strong's dictionary</a> (CC BY-SA).</p>
   </section>"""
 
 
@@ -210,6 +211,7 @@ CSS = """
 .word-help{margin:0 0 30px;padding:18px 20px 8px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-sm)}
 .word-help h2{font-family:var(--serif);font-weight:600;font-size:26px;margin:0 0 6px;color:var(--green-dark)}
 .wh-note{margin:0 0 12px;font-family:var(--sans);font-size:14px;line-height:1.45;color:var(--muted)}
+.wh-credit{margin:10px 0 0;font-family:var(--sans);font-size:12px;line-height:1.4;color:var(--muted)}
 .wh-list{list-style:none;margin:0;padding:0}
 .wh-item{padding:10px 0 12px;border-top:1px solid var(--line)}
 .wh-word{margin:0;font-family:var(--serif);font-size:20px;line-height:1.3;color:var(--green-dark)}

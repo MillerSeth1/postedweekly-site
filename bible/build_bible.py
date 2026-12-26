@@ -63,6 +63,7 @@ PAGE_CSS = """<style>
 .word-help{margin:0 0 30px;padding:18px 20px 8px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-sm)}
 .word-help h2{font-family:var(--serif);font-weight:600;font-size:26px;margin:0 0 6px;color:var(--green-dark)}
 .wh-note{margin:0 0 12px;font-family:var(--sans);font-size:14px;line-height:1.45;color:var(--muted)}
+.wh-credit{margin:10px 0 0;font-family:var(--sans);font-size:12px;line-height:1.4;color:var(--muted)}
 .wh-list{list-style:none;margin:0;padding:0}
 .wh-item{padding:10px 0 12px;border-top:1px solid var(--line)}
 .wh-word{margin:0;font-family:var(--serif);font-size:20px;line-height:1.3;color:var(--green-dark)}
