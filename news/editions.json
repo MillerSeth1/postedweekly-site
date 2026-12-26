@@ -1,5 +1,5 @@
 {
-  "latest": "2026-12-25",
+  "latest": "2026-12-26",
   "editions": [
     {
       "date": "2026-12-23",
@@ -49,6 +49,25 @@
         "news/2026-12-25-judge-orders-ice-restore-detainee-locator.html",
         "news/2026-12-25-interior-closes-blm-district-offices.html",
         "news/2026-12-25-state-minimum-wage-increases-jan-2027.html"
+      ],
+      "brief_article_count": 5
+    },
+    {
+      "date": "2026-12-26",
+      "file": "news/2026-12-26.html",
+      "data": "news/data/2026-12-26.json",
+      "article_count": 3,
+      "brief_count": 5,
+      "headline_count": 8,
+      "articles": [
+        "news/2026-12-26-holiday-storm-power-outages-northeast-new-coastal-storm.html",
+        "news/2026-12-26-farm-bill-snap-rotisserie-chicken-state-costs-delayed.html",
+        "news/2026-12-26-student-loan-autopay-rate-cut-deadline-dec-31.html",
+        "news/2026-12-26-douglas-airport-screwworm-sterile-fly-facility.html",
+        "news/2026-12-26-judge-pauses-somali-refugee-deportation-plan.html",
+        "news/2026-12-26-arizona-esa-private-autism-schools-oversight.html",
+        "news/2026-12-26-maricopa-county-recorder-supervisors-it-dispute-2027.html",
+        "news/2026-12-26-mortgage-rates-7-21-percent-freddie-mac.html"
       ],
       "brief_article_count": 5
     }
