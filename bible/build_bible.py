@@ -753,25 +753,51 @@ def discovery_studies():
     return list(data.get("studies", []))
 
 
+def special_section():
+    """Special Articles card at the top of /bible/."""
+    path = os.path.join(HERE, "special", "the-birth-of-christ.html")
+    if not os.path.exists(path):
+        return ""
+    return """
+  <style>.bible-special{margin:0 0 28px;padding:22px 24px 8px;border:2px solid #B8613F;border-radius:14px;background:#FBF6F0}.bible-special .bible-feed-head h2{color:#6E2E22}.bible-special .special-card-line{margin:0 0 14px;font-size:17px;line-height:1.55}.bible-verse-section{margin:8px 0 6px}.bible-verse-section h2{font-family:var(--serif);font-weight:600;font-size:clamp(26px,3vw,34px);margin:0 0 4px;color:var(--green-dark)}.bible-verse-section .bible-series-name{margin:0}</style>
+  <section class="bible-feed bible-special" aria-labelledby="special-title">
+    <div class="bible-feed-head">
+      <h2 id="special-title">Special Articles</h2>
+    </div>
+    <p class="special-card-line">Occasional features with no study questions.</p>
+    <article class="bible-card">
+      <p class="bible-label"><span class="beat beat-bible">Christmas</span><time datetime="2026-12-25">December 25, 2026</time></p>
+      <h3 class="bible-card-title"><a href="/bible/special/the-birth-of-christ.html">The Birth of Christ: What Scripture Says and Why We Celebrate on December 25</a></h3>
+      <p class="bible-card-sum">What Luke and Matthew say about the birth of Christ, the prophecies it fulfilled, why the incarnation matters, and why Christians celebrate it on December 25.</p>
+      <p class="bible-card-foot"><a class="read-full" href="/bible/special/the-birth-of-christ.html">Read the article <span aria-hidden="true">&rarr;</span></a> &middot; <a href="/bible/special/">All Special Articles</a></p>
+    </article>
+  </section>
+"""
+
+
 def discovery_section():
-    """Separate card on /bible/. Through the Bible stays the main feature above it."""
+    """Separate Discover the Bible section on /bible/."""
     studies = discovery_studies()
     if not studies:
-        return ""
-    latest = sorted(studies, key=lambda s: (s["date"], int(s["number"])))[-1]
+        card_html = """    <p class="dbs-card-line">The first Discovery Bible Study, on prayer (Matthew 6:5–15), is coming Friday, January 1.</p>"""
+        # The sentence Seth asked for still says Discovery Bible Study.
+    else:
+        latest = sorted(studies, key=lambda s: (s["date"], int(s["number"])))[-1]
+        card_html = f"""    <article class="bible-card">
+      <p class="bible-label"><span class="beat beat-bible">Discover the Bible</span><time datetime="{latest['date']}">{long_date(latest['date'])}</time></p>
+      <h3 class="bible-card-title"><a href="/bible/discovery/{latest['slug']}.html">{E(latest['title'])}</a></h3>
+      <p class="bible-card-passage">{E(latest['passage'])} &middot; King James Version</p>
+      <p class="bible-card-foot"><a class="read-full" href="/bible/discovery/{latest['slug']}.html">Read the study <span aria-hidden="true">&rarr;</span></a> &middot; <a href="/bible/discovery/">See all Discover the Bible topics</a></p>
+    </article>"""
     return f"""
   <style>.bible-discovery{{margin-top:18px;padding:22px 24px 8px;border:2px solid #1A6B73;border-radius:14px;background:var(--card)}}.bible-discovery .bible-feed-head h2{{color:#1A6B73}}.bible-discovery .dbs-card-line{{margin:0 0 14px;font-size:17px;line-height:1.55}}</style>
   <section class="bible-feed bible-discovery" aria-labelledby="discovery-title">
     <div class="bible-feed-head">
-      <h2 id="discovery-title">Discovery Bible Study</h2>
+      <h2 id="discovery-title">Discover the Bible</h2>
     </div>
-    <p class="dbs-card-line">A weekly topic study for personal reflection or a group, using Connect, Discover, Multiply.</p>
-    <article class="bible-card">
-      <p class="bible-label"><span class="beat beat-bible">Discovery Bible Study</span><time datetime="{latest['date']}">{long_date(latest['date'])}</time></p>
-      <h3 class="bible-card-title"><a href="/bible/discovery/{latest['slug']}.html">{E(latest['title'])}</a></h3>
-      <p class="bible-card-passage">{E(latest['passage'])} &middot; King James Version</p>
-      <p class="bible-card-foot"><a class="read-full" href="/bible/discovery/{latest['slug']}.html">Read the study <span aria-hidden="true">&rarr;</span></a> &middot; <a href="/bible/discovery/">See all Discovery Bible Study topics</a></p>
-    </article>
+    <p class="dbs-card-line">Bible study: Connect · Discover · Multiply, Fridays</p>
+{card_html}
+    <p class="bible-card-foot"><a href="/bible/discovery/">See all Discover the Bible topics</a></p>
   </section>
 """
 
@@ -813,6 +839,11 @@ def render_index(studies):
 {NAV}
 <main id="main">
 <div class="wrap">
+{special_section()}
+  <div class="bible-verse-section">
+    <h2>Verse by Verse</h2>
+    <p class="bible-series-name">Through the Bible</p>
+  </div>
   <div class="bible-mast">
     <p class="eyebrow">Bible study &middot; Sunday and Wednesday &middot; King James Version</p>
     <h1 class="bible-name">Bible</h1>
@@ -1051,6 +1082,19 @@ def build_feed(studies):
             "      <dc:creator>Posted Weekly</dc:creator>",
             "    </item>",
         ]
+    special = os.path.join(HERE, "special", "the-birth-of-christ.html")
+    if os.path.exists(special):
+        out += [
+            "    <item>",
+            "      <title>The Birth of Christ: What Scripture Says and Why We Celebrate on December 25</title>",
+            f"      <link>{BASE}/bible/special/the-birth-of-christ.html</link>",
+            f'      <guid isPermaLink="true">{BASE}/bible/special/the-birth-of-christ.html</guid>',
+            "      <pubDate>Fri, 25 Dec 2026 08:00:00 -0700</pubDate>",
+            "      <description>What Luke and Matthew say about the birth of Christ, the prophecies it fulfilled, why the incarnation matters, and why Christians celebrate it on December 25.</description>",
+            "      <category>Special Articles</category>",
+            "      <dc:creator>Posted Weekly</dc:creator>",
+            "    </item>",
+        ]
     disc = sorted(discovery_studies(), key=lambda s: (s["date"], int(s["number"])), reverse=True)
     for s in disc:
         url = f"{BASE}/bible/discovery/{s['slug']}.html"
@@ -1061,7 +1105,7 @@ def build_feed(studies):
             f'      <guid isPermaLink="true">{X(url)}</guid>',
             f"      <pubDate>{rfc822(s['date'], 8)}</pubDate>",
             f"      <description>{X(s.get('description') or s['title'])}</description>",
-            "      <category>Discovery Bible Study</category>",
+            "      <category>Discover the Bible</category>",
             "      <dc:creator>Posted Weekly</dc:creator>",
             "    </item>",
         ]

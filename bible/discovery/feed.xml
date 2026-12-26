@@ -1,20 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
-    <title>Posted Weekly Discovery Bible Study</title>
+    <title>Posted Weekly Discover the Bible</title>
     <link>https://postedweekly.com/bible/discovery/</link>
     <description>A weekly topic study from Posted Weekly for personal reflection or a group, using Connect, Discover, Multiply, in the King James Version.</description>
     <language>en-us</language>
     <lastBuildDate>Fri, 25 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://postedweekly.com/bible/discovery/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>The Birth of Christ: Luke 2:1–20 (KJV)</title>
-      <link>https://postedweekly.com/bible/discovery/birth-of-christ-luke-02-01-20.html</link>
-      <guid isPermaLink="true">https://postedweekly.com/bible/discovery/birth-of-christ-luke-02-01-20.html</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 -0700</pubDate>
-      <description>A Discovery Bible Study on the birth of Christ in Luke 2:1–20 (KJV), with Connect, Discover, and Multiply questions for personal reflection or a group.</description>
-      <category>Discovery Bible Study</category>
-      <dc:creator>Posted Weekly</dc:creator>
-    </item>
   </channel>
 </rss>

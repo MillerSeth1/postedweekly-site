@@ -82,8 +82,8 @@ rule, and each study should be reviewed against it before it is published.
 
 ## Required structure of each study
 
-The verse-by-verse studies in "Through the Bible" do not use the Connect/Discover/Multiply format. Each study is the teaching itself, in the order below, and keeps its own "For small groups" questions inside "Reflect on Your Life". (Restored Dec 25, 2026 at Seth's request, after the Discovery Bible Study format was tried and set aside for these studies.)
-Discovery Bible Study is a separate weekly topic section at `/bible/discovery/`. It is not part of "Through the Bible". See `bible/discovery/STYLE.md`.
+The verse-by-verse studies in "Through the Bible" do not use the Connect/Discover/Multiply format. Each study is the teaching itself, in the order below, and keeps its own "For small groups" questions inside "Reflect on Your Life". (Restored Dec 25, 2026 at Seth's request, after the Discover the Bible format was tried and set aside for these studies.)
+Discover the Bible is a separate weekly topic section at `/bible/discovery/`. It is not part of "Through the Bible". See `bible/discovery/STYLE.md`.
 
 
 1. Title, plus the series label by book and study number (for example "Genesis, Study 2").
@@ -540,4 +540,23 @@ python3 bible/strongs_lookup.py Genesis 1:6 firmament
 python3 bible/strongs_lookup.py Luke 2:7 clothes
 python3 bible/strongs_lookup.py John 1:1 Word
 ```
+
+## Special Articles (added Dec 25, 2026)
+
+The Bible section has three separate parts, in this order on `/bible/`:
+
+1. Special Articles: occasional features with no study questions.
+2. Verse by Verse: the "Through the Bible" series, Genesis to Revelation, Sundays and Wednesdays.
+3. Discover the Bible: Bible study: Connect · Discover · Multiply, Fridays. The URL stays `/bible/discovery/`.
+
+Special Articles have no study questions of any kind. Do not add Connect, Discover, or Multiply questions, "Reflect on Your Life" questions, small-group questions, or a read-ahead plan. Use this section only for special occasions when Seth asks.
+
+The first Special Article is the Christmas article:
+
+- Page: `/bible/special/the-birth-of-christ.html`
+- Index: `/bible/special/`
+- Builder: `python3 bible/build_christmas.py`
+- Data: `bible/special/the-birth-of-christ.json`
+
+It keeps the Strong's Word help box. It is not a Bible study.
 

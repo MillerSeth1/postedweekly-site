@@ -131,17 +131,16 @@
     <button type="button" class="filter" data-filter="aviation" aria-pressed="false">Aviation</button>
     <button type="button" class="filter" data-filter="home-health" aria-pressed="false">Home &amp; Health</button>
     <button type="button" class="filter" data-filter="small-business" aria-pressed="false">Small Business</button>
-    <button type="button" class="filter" data-filter="faith" aria-pressed="false">Faith</button>
 </div>
 
 <div class="wrap featured-wrap" id="featured-wrap">
-  <a class="featured" href="/blog/birth-of-christ-why-december-25.html" data-cat="faith">
-    <span class="thumb"><img src="/assets/covers/birth-of-christ-why-december-25.webp" alt="A small nativity scene of Mary, Joseph, and the baby Jesus, photographed against warm golden lights" width="1200" height="750" fetchpriority="high"></span>
+  <a class="featured" href="/blog/club-fitting-and-trusting-what-works.html" data-cat="golf">
+    <span class="thumb"><img src="/assets/covers/club-fitting-and-trusting-what-works.webp" alt="Illustration of a golf 7-iron lying on green grass beside a coiled measuring tape, a small spirit level and a golf ball on a tee, under an ochre sun" width="1200" height="750" fetchpriority="high"></span>
     <span class="body">
-      <span class="kicker"><span class="label">Featured</span><span class="tag">Faith</span></span>
-      <h2>The Birth of Christ: What Scripture Says and Why We Celebrate on December 25</h2>
-      <span class="excerpt">What Luke and Matthew say about the birth of Christ, the prophecies it fulfilled, why the incarnation matters, and why Christians celebrate it on December 25.</span>
-      <span class="meta"><time datetime="2026-12-25">December 25, 2026</time> · 7 min read</span>
+      <span class="kicker"><span class="label">Featured</span><span class="tag">Golf</span></span>
+      <h2>What a Club Fitting Taught Me About Length, Lie, and Trusting What Works</h2>
+      <span class="excerpt">An Army National Guard veteran in Southern Arizona on iron fitting specs, testing a single demo 7-iron, and sticking with older woods that actually go straight.</span>
+      <span class="meta"><time datetime="2026-12-21">December 21, 2026</time> · 4 min read</span>
       <span class="read">Read article <span class="arrow" aria-hidden="true">&rarr;</span></span>
     </span>
   </a>
@@ -149,17 +148,8 @@
 
 <section id="articles" class="feed"><div class="wrap">
   <div class="section-head"><h2 id="feed-title">Latest articles</h2></div>
-  <span id="golf" class="anchor" aria-hidden="true"></span><span id="aviation" class="anchor" aria-hidden="true"></span><span id="home-health" class="anchor" aria-hidden="true"></span><span id="small-business" class="anchor" aria-hidden="true"></span><span id="faith" class="anchor" aria-hidden="true"></span>
+  <span id="golf" class="anchor" aria-hidden="true"></span><span id="aviation" class="anchor" aria-hidden="true"></span><span id="home-health" class="anchor" aria-hidden="true"></span><span id="small-business" class="anchor" aria-hidden="true"></span>
   <div class="grid-3" id="feed">
-    <a class="card" href="/blog/club-fitting-and-trusting-what-works.html" data-cat="golf">
-      <span class="thumb"><img src="/assets/covers/club-fitting-and-trusting-what-works.webp" alt="Illustration of a golf 7-iron lying on green grass beside a coiled measuring tape, a small spirit level and a golf ball on a tee, under an ochre sun" width="1200" height="750" loading="lazy" decoding="async"></span>
-      <span class="card-body">
-        <span class="tag">Golf</span>
-        <h3>What a Club Fitting Taught Me About Length, Lie, and Trusting What Works</h3>
-        <p>An Army National Guard veteran in Southern Arizona on iron fitting specs, testing a single demo 7-iron, and sticking with older woods that actually go straight.</p>
-        <p class="meta"><time datetime="2026-12-21">December 21, 2026</time> · 4 min read</p>
-      </span>
-    </a>
     <a class="card" href="/blog/revive-a-business-blog-after-a-year.html" data-cat="small-business">
       <span class="thumb"><img src="/assets/covers/revive-a-business-blog-after-a-year.webp" alt="Illustration of an old green notebook with a sprout growing from it beside a stack of papers and a hand turning a calendar page" width="1200" height="750" loading="lazy" decoding="async"></span>
       <span class="card-body">
@@ -260,8 +250,8 @@
   var featWrap=document.getElementById("featured-wrap");
   var title=document.getElementById("feed-title");
   var empty=document.getElementById("feed-empty");
-  var names={ "golf":"Golf", "aviation":"Aviation", "home-health":"Home & Health", "small-business":"Small Business", "faith":"Faith" };
-  var valid=["all","golf","aviation","home-health","small-business","faith"];
+  var names={ "golf":"Golf", "aviation":"Aviation", "home-health":"Home & Health", "small-business":"Small Business" };
+  var valid=["all","golf","aviation","home-health","small-business"];
   function apply(cat){
     if(valid.indexOf(cat)<0) cat="all";
     var shown=0;

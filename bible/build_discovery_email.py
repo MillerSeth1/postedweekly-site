@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the Posted Weekly Discovery Bible Study email for one study.
+"""Build the Posted Weekly Discover the Bible email for one study.
 
 Usage:
     python3 bible/build_discovery_email.py <slug> [--out DIR]
@@ -63,7 +63,7 @@ MULTIPLY = [
 
 
 def subject_for(s):
-    return f"Discovery Bible Study: {s['title']}"
+    return f"Discover the Bible: {s['title']}"
 
 
 def button(url, text):
@@ -123,7 +123,7 @@ def render_html(s):
       <tr><td style="padding:26px 32px 18px 32px;border-bottom:3px solid {GREEN};">
         <div style="font-family:{SERIF};font-size:30px;line-height:34px;font-weight:600;color:{GREEN_DARK};">
           <span style="display:inline-block;width:11px;height:11px;border-radius:50%;background-color:{TERRA};margin-right:9px;vertical-align:middle;"></span><a href="{BASE}/bible/discovery/" style="color:{GREEN_DARK};text-decoration:none;">Posted Weekly</a></div>
-        <div style="font-family:{SANS};font-size:13px;line-height:18px;letter-spacing:1.4px;text-transform:uppercase;color:{TEAL};font-weight:700;margin-top:8px;">Discovery Bible Study</div>
+        <div style="font-family:{SANS};font-size:13px;line-height:18px;letter-spacing:1.4px;text-transform:uppercase;color:{TEAL};font-weight:700;margin-top:8px;">Discover the Bible</div>
       </td></tr>
       <tr><td style="padding:26px 32px 0 32px;">
         <h1 style="margin:0 0 12px 0;font-family:{SERIF};font-size:30px;line-height:36px;font-weight:600;color:{GREEN_DARK};"><a href="{url}" style="color:{GREEN_DARK};text-decoration:none;">{E(s['title'])}</a></h1>
@@ -192,7 +192,7 @@ def main(argv):
     open(html_path, "w", encoding="utf-8").write(render_html(s))
     open(txt_path, "w", encoding="utf-8").write(render_text(s))
     meta = {"slug": slug, "subject": subject_for(s), "html": html_path, "text": txt_path,
-            "study_url": f"{BASE}/bible/discovery/{slug}.html", "label": "Discovery Bible Study",
+            "study_url": f"{BASE}/bible/discovery/{slug}.html", "label": "Discover the Bible",
             "from": "Posted Weekly <hello@postedweekly.com>", "reply_to": "sgllegado@gmail.com"}
     open(meta_path, "w", encoding="utf-8").write(json.dumps(meta, indent=2, ensure_ascii=False) + "\n")
     print(json.dumps(meta, ensure_ascii=False))

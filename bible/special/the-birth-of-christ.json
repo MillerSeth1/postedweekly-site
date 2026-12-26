@@ -1,14 +1,9 @@
 {
-  "slug": "birth-of-christ-luke-02-01-20",
-  "number": 1,
-  "topic": "The Birth of Christ",
-  "passage": "Luke 2:1–20",
-  "title": "The Birth of Christ: Luke 2:1–20 (KJV)",
-  "seo_title": "The Birth of Christ: Luke 2:1–20 (KJV) | Discovery Bible Study",
-  "description": "A Discovery Bible Study on the birth of Christ in Luke 2:1–20 (KJV), with Connect, Discover, and Multiply questions for personal reflection or a group.",
+  "slug": "the-birth-of-christ",
+  "title": "The Birth of Christ: What Scripture Says and Why We Celebrate on December 25",
   "date": "2026-12-25",
-  "intro": "At Christmas, Christians remember that the Son of God came into the world as a baby, born in Bethlehem and laid in a manger. Luke tells how God announced that birth, not first to kings or priests, but to shepherds keeping watch by night, with good tidings of great joy for all people. This study is a chance to read that account slowly, to hear it in your own words, and to see what it shows about God and about us.",
-  "verses": [
+  "description": "What Luke and Matthew say about the birth of Christ, the prophecies it fulfilled, why the incarnation matters, and why Christians celebrate it on December 25.",
+  "luke": [
     {
       "verse": 1,
       "text": "And it came to pass in those days, that there went out a decree from Caesar Augustus, that all the world should be taxed."
@@ -90,8 +85,90 @@
       "text": "And the shepherds returned, glorifying and praising God for all the things that they had heard and seen, as it was told unto them."
     }
   ],
-  "leader_note": "Luke places the birth of Jesus in the days of a Roman census, when Joseph and Mary traveled from Nazareth to Bethlehem, the city of David. The first to hear the news were shepherds in the fields, and the angel said the good tidings were for all people. Read the passage aloud, then let the group retell it and answer from the text itself. Resist the urge to explain the passage or to supply the answers. If the conversation slows, invite everyone to look again at a verse they have already read.",
-  "prayer": "Father, thank you that you sent your Son into the world, born in Bethlehem, a Saviour, which is Christ the Lord. Help me to receive the good tidings of great joy, and to ponder them in my heart as Mary did. Give me a willing heart to obey what this passage shows me, and lead me to someone I can share it with this week. In Jesus' name I pray. Amen.",
+  "matthew_1": [
+    {
+      "verse": 18,
+      "text": "Now the birth of Jesus Christ was on this wise: When as his mother Mary was espoused to Joseph, before they came together, she was found with child of the Holy Ghost."
+    },
+    {
+      "verse": 19,
+      "text": "Then Joseph her husband, being a just man, and not willing to make her a publick example, was minded to put her away privily."
+    },
+    {
+      "verse": 20,
+      "text": "But while he thought on these things, behold, the angel of the Lord appeared unto him in a dream, saying, Joseph, thou son of David, fear not to take unto thee Mary thy wife: for that which is conceived in her is of the Holy Ghost."
+    },
+    {
+      "verse": 21,
+      "text": "And she shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins."
+    },
+    {
+      "verse": 22,
+      "text": "Now all this was done, that it might be fulfilled which was spoken of the Lord by the prophet, saying,"
+    },
+    {
+      "verse": 23,
+      "text": "Behold, a virgin shall be with child, and shall bring forth a son, and they shall call his name Emmanuel, which being interpreted is, God with us."
+    },
+    {
+      "verse": 24,
+      "text": "Then Joseph being raised from sleep did as the angel of the Lord had bidden him, and took unto him his wife:"
+    },
+    {
+      "verse": 25,
+      "text": "And knew her not till she had brought forth her firstborn son: and he called his name JESUS."
+    }
+  ],
+  "matthew_2": [
+    {
+      "verse": 1,
+      "text": "Now when Jesus was born in Bethlehem of Judaea in the days of Herod the king, behold, there came wise men from the east to Jerusalem,"
+    },
+    {
+      "verse": 2,
+      "text": "Saying, Where is he that is born King of the Jews? for we have seen his star in the east, and are come to worship him."
+    },
+    {
+      "verse": 3,
+      "text": "When Herod the king had heard these things, he was troubled, and all Jerusalem with him."
+    },
+    {
+      "verse": 4,
+      "text": "And when he had gathered all the chief priests and scribes of the people together, he demanded of them where Christ should be born."
+    },
+    {
+      "verse": 5,
+      "text": "And they said unto him, In Bethlehem of Judaea: for thus it is written by the prophet,"
+    },
+    {
+      "verse": 6,
+      "text": "And thou Bethlehem, in the land of Juda, art not the least among the princes of Juda: for out of thee shall come a Governor, that shall rule my people Israel."
+    },
+    {
+      "verse": 7,
+      "text": "Then Herod, when he had privily called the wise men, enquired of them diligently what time the star appeared."
+    },
+    {
+      "verse": 8,
+      "text": "And he sent them to Bethlehem, and said, Go and search diligently for the young child; and when ye have found him, bring me word again, that I may come and worship him also."
+    },
+    {
+      "verse": 9,
+      "text": "When they had heard the king, they departed; and, lo, the star, which they saw in the east, went before them, till it came and stood over where the young child was."
+    },
+    {
+      "verse": 10,
+      "text": "When they saw the star, they rejoiced with exceeding great joy."
+    },
+    {
+      "verse": 11,
+      "text": "And when they were come into the house, they saw the young child with Mary his mother, and fell down, and worshipped him: and when they had opened their treasures, they presented unto him gifts; gold, and frankincense, and myrrh."
+    },
+    {
+      "verse": 12,
+      "text": "And being warned of God in a dream that they should not return to Herod, they departed into their own country another way."
+    }
+  ],
   "word_help": [
     {
       "id": "decree",
@@ -152,6 +229,20 @@
       "ref": "Luke 2:19",
       "strongs": "G4820",
       "plain": "Considered carefully."
+    },
+    {
+      "id": "virgin",
+      "word": "virgin",
+      "ref": "Isaiah 7:14",
+      "strongs": "H5959",
+      "plain": "A young woman. Isaiah's sign is a virgin who will bear a son."
+    },
+    {
+      "id": "immanuel",
+      "word": "Immanuel",
+      "ref": "Isaiah 7:14",
+      "strongs": "H6005",
+      "plain": "God with us."
     }
   ]
 }

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Build the Posted Weekly Discovery Bible Study pages.
+"""Build the Posted Weekly Discover the Bible pages.
 
-Discovery Bible Study is a separate weekly topic study. It is not part of
+Discover the Bible is a separate weekly topic study. It is not part of
 "Through the Bible" and it is not one of the standalone verse-by-verse studies.
 
 Usage:
@@ -141,7 +141,7 @@ def page_shell(title, desc, canon, ld, body, extra_css=""):
     head = bb.head(title, desc, canon, ld, "article" if ld.get("@type") == "Article" else "website")
     head = head.replace(
         '<link rel="alternate" type="application/rss+xml" title="Posted Weekly Bible Study" href="https://postedweekly.com/bible/feed.xml">',
-        '<link rel="alternate" type="application/rss+xml" title="Posted Weekly Discovery Bible Study" href="https://postedweekly.com/bible/discovery/feed.xml">',
+        '<link rel="alternate" type="application/rss+xml" title="Posted Weekly Discover the Bible" href="https://postedweekly.com/bible/discovery/feed.xml">',
         1,
     )
     head = head.replace('<link rel="stylesheet" href="/styles.css">', '<link rel="stylesheet" href="/styles.css">\n' + bb.PAGE_CSS + "\n" + DISC_CSS + extra_css, 1)
@@ -155,9 +155,9 @@ def render_study(s, studies):
         "headline": s["title"], "description": s["description"],
         "datePublished": s["date"], "dateModified": s.get("modified", s["date"]),
         "mainEntityOfPage": canon, "url": canon, "isAccessibleForFree": True,
-        "articleSection": "Discovery Bible Study",
+        "articleSection": "Discover the Bible",
         "about": {"@type": "Thing", "name": s["passage"]},
-        "isPartOf": {"@type": "CreativeWorkSeries", "name": "Discovery Bible Study", "url": BASE + "/bible/discovery/"},
+        "isPartOf": {"@type": "CreativeWorkSeries", "name": "Discover the Bible", "url": BASE + "/bible/discovery/"},
         "author": {"@type": "Organization", "name": "Posted Weekly", "url": BASE + "/"},
         "publisher": {"@type": "Organization", "name": "Posted Weekly", "url": BASE + "/",
                       "logo": {"@type": "ImageObject", "url": BASE + "/apple-touch-icon.png"}},
@@ -175,9 +175,9 @@ def render_study(s, studies):
 {bb.NAV}
 <main id="main">
 <article class="wrap bible-study">
-  <p class="bible-back"><a href="/bible/discovery/">&larr; Back to Discovery Bible Study</a></p>
+  <p class="bible-back"><a href="/bible/discovery/">&larr; Back to Discover the Bible</a></p>
   <header class="bible-study-head">
-    <p class="bible-label"><span class="beat beat-bible">Discovery Bible Study</span><time datetime="{s['date']}">{bb.long_date(s['date'])}</time></p>
+    <p class="bible-label"><span class="beat beat-bible">Discover the Bible</span><time datetime="{s['date']}">{bb.long_date(s['date'])}</time></p>
     <h1>{E(s['title'])}</h1>
   </header>
 {share_row(canon, s['title'], "bible", s['slug'], "top", label="Share this study")}
@@ -211,8 +211,8 @@ def render_study(s, studies):
   </section>
   <p class="dbs-print bible-print-link"><a class="bible-print-btn" href="/bible/discovery/{s['slug']}-guide.html">Print the study guide</a></p>
 {share_row(canon, s['title'], "bible", s['slug'], "bottom", label="Share this study")}
-  <nav class="bible-study-nav" aria-label="Discovery Bible Study navigation">
-    <p class="bible-prev"><a href="/bible/discovery/">All Discovery Bible Study topics</a></p>
+  <nav class="bible-study-nav" aria-label="Discover the Bible navigation">
+    <p class="bible-prev"><a href="/bible/discovery/">All Discover the Bible topics</a></p>
     <p class="bible-prev"><a href="/bible/">Through the Bible</a></p>
   </nav>
 {bb.question_box("discovery-" + s['slug'], "dbs-study")}
@@ -292,7 +292,7 @@ def render_guide(s):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Printable guide: {E(s['title'])}</title>
-<meta name="description" content="Printable Discovery Bible Study guide for {E(s['passage'])} (KJV), with Connect, Discover, and Multiply questions and blank lines.">
+<meta name="description" content="Printable Discover the Bible guide for {E(s['passage'])} (KJV), with Connect, Discover, and Multiply questions and blank lines.">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="{BASE}/bible/discovery/{s['slug']}-guide.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -303,7 +303,7 @@ def render_guide(s):
 <body>
 <div class="toolbar"><a href="/bible/discovery/{s['slug']}.html">&larr; Back to the study</a><button type="button" onclick="window.print()">Print</button></div>
 <main class="sheet">
-  <p class="g-kicker">Discovery Bible Study &middot; Connect · Discover · Multiply</p>
+  <p class="g-kicker">Discover the Bible &middot; Connect · Discover · Multiply</p>
   <h1>{E(s['title'])}</h1>
   <p class="g-ref">{E(s['passage'])} &middot; King James Version &middot; {bb.long_date(s['date'])}</p>
   <p class="g-kicker">Word help (Strong's Concordance)</p>
@@ -335,19 +335,19 @@ def render_guide(s):
 
 def render_index(studies):
     canon = f"{BASE}/bible/discovery/"
-    title = "Discovery Bible Study: Weekly Topic Studies (KJV) | Posted Weekly"
+    title = "Discover the Bible: Weekly Topic Studies (KJV) | Posted Weekly"
     desc = "A weekly topic study for personal reflection or a group, using Connect, Discover, Multiply. King James Version."
     newest_first = list(reversed(studies))
     ld = {
         "@context": "https://schema.org", "@type": "CollectionPage",
-        "name": "Discovery Bible Study", "description": desc, "url": canon,
+        "name": "Discover the Bible", "description": desc, "url": canon,
         "isPartOf": {"@type": "WebSite", "name": "Posted Weekly", "url": BASE + "/"},
         "hasPart": [{"@type": "Article", "headline": s["title"], "url": f"{BASE}/bible/discovery/{s['slug']}.html"} for s in newest_first],
     }
     cards = []
     for s in newest_first:
         cards.append(f"""      <article class="bible-card">
-        <p class="bible-label"><span class="beat beat-bible">Discovery Bible Study</span><time datetime="{s['date']}">{bb.long_date(s['date'])}</time></p>
+        <p class="bible-label"><span class="beat beat-bible">Discover the Bible</span><time datetime="{s['date']}">{bb.long_date(s['date'])}</time></p>
         <h2 class="bible-card-title"><a href="/bible/discovery/{s['slug']}.html">{E(s['title'])}</a></h2>
         <p class="bible-card-passage">{E(s['passage'])} &middot; King James Version</p>
         <p class="bible-card-sum">{E(s['intro'])}</p>
@@ -361,14 +361,14 @@ def render_index(studies):
 <div class="wrap">
   <div class="bible-mast">
     <p class="eyebrow">Weekly topic study &middot; King James Version</p>
-    <h1 class="bible-name">Discovery Bible Study</h1>
-    <p class="bible-series-blurb">A weekly topic study for personal reflection or a group, using Connect, Discover, Multiply. This section is separate from Through the Bible, our verse-by-verse series.</p>
+    <h1 class="bible-name">Discover the Bible</h1>
+    <p class="bible-series-blurb">Bible study: Connect · Discover · Multiply, Fridays. This section is separate from Verse by Verse, our Through the Bible series.</p>
     <p><a href="/bible/">&larr; Back to Bible studies</a></p>
   </div>
   <section class="bible-feed" aria-labelledby="dbs-list-title">
     <div class="bible-feed-head"><h2 id="dbs-list-title">Studies</h2></div>
     <div class="bible-list">
-{chr(10).join(cards)}
+{chr(10).join(cards) if cards else '      <p class="bible-empty">The first Discovery Bible Study, on prayer (Matthew 6:5–15), is coming Friday, January 1.</p>'}
     </div>
   </section>
 {bb.question_box("discovery-index", "dbs")}
@@ -386,7 +386,7 @@ def render_index(studies):
 
 def write_index_json(studies):
     index = {
-        "series": "Discovery Bible Study",
+        "series": "Discover the Bible",
         "cadence": "Weekly, Friday",
         "separate_from": "Through the Bible",
         "latest": studies[-1]["slug"] if studies else None,
@@ -415,7 +415,7 @@ def write_feed(studies):
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">',
         "  <channel>",
-        "    <title>Posted Weekly Discovery Bible Study</title>",
+        "    <title>Posted Weekly Discover the Bible</title>",
         f"    <link>{BASE}/bible/discovery/</link>",
         "    <description>A weekly topic study from Posted Weekly for personal reflection or a group, using Connect, Discover, Multiply, in the King James Version.</description>",
         "    <language>en-us</language>",
@@ -431,7 +431,7 @@ def write_feed(studies):
             f'      <guid isPermaLink="true">{bb.X(url)}</guid>',
             f"      <pubDate>{bb.rfc822(s['date'], 8)}</pubDate>",
             f"      <description>{bb.X(s['description'])}</description>",
-            "      <category>Discovery Bible Study</category>",
+            "      <category>Discover the Bible</category>",
             "      <dc:creator>Posted Weekly</dc:creator>",
             "    </item>",
         ]

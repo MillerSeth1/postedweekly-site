@@ -1,6 +1,6 @@
-# Discovery Bible Study: style guide and publishing steps
+# Discover the Bible: style guide and publishing steps
 
-Discovery Bible Study is a separate weekly topic study from Posted Weekly. It is
+Discover the Bible is a separate weekly topic study from Posted Weekly. It is
 not part of "Through the Bible", and it is not one of the standalone
 verse-by-verse studies. The verse-by-verse studies stay the teaching itself.
 This section uses the Connect, Discover, Multiply questions for personal
@@ -19,7 +19,7 @@ Added Dec 25, 2026, at Seth's request.
 - Builder: `bible/build_discovery.py`
 - Email builder: `bible/build_discovery_email.py` (builds only; it does not send)
 
-On `/bible/`, a separate card titled "Discovery Bible Study" sits below the
+On `/bible/`, a separate card titled "Discover the Bible" sits below the
 Through the Bible studies and the standalone studies. Its line reads:
 "A weekly topic study for personal reflection or a group, using Connect, Discover, Multiply."
 Through the Bible stays the main feature at the top of `/bible/`.
@@ -35,7 +35,7 @@ All rules in `bible/STYLE.md` apply here too:
 - No politics, no invented quotes, no sales pitch.
 - Gracious, reverent tone.
 
-Discovery Bible Study is self-discovery. The page asks the bookmark questions.
+Discover the Bible is self-discovery. The page asks the bookmark questions.
 It does not teach the passage verse by verse, and it does not answer the
 questions for the reader.
 
@@ -76,7 +76,7 @@ The printable guide is one page, in the same three-box layout, with the passage 
   "topic": "The Birth of Christ",
   "passage": "Luke 2:1–20",
   "title": "The Birth of Christ: Luke 2:1–20 (KJV)",
-  "seo_title": "The Birth of Christ: Luke 2:1–20 (KJV) | Discovery Bible Study",
+  "seo_title": "The Birth of Christ: Luke 2:1–20 (KJV) | Discover the Bible",
   "description": "160 characters or fewer",
   "date": "2026-12-25",
   "intro": "One paragraph, 2 to 4 sentences.",
@@ -90,21 +90,20 @@ The printable guide is one page, in the same three-box layout, with the passage 
 
 ## Topic plan
 
-The plan began as twelve topics. The Birth of Christ was added first for Christmas, so Prayer is second. One short KJV passage per topic. Weekly, on Friday.
+Prayer is the first topic. The Birth of Christ is not a Discover the Bible study. It is a Special Article at `/bible/special/the-birth-of-christ.html`, with no study questions. One short KJV passage per topic. Weekly, on Friday.
 
-1. The Birth of Christ, Luke 2:1–20. Published December 25, 2026.
-2. Prayer, Matthew 6:5–15.
-3. Forgiveness, Matthew 18:21–35.
-4. Faith, Hebrews 11:1–6.
-5. Marriage, Genesis 2:18–25 (Ephesians 5:22–33 is the alternate). Teach marriage as Scripture does: the lifelong covenant of one man and one woman.
-6. Worry, Matthew 6:25–34.
-7. Loving others, 1 Corinthians 13:4–8.
-8. Salvation, Ephesians 2:1–10.
-9. Obedience, John 14:15–24.
-10. Serving, John 13:1–17.
-11. Generosity, 2 Corinthians 9:6–11.
-12. Temptation, Matthew 4:1–11.
-13. Hope, Romans 8:18–28.
+1. Prayer, Matthew 6:5–15. Coming Friday, January 1, 2027.
+2. Forgiveness, Matthew 18:21–35.
+3. Faith, Hebrews 11:1–6.
+4. Marriage, Genesis 2:18–25 (Ephesians 5:22–33 is the alternate). Teach marriage as Scripture does: the lifelong covenant of one man and one woman.
+5. Worry, Matthew 6:25–34.
+6. Loving others, 1 Corinthians 13:4–8.
+7. Salvation, Ephesians 2:1–10.
+8. Obedience, John 14:15–24.
+9. Serving, John 13:1–17.
+10. Generosity, 2 Corinthians 9:6–11.
+11. Temptation, Matthew 4:1–11.
+12. Hope, Romans 8:18–28.
 
 After Hope, continue with another short passage on a Christian topic, and add it to this plan.
 
@@ -126,7 +125,7 @@ python3 bible/build_discovery_email.py <slug>
 
 # 4. Check the study and the guide, then publish only the Bible files and the sitemap.
 git add bible/ sitemap.xml
-git commit -m "Discovery Bible Study: <topic>, <passage>"
+git commit -m "Discover the Bible: <topic>, <passage>"
 git push origin main
 ```
 
@@ -139,7 +138,7 @@ Then confirm these return 200:
 
 ## Word help (Strong's Concordance)
 
-Every Discovery Bible Study includes a "Word help (Strong's Concordance)" box with 5–10 words from the passage. Put it right after the full passage in Discover, before "Retell the passage in your own words." Link those words in the passage to their entries.
+Every Discover the Bible includes a "Word help (Strong's Concordance)" box with 5–10 words from the passage. Put it right after the full passage in Discover, before "Retell the passage in your own words." Link those words in the passage to their entries.
 
 The rules, sources, licenses, and lookup commands are the same as in `bible/STYLE.md`, under "Word help (Strong's Concordance)". Add `word_help` to `bible/discovery/data/<slug>.json`. The printable guide includes a short Word help list and should stay on one page. The email includes 3–5 words.
 
