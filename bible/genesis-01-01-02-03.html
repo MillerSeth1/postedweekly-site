@@ -146,6 +146,59 @@ textarea.bible-ask-input{resize:vertical;min-height:96px}
   .bible-read-day{flex-basis:100%}
   .bible-ask-row{grid-template-columns:1fr}
 }
+
+.bible-landing .bible-land-head{padding:18px 0 8px}
+.bible-landing .bible-land-head h1{font-family:var(--serif);font-weight:600;font-size:clamp(36px,5vw,52px);line-height:1.05;margin:0 0 8px;color:var(--green-dark)}
+.bible-landing .bible-land-head p{margin:0 0 14px;font-family:var(--serif);font-size:20px;line-height:1.45;color:#3C3F3C}
+.bible-land-jump{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-family:var(--sans);font-size:15px;font-weight:600;margin:0 0 8px}
+.bible-land-jump a{color:var(--green-dark);text-decoration:none;border-bottom:1px solid transparent}
+.bible-land-jump a:hover{border-bottom-color:var(--terra)}
+.bible-land-jump span{color:var(--muted)}
+.bible-land{margin:28px 0 0;padding:22px 0 0;border-top:1px solid var(--line)}
+.bible-land h2{font-family:var(--serif);font-weight:600;font-size:clamp(26px,3vw,32px);line-height:1.15;margin:0 0 6px;color:var(--green-dark)}
+.bible-land-sub{margin:0 0 14px;font-size:16.5px;line-height:1.5;color:#3C3F3C}
+.bible-land-card{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px 16px;box-shadow:var(--shadow-sm)}
+.bible-land-card-photo{display:grid;grid-template-columns:180px 1fr;gap:18px;align-items:center}
+.bible-land-thumb{display:block;border-radius:10px;overflow:hidden}
+.bible-land-thumb img{display:block;width:100%;height:auto}
+.bible-land-meta{display:flex;flex-wrap:wrap;gap:6px 12px;margin:0 0 6px;font-family:var(--sans);font-size:13px;font-weight:600;color:var(--terra)}
+.bible-land-meta time{color:var(--muted);font-weight:600}
+.bible-land-title{font-family:var(--serif);font-weight:600;font-size:22px;line-height:1.25;margin:0 0 6px}
+.bible-land-title a{color:var(--green-dark);text-decoration:none}
+.bible-land-desc{margin:0 0 10px;font-size:16.5px;line-height:1.5}
+.bible-land-read{margin:0;font-family:var(--sans);font-weight:700;font-size:15px}
+.bible-land-read a{color:var(--green);text-decoration:none}
+.bible-land-earlier{margin:12px 0 0;padding:0;list-style:none}
+.bible-land-earlier li{margin:0 0 6px;font-size:15.5px}
+.bible-land-also{margin:12px 0 0;font-size:15.5px;line-height:1.5}
+.bible-landing .bible-ask{margin:32px 0 8px;padding:18px 20px 14px}
+.bible-landing .bible-ask h2{font-size:22px}
+.bible-landing textarea.bible-ask-input{min-height:72px}
+@media (max-width:640px){
+  .bible-land-card-photo{grid-template-columns:1fr}
+  .bible-land-card{padding:16px 16px 14px}
+}
+
+.bible-crumb{font-family:var(--sans);font-size:14px;margin:0 0 14px;color:var(--muted)}
+.bible-crumb a{color:var(--green-dark);text-decoration:none}
+.bible-archive{margin:22px 0 8px}
+.bible-archive h2{font-family:var(--serif);font-weight:600;font-size:24px;margin:0 0 8px;color:var(--green-dark)}
+.bible-archive h3{font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--terra);margin:14px 0 6px}
+.bible-archive ul{margin:0;padding:0;list-style:none}
+.bible-archive li{margin:0;border-top:1px solid var(--line)}
+.bible-archive a{display:block;padding:10px 0;color:var(--green-dark);text-decoration:none;font-size:16px;line-height:1.4}
+.bible-study-nav{margin:22px 0 8px}
+.bible-study-nav p{margin:0 0 8px}
+
+.bible-tabs{border-bottom:1px solid var(--line)}
+.bible-tabs-inner{display:flex;flex-wrap:nowrap;align-items:stretch;gap:2px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.bible-tabs-inner::-webkit-scrollbar{display:none}
+.bible-tabs a{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 10px;font-family:var(--sans);font-size:14px;font-weight:650;color:var(--muted);text-decoration:none;border-bottom:3px solid transparent;white-space:nowrap}
+.bible-tabs a[aria-current="page"]{color:var(--green-dark);border-bottom-color:var(--green)}
+@media (max-width:420px){
+  .bible-tabs-inner{gap:0;justify-content:space-between}
+  .bible-tabs a{font-size:13px;padding:0 6px}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -196,9 +249,10 @@ textarea.bible-ask-input{resize:vertical;min-height:96px}
     <a href="/">Articles</a>
   </nav>
 </div></header>
+<nav class="bible-tabs" aria-label="Bible sections"><div class="wrap bible-tabs-inner"><a href="/bible/" aria-current="page">Verse by Verse</a><a href="/bible/discovery/">Discover the Bible</a><a href="/bible/special/">Special Articles</a></div></nav>
 <main id="main">
 <article class="bible-study">
-  <p class="bible-back"><a href="/bible/">&larr; Back to Bible studies</a></p>
+  <p class="bible-crumb"><a href="/bible/">Bible</a> <span aria-hidden="true">&rsaquo;</span> <a href="/bible/">Verse by Verse</a> <span aria-hidden="true">&rsaquo;</span> <span>Genesis</span></p>
   <header class="bible-study-head">
     <p class="bible-label"><span class="beat beat-bible">Genesis, Study 1</span><time datetime="2026-12-24">December 24, 2026</time><span class="dot" aria-hidden="true">&middot;</span><span>12 min read</span></p>
     <h1>In the Beginning God Created: A Bible Study of Genesis 1:1–2:3 (KJV)</h1>
@@ -479,8 +533,8 @@ textarea.bible-ask-input{resize:vertical;min-height:96px}
   <button class="share-btn share-btn-native" type="button" data-share-method="native" aria-label="More sharing options" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M12 15V4m0 0L8.5 7.5M12 4l3.5 3.5"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M7 10H5.5v10h13V10H17"/></svg><span>Share&hellip;</span></button>
   <span class="share-status" role="status" aria-live="polite"></span>
 </div>
-  <nav class="bible-study-nav" aria-label="Bible study navigation">
-    <p class="bible-prev"><a href="/bible/">All Bible studies</a></p>
+  <nav class="bible-study-nav" aria-label="Study navigation">
+    <p class="bible-all"><a href="/bible/#all-studies">See all studies</a></p>
   </nav>
   <section class="bible-ask" aria-labelledby="bible-study-ask-title">
     <h2 id="bible-study-ask-title">Send a question</h2>

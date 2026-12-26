@@ -142,3 +142,17 @@ Every Discover the Bible includes a "Word help (Strong's Concordance)" box with 
 
 The rules, sources, licenses, and lookup commands are the same as in `bible/STYLE.md`, under "Word help (Strong's Concordance)". Add `word_help` to `bible/discovery/data/<slug>.json`. The printable guide includes a short Word help list and should stay on one page. The email includes 3–5 words.
 
+## Bible tabs, archives, and previous/next links (added Dec 25, 2026)
+
+Every Bible page has a tab bar just under the site nav, with three tabs: Verse by Verse (`/bible/`), Discover the Bible (`/bible/discovery/`), and Special Articles (`/bible/special/`). The active tab is highlighted. Verse by Verse is active on `/bible/` and on the verse-by-verse study pages. Discover the Bible is active on discovery pages. Special Articles is active on special pages.
+
+`/bible/` is the Verse by Verse tab. It shows the latest study, the "Also in Verse by Verse" link, and an "All studies" archive of every published study, grouped by book in canonical order. John 1:1–18 is listed under Other studies.
+
+`/bible/discovery/` lists every published Discover the Bible topic, newest first. Until the first one exists, it shows "Coming Friday, January 1: Prayer (Matthew 6:5–15)".
+
+`/bible/special/` lists every special article, newest first.
+
+Study and article pages have a breadcrumb at the top, such as "Bible › Verse by Verse › Genesis". Near the end they have Previous and Next links through that section, plus "See all studies" back to that tab. Previous or Next is hidden when there is no neighboring page.
+
+The tabs, archives, breadcrumbs, and previous/next links are generated automatically by `bible/build_bible.py`, `bible/build_discovery.py`, and `bible/build_christmas.py`.
+

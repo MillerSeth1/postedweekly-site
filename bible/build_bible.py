@@ -48,6 +48,36 @@ NAV = """<header class="top"><div class="wrap">
   </nav>
 </div></header>"""
 
+TAB_CSS = """
+.bible-tabs{border-bottom:1px solid var(--line);background:var(--paper,#F7F3EC)}
+.bible-tabs-inner{display:flex;flex-wrap:nowrap;gap:4px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.bible-tabs-inner::-webkit-scrollbar{display:none}
+.bible-tabs a{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 12px;font-family:var(--sans);font-size:14.5px;font-weight:600;color:var(--muted);text-decoration:none;border-bottom:3px solid transparent;white-space:nowrap}
+.bible-tabs a[aria-current="page"]{color:var(--green-dark);border-bottom-color:var(--green)}
+@media (max-width:420px){
+  .bible-tabs a{font-size:13.5px;padding:8px 8px}
+}
+"""
+
+
+def bible_tabs(active):
+    """Tab bar under the site nav. active is verse, discover, or special."""
+    tabs = [
+        ("verse", "/bible/", "Verse by Verse"),
+        ("discover", "/bible/discovery/", "Discover the Bible"),
+        ("special", "/bible/special/", "Special Articles"),
+    ]
+    links = []
+    for key, href, label in tabs:
+        cur = ' aria-current="page"' if key == active else ""
+        links.append(f'<a href="{href}"{cur}>{label}</a>')
+    return (
+        '<nav class="bible-tabs" aria-label="Bible sections"><div class="wrap bible-tabs-inner">'
+        + "".join(links)
+        + "</div></nav>"
+    )
+
+
 FOOTER = """<footer><div class="wrap">
   <span class="brand">Posted Weekly</span>
   <span>&copy; 2026 Posted Weekly &middot; <a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a> &middot; <a href="/plans.html">Work with us</a> &middot; <a href="/bible/feed.xml" type="application/rss+xml">RSS</a></span>
@@ -175,6 +205,59 @@ textarea.bible-ask-input{resize:vertical;min-height:96px}
   .bible-read-ahead,.bible-ask{padding-left:18px;padding-right:18px}
   .bible-read-day{flex-basis:100%}
   .bible-ask-row{grid-template-columns:1fr}
+}
+
+.bible-landing .bible-land-head{padding:18px 0 8px}
+.bible-landing .bible-land-head h1{font-family:var(--serif);font-weight:600;font-size:clamp(36px,5vw,52px);line-height:1.05;margin:0 0 8px;color:var(--green-dark)}
+.bible-landing .bible-land-head p{margin:0 0 14px;font-family:var(--serif);font-size:20px;line-height:1.45;color:#3C3F3C}
+.bible-land-jump{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-family:var(--sans);font-size:15px;font-weight:600;margin:0 0 8px}
+.bible-land-jump a{color:var(--green-dark);text-decoration:none;border-bottom:1px solid transparent}
+.bible-land-jump a:hover{border-bottom-color:var(--terra)}
+.bible-land-jump span{color:var(--muted)}
+.bible-land{margin:28px 0 0;padding:22px 0 0;border-top:1px solid var(--line)}
+.bible-land h2{font-family:var(--serif);font-weight:600;font-size:clamp(26px,3vw,32px);line-height:1.15;margin:0 0 6px;color:var(--green-dark)}
+.bible-land-sub{margin:0 0 14px;font-size:16.5px;line-height:1.5;color:#3C3F3C}
+.bible-land-card{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px 16px;box-shadow:var(--shadow-sm)}
+.bible-land-card-photo{display:grid;grid-template-columns:180px 1fr;gap:18px;align-items:center}
+.bible-land-thumb{display:block;border-radius:10px;overflow:hidden}
+.bible-land-thumb img{display:block;width:100%;height:auto}
+.bible-land-meta{display:flex;flex-wrap:wrap;gap:6px 12px;margin:0 0 6px;font-family:var(--sans);font-size:13px;font-weight:600;color:var(--terra)}
+.bible-land-meta time{color:var(--muted);font-weight:600}
+.bible-land-title{font-family:var(--serif);font-weight:600;font-size:22px;line-height:1.25;margin:0 0 6px}
+.bible-land-title a{color:var(--green-dark);text-decoration:none}
+.bible-land-desc{margin:0 0 10px;font-size:16.5px;line-height:1.5}
+.bible-land-read{margin:0;font-family:var(--sans);font-weight:700;font-size:15px}
+.bible-land-read a{color:var(--green);text-decoration:none}
+.bible-land-earlier{margin:12px 0 0;padding:0;list-style:none}
+.bible-land-earlier li{margin:0 0 6px;font-size:15.5px}
+.bible-land-also{margin:12px 0 0;font-size:15.5px;line-height:1.5}
+.bible-landing .bible-ask{margin:32px 0 8px;padding:18px 20px 14px}
+.bible-landing .bible-ask h2{font-size:22px}
+.bible-landing textarea.bible-ask-input{min-height:72px}
+@media (max-width:640px){
+  .bible-land-card-photo{grid-template-columns:1fr}
+  .bible-land-card{padding:16px 16px 14px}
+}
+
+.bible-crumb{font-family:var(--sans);font-size:14px;margin:0 0 14px;color:var(--muted)}
+.bible-crumb a{color:var(--green-dark);text-decoration:none}
+.bible-archive{margin:22px 0 8px}
+.bible-archive h2{font-family:var(--serif);font-weight:600;font-size:24px;margin:0 0 8px;color:var(--green-dark)}
+.bible-archive h3{font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--terra);margin:14px 0 6px}
+.bible-archive ul{margin:0;padding:0;list-style:none}
+.bible-archive li{margin:0;border-top:1px solid var(--line)}
+.bible-archive a{display:block;padding:10px 0;color:var(--green-dark);text-decoration:none;font-size:16px;line-height:1.4}
+.bible-study-nav{margin:22px 0 8px}
+.bible-study-nav p{margin:0 0 8px}
+
+.bible-tabs{border-bottom:1px solid var(--line)}
+.bible-tabs-inner{display:flex;flex-wrap:nowrap;align-items:stretch;gap:2px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.bible-tabs-inner::-webkit-scrollbar{display:none}
+.bible-tabs a{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 10px;font-family:var(--sans);font-size:14px;font-weight:650;color:var(--muted);text-decoration:none;border-bottom:3px solid transparent;white-space:nowrap}
+.bible-tabs a[aria-current="page"]{color:var(--green-dark);border-bottom-color:var(--green)}
+@media (max-width:420px){
+  .bible-tabs-inner{gap:0;justify-content:space-between}
+  .bible-tabs a{font-size:13px;padding:0 6px}
 }
 </style>"""
 
@@ -655,12 +738,19 @@ def render_study(s, studies):
     ordered = standalone if is_standalone(s) else series
     pos = [x["slug"] for x in ordered].index(s["slug"])
     prev_s = ordered[pos - 1] if pos > 0 else None
-    nav_links = []
-    if prev_s:
-        prev_label = f"Week {int(prev_s['week'])}" if is_standalone(prev_s) else f"{prev_s['book']}, Study {int(prev_s['study'])}"
-        nav_links.append(f'    <p class="bible-prev"><a href="/bible/{prev_s["slug"]}.html">&larr; Previous: {E(prev_label)}, {E(prev_s["passage"])}</a></p>')
+    next_s = ordered[pos + 1] if pos + 1 < len(ordered) else None
     next_word = "Next week" if is_standalone(s) else "Next"
-    nav_links.append('    <p class="bible-prev"><a href="/bible/">All Bible studies</a></p>')
+    def _lab(item):
+        if is_standalone(item):
+            return item["passage"]
+        return f"{item['book']}, Study {int(item['study'])}"
+    pager = section_pager(
+        f"/bible/{prev_s['slug']}.html" if prev_s else None,
+        _lab(prev_s) if prev_s else "",
+        f"/bible/{next_s['slug']}.html" if next_s else None,
+        _lab(next_s) if next_s else "",
+        "/bible/#all-studies",
+    )
 
     cover = ""
     if s.get("cover"):
@@ -672,9 +762,10 @@ def render_study(s, studies):
 <body class="bible-page bible-study-page">
 <a class="skip" href="#main">Skip to content</a>
 {NAV}
+{bible_tabs("verse")}
 <main id="main">
 <article class="bible-study">
-  <p class="bible-back"><a href="/bible/">&larr; Back to Bible studies</a></p>
+  <p class="bible-crumb"><a href="/bible/">Bible</a> <span aria-hidden="true">&rsaquo;</span> <a href="/bible/">Verse by Verse</a> <span aria-hidden="true">&rsaquo;</span> <span>{E(s.get("book") or s["passage"].split()[0])}</span></p>
   <header class="bible-study-head">
     <p class="bible-label"><span class="beat beat-bible">{label(s)}</span><time datetime="{s['date']}">{long_date(s['date'])}</time><span class="dot" aria-hidden="true">&middot;</span><span>{minutes} min read</span></p>
     <h1>{E(s['title'])}</h1>
@@ -713,9 +804,7 @@ def render_study(s, studies):
 {read_ahead_block(s)}
 {print_button(s)}
 {share_row(canon, s['title'], "bible", s['slug'], "bottom", label="Share this study")}
-  <nav class="bible-study-nav" aria-label="Bible study navigation">
-{chr(10).join(nav_links)}
-  </nav>
+{pager}
 {question_box(s['slug'], "bible-study")}
 {signup_box(compact=True, default="bible", uid="bible-study")}
 </article>
@@ -754,52 +843,145 @@ def discovery_studies():
 
 
 def special_section():
-    """Special Articles card at the top of /bible/."""
+    """Special Articles section on /bible/."""
     path = os.path.join(HERE, "special", "the-birth-of-christ.html")
     if not os.path.exists(path):
         return ""
-    return """
-  <style>.bible-special{margin:0 0 28px;padding:22px 24px 8px;border:2px solid #B8613F;border-radius:14px;background:#FBF6F0}.bible-special .bible-feed-head h2{color:#6E2E22}.bible-special .special-card-line{margin:0 0 14px;font-size:17px;line-height:1.55}.bible-verse-section{margin:8px 0 6px}.bible-verse-section h2{font-family:var(--serif);font-weight:600;font-size:clamp(26px,3vw,34px);margin:0 0 4px;color:var(--green-dark)}.bible-verse-section .bible-series-name{margin:0}</style>
-  <section class="bible-feed bible-special" aria-labelledby="special-title">
-    <div class="bible-feed-head">
-      <h2 id="special-title">Special Articles</h2>
-    </div>
-    <p class="special-card-line">Occasional features with no study questions.</p>
-    <article class="bible-card">
-      <p class="bible-label"><span class="beat beat-bible">Christmas</span><time datetime="2026-12-25">December 25, 2026</time></p>
-      <h3 class="bible-card-title"><a href="/bible/special/the-birth-of-christ.html">The Birth of Christ: What Scripture Says and Why We Celebrate on December 25</a></h3>
-      <p class="bible-card-sum">What Luke and Matthew say about the birth of Christ, the prophecies it fulfilled, why the incarnation matters, and why Christians celebrate it on December 25.</p>
-      <p class="bible-card-foot"><a class="read-full" href="/bible/special/the-birth-of-christ.html">Read the article <span aria-hidden="true">&rarr;</span></a> &middot; <a href="/bible/special/">All Special Articles</a></p>
-    </article>
-  </section>
-"""
+    return landing_section(
+        "special",
+        "Special Articles",
+        "Occasional articles for special days. No study questions.",
+        "",
+        landing_card(
+            href="/bible/special/the-birth-of-christ.html",
+            title="The Birth of Christ: What Scripture Says and Why We Celebrate on December 25",
+            ref="Luke 2:1–20",
+            date="2026-12-25",
+            desc="What Luke and Matthew say about the birth of Christ, and why Christians celebrate it on December 25.",
+            thumb="/assets/covers/birth-of-christ-why-december-25.webp",
+            thumb_alt="A small nativity scene of Mary, Joseph, and the baby Jesus, photographed against warm golden lights",
+        ),
+    )
 
 
 def discovery_section():
-    """Separate Discover the Bible section on /bible/."""
+    """Discover the Bible section on /bible/."""
     studies = discovery_studies()
     if not studies:
-        card_html = """    <p class="dbs-card-line">The first Discover the Bible study, on prayer (Matthew 6:5–15), is coming Friday, January 1.</p>"""
-        # The sentence Seth asked for still says Discovery Bible Study.
+        card_html = """      <article class="bible-land-card">
+        <p class="bible-land-desc">First study: Prayer (Matthew 6:5–15), Friday, January 1.</p>
+      </article>"""
     else:
         latest = sorted(studies, key=lambda s: (s["date"], int(s["number"])))[-1]
-        card_html = f"""    <article class="bible-card">
-      <p class="bible-label"><span class="beat beat-bible">Discover the Bible</span><time datetime="{latest['date']}">{long_date(latest['date'])}</time></p>
-      <h3 class="bible-card-title"><a href="/bible/discovery/{latest['slug']}.html">{E(latest['title'])}</a></h3>
-      <p class="bible-card-passage">{E(latest['passage'])} &middot; King James Version</p>
-      <p class="bible-card-foot"><a class="read-full" href="/bible/discovery/{latest['slug']}.html">Read the study <span aria-hidden="true">&rarr;</span></a> &middot; <a href="/bible/discovery/">See all Discover the Bible topics</a></p>
-    </article>"""
+        card_html = landing_card(
+            href=f"/bible/discovery/{latest['slug']}.html",
+            title=latest["title"],
+            ref=latest["passage"],
+            date=latest["date"],
+            desc=latest.get("description") or latest["title"],
+        )
+    return landing_section(
+        "discover",
+        "Discover the Bible",
+        "A weekly topic study using Connect · Discover · Multiply. New studies Fridays.",
+        "",
+        card_html,
+    )
+
+
+def landing_card(href, title, ref, date, desc, thumb=None, thumb_alt=""):
+    thumb_html = ""
+    cls = "bible-land-card"
+    if thumb:
+        cls += " bible-land-card-photo"
+        thumb_html = (
+            f'<a class="bible-land-thumb" href="{href}">'
+            f'<img src="{thumb}" alt="{E(thumb_alt)}" width="1200" height="750" loading="lazy" decoding="async"></a>'
+        )
+    return f"""      <article class="{cls}">
+        {thumb_html}
+        <div class="bible-land-body">
+          <p class="bible-land-meta"><span>{E(ref)}</span><time datetime="{date}">{long_date(date)}</time></p>
+          <h3 class="bible-land-title"><a href="{href}">{E(title)}</a></h3>
+          <p class="bible-land-desc">{E(desc)}</p>
+          <p class="bible-land-read"><a href="{href}">Read <span aria-hidden="true">&rarr;</span></a></p>
+        </div>
+      </article>"""
+
+
+def landing_section(anchor, heading, subtitle, extra, card_html):
     return f"""
-  <style>.bible-discovery{{margin-top:18px;padding:22px 24px 8px;border:2px solid #1A6B73;border-radius:14px;background:var(--card)}}.bible-discovery .bible-feed-head h2{{color:#1A6B73}}.bible-discovery .dbs-card-line{{margin:0 0 14px;font-size:17px;line-height:1.55}}</style>
-  <section class="bible-feed bible-discovery" aria-labelledby="discovery-title">
-    <div class="bible-feed-head">
-      <h2 id="discovery-title">Discover the Bible</h2>
-    </div>
-    <p class="dbs-card-line">Bible study: Connect · Discover · Multiply, Fridays</p>
+  <section class="bible-land" id="{anchor}" aria-labelledby="{anchor}-title">
+    <h2 id="{anchor}-title">{heading}</h2>
+    <p class="bible-land-sub">{subtitle}</p>
+    <div class="bible-land-cards">
 {card_html}
-    <p class="bible-card-foot"><a href="/bible/discovery/">See all Discover the Bible topics</a></p>
-  </section>
+    </div>
+{extra}  </section>
 """
+
+
+
+BOOK_ORDER = [
+    "Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy", "Joshua", "Judges", "Ruth",
+    "1 Samuel", "2 Samuel", "1 Kings", "2 Kings", "1 Chronicles", "2 Chronicles", "Ezra",
+    "Nehemiah", "Esther", "Job", "Psalms", "Proverbs", "Ecclesiastes", "Song of Solomon",
+    "Isaiah", "Jeremiah", "Lamentations", "Ezekiel", "Daniel", "Hosea", "Joel", "Amos",
+    "Obadiah", "Jonah", "Micah", "Nahum", "Habakkuk", "Zephaniah", "Haggai", "Zechariah",
+    "Malachi", "Matthew", "Mark", "Luke", "John", "Acts", "Romans", "1 Corinthians",
+    "2 Corinthians", "Galatians", "Ephesians", "Philippians", "Colossians",
+    "1 Thessalonians", "2 Thessalonians", "1 Timothy", "2 Timothy", "Titus", "Philemon",
+    "Hebrews", "James", "1 Peter", "2 Peter", "1 John", "2 John", "3 John", "Jude", "Revelation",
+]
+
+
+def short_title(title):
+    return title.split(":", 1)[0].strip()
+
+
+def archive_html():
+    """All published Verse by Verse studies, grouped by book, from bible/studies.json."""
+    if not os.path.exists(INDEX_PATH):
+        return ""
+    data = json.load(open(INDEX_PATH, encoding="utf-8"))
+    series = list(data.get("studies", []))
+    other = list(data.get("standalone", []))
+    groups = {}
+    for s in series:
+        groups.setdefault(s.get("book") or "Other", []).append(s)
+    books = sorted(groups, key=lambda b: BOOK_ORDER.index(b) if b in BOOK_ORDER else 999)
+    parts = ['  <section class="bible-archive" id="all-studies" aria-labelledby="all-studies-title">',
+             '    <h2 id="all-studies-title">All studies</h2>']
+    for book in books:
+        items = sorted(groups[book], key=lambda s: int(s.get("study") or 0))
+        parts.append(f'    <h3>{E(book)}</h3>')
+        parts.append('    <ul>')
+        for i, s in enumerate(items, 1):
+            n = int(s.get("study") or i)
+            parts.append(
+                f'      <li><a href="/bible/{s["slug"]}.html">Study {n} · {E(s["passage"])} · {E(short_title(s["title"]))}</a></li>'
+            )
+        parts.append('    </ul>')
+    if other:
+        parts.append('    <h3>Other studies</h3>')
+        parts.append('    <ul>')
+        for s in other:
+            parts.append(
+                f'      <li><a href="/bible/{s["slug"]}.html">{E(s["passage"])} · {E(short_title(s["title"]))}</a></li>'
+            )
+        parts.append('    </ul>')
+    parts.append('  </section>')
+    return chr(10).join(parts) + chr(10)
+
+
+def section_pager(prev_href, prev_label, next_href, next_label, all_href, all_label="See all studies"):
+    bits = []
+    if prev_href:
+        bits.append(f'    <p class="bible-prev"><a href="{prev_href}">&larr; Previous: {E(prev_label)}</a></p>')
+    if next_href:
+        bits.append(f'    <p class="bible-next-link"><a href="{next_href}">Next: {E(next_label)} &rarr;</a></p>')
+    bits.append(f'    <p class="bible-all"><a href="{all_href}">{all_label}</a></p>')
+    return '  <nav class="bible-study-nav" aria-label="Study navigation">\n' + chr(10).join(bits) + '\n  </nav>'
 
 
 def render_index(studies):
@@ -807,71 +989,60 @@ def render_index(studies):
     series, standalone = split(studies)
     newest = series[-1] if series else standalone[0]
     past = list(reversed(series[:-1])) if series else []
-    title = "Through the Bible: KJV Bible Study from Genesis to Revelation | Posted Weekly"
-    desc = "Twice-weekly in-depth Bible studies from Posted Weekly, working through every book of the Bible from Genesis to Revelation in the King James Version."
-    assert len(desc) <= 160
+    title = "Bible: Verse by Verse, Discover the Bible, and Special Articles (KJV) | Posted Weekly"
+    desc = "Scripture-centered studies in the King James Version: Verse by Verse, Discover the Bible, and Special Articles."
     ld = {
         "@context": "https://schema.org", "@type": "CollectionPage",
-        "name": "Posted Weekly Bible Study", "description": desc, "url": canon,
+        "name": "Posted Weekly Bible", "description": desc, "url": canon,
         "isPartOf": {"@type": "WebSite", "name": "Posted Weekly", "url": BASE + "/"},
         "hasPart": [{"@type": "Article", "headline": s["title"], "url": f"{BASE}/bible/{s['slug']}.html"} for s in list(reversed(series)) + standalone],
     }
+    latest_card = landing_card(
+        href=f"/bible/{newest['slug']}.html",
+        title=newest["title"],
+        ref=newest["passage"],
+        date=newest["date"],
+        desc="The Bible opens with God, and with a world he calls into being by his word.",
+    )
+    earlier = ""
     if past:
-        past_html = "\n".join(card(s) for s in past)
-    else:
-        past_html = '      <p class="bible-empty">This is the first study in the series. Earlier studies will be listed here as new ones are published on Sunday and Wednesday mornings.</p>'
-    standalone_html = ""
-    if standalone:
-        standalone_html = f"""
-  <section class="bible-feed bible-standalone" aria-labelledby="standalone-title">
-    <div class="bible-feed-head">
-      <h2 id="standalone-title">Standalone studies</h2>
-    </div>
-    <div class="bible-list">
-{chr(10).join(card(s) for s in standalone)}
-    </div>
-  </section>
+        links = "\n".join(
+            f'        <li><a href="/bible/{s["slug"]}.html">{E(s["title"])}</a> <span>{E(s["passage"])}</span></li>'
+            for s in past
+        )
+        earlier = f"""    <ul class="bible-land-earlier">
+{links}
+    </ul>
 """
-    nxt = newest["next"]
+    also = ""
+    if standalone:
+        items = " ".join(
+            f'<a href="/bible/{s["slug"]}.html">{E(s["title"])}</a>'
+            for s in standalone
+        )
+        also = f'    <p class="bible-land-also">Also in Verse by Verse: {items}</p>\n'
+    verse = landing_section(
+        "verse-by-verse",
+        "Verse by Verse",
+        "Through the Bible, Genesis to Revelation. New studies Sundays and Wednesdays.",
+        earlier + also,
+        latest_card,
+    )
     page = f"""{head(title, desc, canon, ld, "website")}
-<body class="bible-page">
+<body class="bible-page bible-landing">
 <a class="skip" href="#main">Skip to content</a>
 {NAV}
+{bible_tabs("verse")}
 <main id="main">
 <div class="wrap">
-{special_section()}
-  <div class="bible-verse-section">
-    <h2>Verse by Verse</h2>
-    <p class="bible-series-name">Through the Bible</p>
-  </div>
-  <div class="bible-mast">
-    <p class="eyebrow">Bible study &middot; Sunday and Wednesday &middot; King James Version</p>
-    <h1 class="bible-name">Bible</h1>
-    <div class="bible-series">
-      <p class="bible-series-label">Current series</p>
-      <h2 class="bible-series-name">{E(SERIES_NAME)}</h2>
-      <p class="bible-series-blurb">{E(SERIES_BLURB)}</p>
-    </div>
-  </div>
-
-  <section class="bible-feed" aria-labelledby="latest-title">
-    <div class="bible-feed-head">
-      <h2 id="latest-title">Latest study</h2>
-    </div>
-{card(newest, featured=True)}
-    <p class="bible-upcoming">Next: {E(nxt['passage'])}. {E(nxt['note'])}</p>
-  </section>
-
-  <section class="bible-feed bible-past" aria-labelledby="past-title">
-    <div class="bible-feed-head">
-      <h2 id="past-title">Earlier studies</h2>
-    </div>
-    <div class="bible-list">
-{past_html}
-    </div>
-  </section>
-{standalone_html}{discovery_section()}{question_box("bible-index", "bible")}
-{signup_box(default="bible", uid="bible")}
+  <header class="bible-land-head">
+    <h1>Bible</h1>
+    <p>Scripture-centered studies in the King James Version.</p>
+  </header>
+{verse}
+{archive_html()}  <p class="bible-land-also"><a href="/bible/discovery/">Also: Discover the Bible, Fridays &rarr;</a></p>
+{question_box("bible-index", "bible")}
+{signup_box(compact=True, default="bible", uid="bible")}
 </div>
 </main>
 {FOOTER}
@@ -1145,8 +1316,6 @@ def build(targets):
         with open(os.path.join(HERE, f"{slug}-guide.html"), "w", encoding="utf-8") as f:
             f.write(render_guide(by_slug[slug]))
         print(f"built bible/{slug}-guide.html")
-    with open(os.path.join(HERE, "index.html"), "w", encoding="utf-8") as f:
-        f.write(render_index(plain))
     series, standalone = split(studies)
     latest = series[-1] if series else None
     index = {
@@ -1167,6 +1336,8 @@ def build(targets):
     with open(INDEX_PATH, "w", encoding="utf-8") as f:
         json.dump(index, f, indent=2, ensure_ascii=False)
         f.write("\n")
+    with open(os.path.join(HERE, "index.html"), "w", encoding="utf-8") as f:
+        f.write(render_index(plain))
     print(f"built bible/index.html; latest={index['latest']}")
     build_feed(plain)
 

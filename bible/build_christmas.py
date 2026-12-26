@@ -123,9 +123,10 @@ def render_article(s):
 <body class="bible-page special-page">
 <a class="skip" href="#main">Skip to content</a>
 {bb.NAV}
+{bb.bible_tabs("special")}
 <main id="main">
 <article class="wrap special-article">
-  <p class="bible-back"><a href="/bible/special/">&larr; Special Articles</a></p>
+  <p class="bible-crumb"><a href="/bible/">Bible</a> <span aria-hidden="true">&rsaquo;</span> <a href="/bible/special/">Special Articles</a> <span aria-hidden="true">&rsaquo;</span> <span>Christmas</span></p>
   <p class="special-kicker">Christmas</p>
   <h1>{E(title)}</h1>
   <p class="special-meta"><time datetime="{s['date']}">December 25, 2026</time> &middot; Special Articles &middot; King James Version</p>
@@ -204,7 +205,9 @@ def render_article(s):
   <p>Father, thank you that you sent your Son, born in Bethlehem, to be my Saviour. Thank you that the Word was made flesh and dwelt among us, full of grace and truth. Help me to ponder these things in my heart, to glorify and praise you, and to share the good tidings of great joy. Let me trust Jesus Christ, the true Light, and walk in his grace. In his name I pray. Amen.</p>
 
   {share_bottom}
-  <p class="special-back"><a href="/bible/">&larr; Back to the Bible section</a></p>
+  <nav class="bible-study-nav" aria-label="Special article navigation">
+    <p class="bible-all"><a href="/bible/special/">See all studies</a></p>
+  </nav>
 {signup_box(compact=True, default="bible", uid="special-christmas")}
 </article>
 </main>
@@ -245,21 +248,29 @@ def render_index(s):
 {json.dumps(ld, indent=2, ensure_ascii=False)}
 </script>
 </head>
-<body class="bible-page special-page">
+<body class="bible-page special-page bible-landing">
 <a class="skip" href="#main">Skip to content</a>
 {bb.NAV}
+{bb.bible_tabs("special")}
 <main id="main">
 <div class="wrap special-list">
-  <p class="special-kicker">Special Articles</p>
-  <h1>Special Articles</h1>
-  <p>Occasional features for special occasions, with no study questions. These articles are separate from Verse by Verse and from Discover the Bible.</p>
-  <article class="bible-card">
-    <p class="bible-label"><span class="beat beat-bible">Christmas</span><time datetime="{s['date']}">December 25, 2026</time></p>
-    <h2 class="bible-card-title"><a href="/bible/special/the-birth-of-christ.html">{E(s['title'])}</a></h2>
-    <p class="bible-card-sum">{E(s['description'])}</p>
-    <p class="bible-card-foot"><a class="read-full" href="/bible/special/the-birth-of-christ.html">Read the article <span aria-hidden="true">&rarr;</span></a></p>
-  </article>
-  <p class="special-back"><a href="/bible/">&larr; Back to the Bible section</a></p>
+  <header class="bible-land-head">
+    <h1>Special Articles</h1>
+    <p>Occasional articles for special days. No study questions.</p>
+  </header>
+  <section class="bible-land" aria-label="Special Articles">
+    <div class="bible-land-cards">
+{bb.landing_card(
+    href="/bible/special/the-birth-of-christ.html",
+    title=s["title"],
+    ref="Luke 2:1–20",
+    date=s["date"],
+    desc="What Luke and Matthew say about the birth of Christ, and why Christians celebrate it on December 25.",
+    thumb="/assets/covers/birth-of-christ-why-december-25.webp",
+    thumb_alt="A small nativity scene of Mary, Joseph, and the baby Jesus, photographed against warm golden lights",
+)}
+    </div>
+  </section>
 </div>
 </main>
 {bb.FOOTER}

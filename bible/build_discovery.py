@@ -149,6 +149,18 @@ def page_shell(title, desc, canon, ld, body, extra_css=""):
 
 
 def render_study(s, studies):
+
+    ordered = sorted(studies, key=lambda x: (x["date"], int(x["number"])))
+    pos = [x["slug"] for x in ordered].index(s["slug"])
+    prev_s = ordered[pos - 1] if pos > 0 else None
+    next_s = ordered[pos + 1] if pos + 1 < len(ordered) else None
+    pager = bb.section_pager(
+        f"/bible/discovery/{prev_s['slug']}.html" if prev_s else None,
+        prev_s.get("topic") or prev_s["title"] if prev_s else "",
+        f"/bible/discovery/{next_s['slug']}.html" if next_s else None,
+        next_s.get("topic") or next_s["title"] if next_s else "",
+        "/bible/discovery/",
+    )
     canon = f"{BASE}/bible/discovery/{s['slug']}.html"
     ld = {
         "@context": "https://schema.org", "@type": "Article",
@@ -173,9 +185,10 @@ def render_study(s, studies):
 <body class="bible-page bible-study-page dbs-page">
 <a class="skip" href="#main">Skip to content</a>
 {bb.NAV}
+{bb.bible_tabs("discover")}
 <main id="main">
 <article class="wrap bible-study">
-  <p class="bible-back"><a href="/bible/discovery/">&larr; Back to Discover the Bible</a></p>
+  <p class="bible-crumb"><a href="/bible/">Bible</a> <span aria-hidden="true">&rsaquo;</span> <a href="/bible/discovery/">Discover the Bible</a> <span aria-hidden="true">&rsaquo;</span> <span>{E(s.get("topic") or s["passage"])}</span></p>
   <header class="bible-study-head">
     <p class="bible-label"><span class="beat beat-bible">Discover the Bible</span><time datetime="{s['date']}">{bb.long_date(s['date'])}</time></p>
     <h1>{E(s['title'])}</h1>
@@ -211,10 +224,7 @@ def render_study(s, studies):
   </section>
   <p class="dbs-print bible-print-link"><a class="bible-print-btn" href="/bible/discovery/{s['slug']}-guide.html">Print the study guide</a></p>
 {share_row(canon, s['title'], "bible", s['slug'], "bottom", label="Share this study")}
-  <nav class="bible-study-nav" aria-label="Discover the Bible navigation">
-    <p class="bible-prev"><a href="/bible/discovery/">All Discover the Bible topics</a></p>
-    <p class="bible-prev"><a href="/bible/">Through the Bible</a></p>
-  </nav>
+{pager}
 {bb.question_box("discovery-" + s['slug'], "dbs-study")}
 {signup_box(compact=True, default="bible", uid="dbs-study")}
 </article>
@@ -353,22 +363,35 @@ def render_index(studies):
         <p class="bible-card-sum">{E(s['intro'])}</p>
         <p class="bible-card-foot"><a class="read-full" href="/bible/discovery/{s['slug']}.html">Read the study <span aria-hidden="true">&rarr;</span></a> &middot; <a href="/bible/discovery/{s['slug']}-guide.html">Printable guide</a></p>
       </article>""")
+    if newest_first:
+        cards_html = "\n".join(
+            bb.landing_card(
+                href=f"/bible/discovery/{s['slug']}.html",
+                title=s["title"],
+                ref=s["passage"],
+                date=s["date"],
+                desc=s.get("intro") or s.get("description") or s["title"],
+            )
+            for s in newest_first
+        )
+    else:
+        cards_html = """      <article class="bible-land-card">
+        <p class="bible-land-desc">Coming Friday, January 1: Prayer (Matthew 6:5–15)</p>
+      </article>"""
     body = f"""
-<body class="bible-page dbs-page">
+<body class="bible-page dbs-page bible-landing">
 <a class="skip" href="#main">Skip to content</a>
 {bb.NAV}
+{bb.bible_tabs("discover")}
 <main id="main">
 <div class="wrap">
-  <div class="bible-mast">
-    <p class="eyebrow">Weekly topic study &middot; King James Version</p>
-    <h1 class="bible-name">Discover the Bible</h1>
-    <p class="bible-series-blurb">Bible study: Connect · Discover · Multiply, Fridays. This section is separate from Verse by Verse, our Through the Bible series.</p>
-    <p><a href="/bible/">&larr; Back to Bible studies</a></p>
-  </div>
-  <section class="bible-feed" aria-labelledby="dbs-list-title">
-    <div class="bible-feed-head"><h2 id="dbs-list-title">Studies</h2></div>
-    <div class="bible-list">
-{chr(10).join(cards) if cards else '      <p class="bible-empty">The first Discover the Bible study, on prayer (Matthew 6:5–15), is coming Friday, January 1.</p>'}
+  <header class="bible-land-head">
+    <h1>Discover the Bible</h1>
+    <p>A weekly topic study using Connect · Discover · Multiply. New studies Fridays.</p>
+  </header>
+  <section class="bible-land" aria-label="Discover the Bible studies">
+    <div class="bible-land-cards">
+{cards_html}
     </div>
   </section>
 {bb.question_box("discovery-index", "dbs")}
