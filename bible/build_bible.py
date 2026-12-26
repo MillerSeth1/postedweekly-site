@@ -153,6 +153,53 @@ textarea.bible-ask-input{resize:vertical;min-height:96px}
   .bible-read-day{flex-basis:100%}
   .bible-ask-row{grid-template-columns:1fr}
 }
+.bible-format-line{margin:10px 0 0;font-family:var(--sans);font-size:15px;font-weight:600;color:var(--green)}
+.dbs-part{margin:38px 0 16px;padding:16px 22px 14px;background:var(--green);border-radius:14px;color:#fff}
+.dbs-part-kicker{margin:0 0 2px;font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#F1D9CF}
+.dbs-part-title{margin:0;font-family:var(--serif);font-weight:600;font-size:30px;line-height:1.15;color:#fff}
+.dbs-part-sub{margin:4px 0 0;font-size:15.5px;color:#E7EFEA}
+.dbs-connect-q{margin:0;padding:18px 24px 8px 46px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.dbs-connect-q li{margin:0 0 10px;font-size:17.5px;line-height:1.55}
+.dbs-connect-q li::marker{color:var(--terra);font-weight:700}
+.dbs-since{margin:14px 0 0;padding:16px 22px 8px;background:var(--green-soft);border-left:4px solid var(--green);border-radius:0 12px 12px 0}
+.dbs-since h3{margin:0 0 6px;font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--terra)}
+.dbs-since p{margin:0 0 8px}
+.dbs-welcome{font-family:var(--serif);font-style:italic;font-size:18.5px;color:var(--green-dark)}
+.dbs-since-q{margin:0;padding-left:22px}
+.dbs-since-q>li{margin:0 0 10px}
+.dbs-prev-iwill{margin:6px 0 0;padding-left:20px}
+.dbs-prev-iwill li{margin:0 0 4px;font-style:italic}
+.dbs-step{display:flex;flex-direction:column;gap:2px;margin:34px 0 10px}
+.dbs-step-label{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
+.dbs-step-q{font-family:var(--serif);font-weight:600;font-size:26px;line-height:1.2;color:var(--green-dark)}
+.dbs-prompt{color:#3C3F3C}
+.dbs-discover details.bible-passage-full{margin:6px 0 26px}
+.dbs-sub{font-family:var(--serif);font-weight:600;font-size:22px;margin:26px 0 10px}
+.dbs-retell{margin:8px 0 10px;padding:14px 22px 6px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--terra);border-radius:0 12px 12px 0}
+.dbs-retell-label{margin:0 0 6px;font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green)}
+.dbs-retell li{margin:0 0 6px;font-family:var(--serif);font-size:18.5px;line-height:1.55}
+.dbs-sec-heading{font-family:var(--serif);font-weight:600;font-size:21px;margin:28px 0 10px;color:var(--green-dark)}
+.dbs-multiply .share-row{margin:6px 0 22px}
+.dbs-iwill{list-style:none;margin:0;padding:0}
+.dbs-iwill li{margin:0 0 10px;padding:12px 16px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--green);border-radius:0 10px 10px 0;font-family:var(--serif);font-size:19px;line-height:1.5}
+.dbs-write{margin:16px 0 6px;padding:14px 18px 10px;border:1px dashed var(--green);border-radius:12px}
+.dbs-write-label{margin:0 0 6px;font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green)}
+.dbs-write-line{margin:0 0 8px;font-family:var(--serif);font-size:20px}
+.dbs-blank{display:inline-block;width:min(70%,420px);border-bottom:1px solid var(--muted);height:1em;vertical-align:baseline}
+.dbs-heart{margin:22px 0 6px}
+.dbs-heart h4{margin:0 0 6px;font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--terra)}
+.dbs-heart ol{margin:0;padding-left:24px}
+.dbs-heart li{margin:0 0 10px;font-size:17px;line-height:1.6}
+.dbs-heart li::marker{color:var(--terra);font-weight:700}
+.bible-memory{margin-top:10px}
+@media (max-width:720px){
+  .dbs-part{padding:14px 18px 12px}
+  .dbs-part-title{font-size:27px}
+  .dbs-connect-q{padding:16px 16px 6px 38px}
+  .dbs-since{padding:14px 16px 6px}
+  .dbs-step-q{font-size:23px}
+  .dbs-retell{padding:12px 16px 4px}
+}
 </style>"""
 
 def with_css(page):
@@ -206,10 +253,15 @@ def paras(ps, indent="    "):
     return "\n".join(f"{indent}<p>{E(p)}</p>" for p in ps)
 
 
+def teaching_sections(s):
+    d = s["discover"]
+    return list(d["walkthrough"]["sections"]) + list(d["about_god"]["sections"]) + list(d["about_people"]["sections"])
+
+
 def word_count(s):
+    """Teaching words: intro, the 'about God' and 'about people' sections (target 1,200-1,800)."""
     n = sum(len(p.split()) for p in s["intro"]["paragraphs"])
-    n += sum(len(p.split()) for sec in s["sections"] for p in sec["paragraphs"])
-    n += sum(len(p.split()) for p in s["today"]["paragraphs"])
+    n += sum(len(p.split()) for sec in teaching_sections(s) for p in sec["paragraphs"])
     return n
 
 
@@ -302,55 +354,171 @@ def scripture_block(s):
   </details>"""
 
 
-def reflect_block(s):
-    """Personal application section: heart questions, practices, memory verse, small-group questions."""
-    r = s.get("reflect")
-    if not r:
-        raise SystemExit(f"{s['slug']}: missing reflect")
-    hq = r.get("heart_questions") or []
-    pr = r.get("practices") or []
-    gq = s.get("group_questions") or []
-    if not 4 <= len(hq) <= 5:
-        raise SystemExit(f"{s['slug']}: reflect.heart_questions must have 4 or 5 questions")
-    if not 2 <= len(pr) <= 3:
-        raise SystemExit(f"{s['slug']}: reflect.practices must have 2 or 3 practices")
-    if not 2 <= len(gq) <= 3:
-        raise SystemExit(f"{s['slug']}: group_questions must have 2 or 3 questions")
-    kv = s["key_verse"]
-    refs = kv["verses"]
-    heart = "\n".join(f"        <li>{E(q)}</li>" for q in hq)
-    practices = "\n".join(f"        <li>{E(q)}</li>" for q in pr)
-    group = "\n".join(f"        <li>{E(q)}</li>" for q in gq)
-    heading = r.get("heading") or "Reflect on Your Life"
-    encourage = r.get("memory_encouragement") or "Try to memorize this verse this week."
-    return f"""  <section class="bible-reflect" aria-labelledby="reflect-title">
-    <h2 id="reflect-title">{E(heading)}</h2>
-    <div class="bible-reflect-part">
-      <h3 id="heart-title">Look at your heart</h3>
-      <ol class="bible-heart" aria-labelledby="heart-title">
-{heart}
+FORMAT_LINE = "Use this study alone or with a group: Connect, Discover, Multiply."
+
+CONNECT_DEFAULT = [
+    "What are you thankful for?",
+    "What is a stress or need in your life?",
+    "What is a stress or need in your community?",
+    "How can this group help? If you are studying alone, who could you ask for help or pray with?",
+]
+
+
+def step_heading(step, question, sid):
+    return (f'    <h3 class="dbs-step" id="{sid}"><span class="dbs-step-label">{E(step)}</span>'
+            f'<span class="dbs-step-q">{E(question)}</span></h3>')
+
+
+def part_banner(name, sub, pid):
+    return f"""  <div class="dbs-part" id="{pid}">
+    <p class="dbs-part-kicker">Discovery Bible Study</p>
+    <h2 class="dbs-part-title">{E(name)}</h2>
+    <p class="dbs-part-sub">{E(sub)}</p>
+  </div>"""
+
+
+def previous_study(s, studies):
+    series, standalone = split(studies)
+    ordered = standalone if is_standalone(s) else series
+    slugs = [x["slug"] for x in ordered]
+    pos = slugs.index(s["slug"])
+    return ordered[pos - 1] if pos > 0 else None
+
+
+def connect_block(s, studies):
+    c = s.get("connect") or {}
+    qs = c.get("questions") or CONNECT_DEFAULT
+    items = "\n".join(f"      <li>{E(q)}</li>" for q in qs)
+    prev = previous_study(s, studies)
+    if prev and (prev.get("multiply") or {}).get("i_will"):
+        prev_label = f"Week {int(prev['week'])}" if is_standalone(prev) else f"{prev['book']}, Study {int(prev['study'])}"
+        iw = "\n".join(f"        <li>{E(x)}</li>" for x in prev["multiply"]["i_will"])
+        since = f"""    <div class="dbs-since">
+      <h3>Since the last study</h3>
+      <p>Look back at <a href="/bible/{prev['slug']}.html">{E(prev_label)}, {E(prev['passage'])}</a>.</p>
+      <ul class="dbs-since-q">
+        <li>How did you do with your "I will" statement from last time? The examples from that study were:
+          <ul class="dbs-prev-iwill">
+{iw}
+          </ul>
+        </li>
+        <li>Who did you share last study's passage, {E(prev['passage'])}, with? How did it go?</li>
+      </ul>
+    </div>"""
+    else:
+        welcome = c.get("welcome") or "Welcome to this study. Come as you are, and ask God to speak to you through his Word."
+        since = f"""    <div class="dbs-since">
+      <p class="dbs-welcome">{E(welcome)}</p>
+    </div>"""
+    return f"""{part_banner("Connect", "Begin by sharing with God, and with one another if you are in a group.", "connect")}
+  <section class="dbs-connect" aria-labelledby="connect">
+    <ol class="dbs-connect-q">
+{items}
+    </ol>
+{since}
+  </section>"""
+
+
+def render_sections(s, sections):
+    out = []
+    for sec in sections:
+        out.append(f'    <h4 class="dbs-sec-heading">{E(sec["heading"])}</h4>')
+        out.append(section_verses(s, sec))
+        out.append(paras(sec["paragraphs"], "    "))
+    return "\n".join(out)
+
+
+def discover_block(s):
+    d = s.get("discover")
+    if not d:
+        raise SystemExit(f"{s['slug']}: missing discover")
+    retell = d["retell"]
+    model = "\n".join(f"        <li>{E(x)}</li>" for x in retell["model"])
+    if not 3 <= len(retell["model"]) <= 5:
+        raise SystemExit(f"{s['slug']}: discover.retell.model must have 3 to 5 sentences")
+    if not (d.get("walkthrough") or {}).get("sections"):
+        raise SystemExit(f"{s['slug']}: missing discover.walkthrough.sections")
+    for part in ("walkthrough", "about_god", "about_people"):
+        for sec in d[part]["sections"]:
+            if not 1 <= len(sec.get("verses") or []) <= 4:
+                raise SystemExit(f"{s['slug']}: section '{sec['heading']}' must quote 1 to 4 verses")
+    passage = scripture_block(s).replace("  <details", "    <details", 1)
+    passage = "\n".join(("  " + line if line.strip() else line) for line in passage.split("\n"))
+    return f"""{part_banner("Discover", "Read, retell, and ask what the passage says about God and about people.", "discover")}
+  <div class="bible-body dbs-discover">
+{step_heading("Read", "Read the passage out loud", "discover-read")}
+    <p class="dbs-prompt">{E(d["read_prompt"])}</p>
+{passage}
+    <h3 class="dbs-sub">{E(s['intro']['heading'])}</h3>
+{paras(s['intro']['paragraphs'])}
+{step_heading("Retell", "Retell it in your own words", "discover-retell")}
+    <p class="dbs-prompt">{E(retell["prompt"])}</p>
+    <div class="dbs-retell">
+      <p class="dbs-retell-label">A brief retelling</p>
+      <ol>
+{model}
       </ol>
     </div>
-    <div class="bible-reflect-part">
-      <h3 id="practices-title">Live it this week</h3>
-      <ul class="bible-practices" aria-labelledby="practices-title">
-{practices}
-      </ul>
-    </div>
-    <div class="bible-memory" aria-labelledby="memory-title">
+    <h3 class="dbs-step" id="discover-walk"><span class="dbs-step-label">Discover</span><span class="dbs-step-q">{E(d["walkthrough"].get("heading") or "Walk through the passage")}</span></h3>
+    <p class="dbs-prompt">{E(d["walkthrough"]["prompt"])}</p>
+{render_sections(s, d["walkthrough"]["sections"])}
+{step_heading("Discover", "What does this passage say about God?", "discover-god")}
+    <p class="dbs-prompt">{E(d["about_god"]["prompt"])}</p>
+{render_sections(s, d["about_god"]["sections"])}
+{step_heading("Discover", "What does this passage say about people?", "discover-people")}
+    <p class="dbs-prompt">{E(d["about_people"]["prompt"])}</p>
+{render_sections(s, d["about_people"]["sections"])}
+  </div>"""
+
+
+def memory_block(s):
+    kv = s["key_verse"]
+    encourage = (s.get("multiply") or {}).get("memory_encouragement") or "Try to memorize this verse this week."
+    return f"""    <div class="bible-memory" aria-labelledby="memory-title">
       <h3 id="memory-title">Memory verse</h3>
       <blockquote class="bible-memory-text">
-{verse_lines(s, refs, "        ")}
+{verse_lines(s, kv["verses"], "        ")}
       </blockquote>
       <p class="bible-memory-ref">{E(kv["ref"])} (KJV)</p>
       <p class="bible-memory-note">{E(encourage)}</p>
+    </div>"""
+
+
+def multiply_block(s, share_html):
+    m = s.get("multiply")
+    if not m:
+        raise SystemExit(f"{s['slug']}: missing multiply")
+    iw = m.get("i_will") or []
+    hq = m.get("heart_questions") or []
+    if len(iw) != 3:
+        raise SystemExit(f"{s['slug']}: multiply.i_will must have 3 statements")
+    if not 4 <= len(hq) <= 5:
+        raise SystemExit(f"{s['slug']}: multiply.heart_questions must have 4 or 5 questions")
+    iws = "\n".join(f"      <li>{E(x)}</li>" for x in iw)
+    hqs = "\n".join(f"        <li>{E(q)}</li>" for q in hq)
+    share_html = "\n".join("    " + line for line in share_html.split("\n"))
+    return f"""{part_banner("Multiply", "Obey what God has shown you, and share it with someone this week.", "multiply")}
+  <section class="dbs-multiply" aria-labelledby="multiply">
+{step_heading("Obey", "What must you do to obey this passage?", "multiply-obey")}
+    <p>{E(m["obey_intro"])}</p>
+    <ul class="dbs-iwill">
+{iws}
+    </ul>
+    <div class="dbs-write">
+      <p class="dbs-write-label">My "I will" statement</p>
+      <p class="dbs-write-line">I will <span class="dbs-blank" aria-hidden="true"></span></p>
     </div>
-    <div class="bible-group">
-      <h3 id="group-title">For small groups</h3>
-      <ol aria-labelledby="group-title">
-{group}
+    <div class="dbs-heart">
+      <h4 id="heart-title">Look at your heart</h4>
+      <p class="dbs-prompt">{E(m["heart_prompt"])}</p>
+      <ol class="bible-heart" aria-labelledby="heart-title">
+{hqs}
       </ol>
     </div>
+{step_heading("Share", "Who can you share this passage with?", "multiply-share")}
+    <p>{E(m["share_prompt"])}</p>
+{share_html}
+{memory_block(s)}
   </section>"""
 
 
@@ -608,11 +776,6 @@ def render_study(s, studies):
                       "logo": {"@type": "ImageObject", "url": BASE + "/apple-touch-icon.png"}},
         "inLanguage": "en",
     }
-    walk = []
-    for sec in s["sections"]:
-        walk.append(f'    <h3>{E(sec["heading"])}</h3>')
-        walk.append(section_verses(s, sec))
-        walk.append(paras(sec["paragraphs"]))
     xrefs = "\n".join(
         f'      <li><span class="bible-xref-ref">{E(x["ref"])}</span> <q>{E(x["text"])}</q></li>'
         for x in s["cross_references"])
@@ -644,28 +807,20 @@ def render_study(s, studies):
   <header class="bible-study-head">
     <p class="bible-label"><span class="beat beat-bible">{label(s)}</span><time datetime="{s['date']}">{long_date(s['date'])}</time><span class="dot" aria-hidden="true">&middot;</span><span>{minutes} min read</span></p>
     <h1>{E(s['title'])}</h1>
+    <p class="bible-format-line">{FORMAT_LINE}</p>
     <p class="bible-deck">{E(s['deck'])}</p>
-{share_row(canon, s['title'], "bible", s['slug'], "top", label="Share this study")}
   </header>
 {cover}{key_verse_block(s)}
-{scripture_block(s)}
-  <div class="bible-body">
-    <h2>{E(s['intro']['heading'])}</h2>
-{paras(s['intro']['paragraphs'])}
-    <h2>Walking through {E(s['passage'])}</h2>
-{chr(10).join(walk)}
-  </div>
+{share_row(canon, s['title'], "bible", s['slug'], "top", label="Share this study")}
+{connect_block(s, studies)}
+{discover_block(s)}
   <section class="bible-xrefs" aria-labelledby="xref-title">
     <h2 id="xref-title">Cross-references</h2>
     <ul>
 {xrefs}
     </ul>
   </section>
-  <div class="bible-body">
-    <h2>{E(s['today']['heading'])}</h2>
-{paras(s['today']['paragraphs'])}
-  </div>
-{reflect_block(s)}
+{multiply_block(s, share_row(canon, s['title'], "bible", s['slug'], "bottom", label="Share this passage"))}
   <section class="bible-prayer" aria-labelledby="prayer-title">
     <h2 id="prayer-title">Closing prayer</h2>
     <p>{E(s['prayer'])}</p>
@@ -677,11 +832,11 @@ def render_study(s, studies):
   </aside>
 {read_ahead_block(s)}
 {print_button(s)}
+{question_box(s['slug'], "bible-study")}
 {share_row(canon, s['title'], "bible", s['slug'], "bottom", label="Share this study")}
   <nav class="bible-study-nav" aria-label="Bible study navigation">
 {chr(10).join(nav_links)}
   </nav>
-{question_box(s['slug'], "bible-study")}
 {signup_box(compact=True, default="bible", uid="bible-study")}
 </article>
 </main>
@@ -785,7 +940,7 @@ def render_index(studies):
 
 
 GUIDE_CSS = """
-@page{size:letter;margin:0.45in}
+@page{size:letter;margin:0.38in}
 *{box-sizing:border-box}
 body{margin:0;background:#F3EFE7;color:#1E2320;font-family:'Plus Jakarta Sans',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.45}
 .guide{max-width:8in;margin:24px auto;background:#fff;padding:0.55in 0.6in;border:1px solid #E3DDD2}
@@ -795,25 +950,30 @@ body{margin:0;background:#F3EFE7;color:#1E2320;font-family:'Plus Jakarta Sans',-
 .g-label{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#1F5143;margin:0}
 h1{font-family:'Newsreader',Georgia,serif;font-weight:600;font-size:25px;line-height:1.15;margin:4px 0 2px;color:#163B30}
 .g-ref{margin:0 0 10px;color:#5E6661;font-size:13.5px}
-h2{font-family:'Plus Jakarta Sans',sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#B8613F;margin:9px 0 4px}
+h2{font-family:'Plus Jakarta Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#B8613F;margin:7px 0 3px}
 .g-key{background:#E7EFEA;border-left:3px solid #1F5143;padding:7px 12px 6px;margin:0 0 8px}
 .g-key p{margin:0;font-family:'Newsreader',Georgia,serif;font-style:italic;font-size:16px;line-height:1.4;color:#163B30}
 .g-key .g-kref{font-family:'Plus Jakarta Sans',sans-serif;font-style:normal;font-size:12px;font-weight:600;color:#1F5143;margin-top:2px}
-.g-passage{columns:2;column-gap:22px;font-family:'Newsreader',Georgia,serif;font-size:11.6px;line-height:1.32;text-align:left}
+.g-passage{columns:2;column-gap:22px;font-family:'Newsreader',Georgia,serif;font-size:9.8px;line-height:1.24;text-align:left}
 .g-passage p{margin:0 0 2px;break-inside:avoid}
 .g-passage .ch{font-family:'Plus Jakarta Sans',sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#1F5143;margin:4px 0 2px}
 sup{font-size:8.5px;font-weight:700;color:#B8613F;padding-right:3px;font-family:'Plus Jakarta Sans',sans-serif;font-style:normal}
 ol,ul{margin:0;padding-left:20px}
-li{margin:0 0 3px}
+li{margin:0 0 2px}
 .g-two{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+.guide{font-size:14px;line-height:1.38}
 .g-practices{list-style:none;padding-left:0}
 .g-practices li{padding-left:16px;position:relative}
 .g-practices li::before{content:"";position:absolute;left:0;top:.42em;width:8px;height:8px;border:1.5px solid #1F5143;border-radius:50%}
-.g-small{font-size:13.5px}
+.g-small{font-size:12.5px}
 .g-prayer{font-family:'Newsreader',Georgia,serif;font-style:italic;font-size:15px;margin:0}
-.g-notes .line{border-bottom:1px solid #CFC8BA;height:21px}
+.g-notes .line{border-bottom:1px solid #CFC8BA;height:18px}
 .g-read{font-size:13px;margin:0}
 .g-foot{margin-top:12px;padding-top:6px;border-top:1px solid #E3DDD2;font-size:11.5px;color:#5E6661;display:flex;justify-content:space-between;gap:10px}
+.g-box{border:1.5px solid #1F5143;border-radius:8px;padding:2px 10px 5px;margin:5px 0}
+.g-box-title{font-family:'Newsreader',Georgia,serif;font-size:17px;letter-spacing:.04em;color:#163B30;text-transform:none;margin:4px 0 2px}
+.g-iwill-line{display:flex;align-items:flex-end;gap:6px;margin:4px 0 0;font-family:'Newsreader',Georgia,serif;font-size:14px}
+.g-iwill-line .line{flex:1;border-bottom:1px solid #CFC8BA;height:18px}
 @media print{
   body{background:#fff;font-size:10.5pt}
   .guide{max-width:none;margin:0;padding:0;border:0}
@@ -829,8 +989,11 @@ li{margin:0 0 3px}
 
 
 def render_guide(s):
-    r = s["reflect"]
+    """Printable guide in the Connect / Discover / Multiply bookmark layout."""
     kv = s["key_verse"]
+    c = s.get("connect") or {}
+    d = s["discover"]
+    m = s["multiply"]
     chapters = {v.get("chapter", 1) for v in s["verses"]}
     multi = len(chapters) > 1
     passage = []
@@ -844,15 +1007,18 @@ def render_guide(s):
         passage.append(f'      <p><sup>{num}</sup>{E(v["text"])}</p>')
     key = "\n".join(
         f'    <p><sup>{vnum(s, ch, n)}</sup>{E(text)}</p>' for ch, n, text in lookup(s, kv["verses"]))
-    heart = "\n".join(f"      <li>{E(q)}</li>" for q in r["heart_questions"])
-    group = "\n".join(f"      <li>{E(q)}</li>" for q in s["group_questions"])
-    practices = "\n".join(f"      <li>{E(q)}</li>" for q in r["practices"])
+    connect = "\n".join(f"      <li>{E(q)}</li>" for q in (c.get("questions") or CONNECT_DEFAULT))
+    retell = "\n".join('      <div class="line"></div>' for _ in range(2))
+    walk = "\n".join(f"      <li>{E(sec['heading'])}</li>" for sec in d["walkthrough"]["sections"])
+    heart = "\n".join(f"      <li>{E(q)}</li>" for q in m["heart_questions"])
+    iwill = "\n".join(f"      <li>{E(x)}</li>" for x in m["i_will"])
+    blanks = "\n".join('      <p class="g-iwill-line">I will <span class="line"></span></p>' for _ in range(2))
     plan = read_ahead_plan(s)
     read = ""
     if plan:
         read = ('  <h2>Read ahead before the next study</h2>\n  <p class="g-read">'
-                + " &middot; ".join(f'{E(d["label"])}: {E(d["ref"])}' for d in plan["days"]) + "</p>\n")
-    notes = "\n".join('    <div class="line"></div>' for _ in range(4))
+                + " &middot; ".join(f'{E(x["label"])}: {E(x["ref"])}' for x in plan["days"]) + "</p>\n")
+    notes = "\n".join('    <div class="line"></div>' for _ in range(2))
     title = f"Study Guide: {s['title']}"
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -860,7 +1026,7 @@ def render_guide(s):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(title)}</title>
-<meta name="description" content="{E('Printable study guide for ' + s['passage'] + ' (KJV), with the key verse, passage, reflection questions, practices, and prayer.')}">
+<meta name="description" content="{E('Printable study guide for ' + s['passage'] + ' (KJV) in the Connect, Discover, Multiply format, with the key verse, passage, questions, I will statements, and prayer.')}">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="{BASE}/bible/{s['slug']}.html">
 <link rel="alternate" type="application/rss+xml" title="Posted Weekly Bible Study" href="https://postedweekly.com/bible/feed.xml">
@@ -879,46 +1045,77 @@ def render_guide(s):
 <main class="guide">
   <p class="g-label">Posted Weekly Bible Study &middot; {E(label(s))} &middot; Study guide</p>
   <h1>{E(s['title'])}</h1>
-  <p class="g-ref">{E(s['passage'])} &middot; King James Version &middot; {long_date(s['date'])}</p>
+  <p class="g-ref">{E(s['passage'])} &middot; King James Version &middot; {long_date(s['date'])} &middot; {FORMAT_LINE}</p>
   <h2>Key verse{"s" if len(kv["verses"]) > 1 else ""}</h2>
   <div class="g-key">
 {key}
     <p class="g-kref">{E(kv["ref"])} (KJV)</p>
   </div>
-  <h2>The passage: {E(s['passage'])} (KJV)</h2>
-  <div class="g-passage">
+  <div class="g-box">
+    <h2 class="g-box-title">Connect</h2>
+    <ol>
+{connect}
+    </ol>
+  </div>
+  <div class="g-box">
+    <h2 class="g-box-title">Discover</h2>
+    <h2>Read the passage out loud ({E(s['passage'])}, KJV)</h2>
+    <div class="g-passage">
 {chr(10).join(passage)}
+    </div>
+    <div class="g-two">
+      <div>
+        <h2>Retell it in your own words</h2>
+        <div class="g-notes">
+{retell}
+        </div>
+      </div>
+      <div>
+        <h2>Walk through the passage</h2>
+        <ol class="g-small">
+{walk}
+        </ol>
+      </div>
+    </div>
+    <div class="g-two">
+      <div>
+        <h2>What does this passage say about God?</h2>
+        <div class="g-notes"><div class="line"></div><div class="line"></div></div>
+      </div>
+      <div>
+        <h2>What does this passage say about people?</h2>
+        <div class="g-notes"><div class="line"></div><div class="line"></div></div>
+      </div>
+    </div>
   </div>
-  <h2>Look at your heart</h2>
-  <ol>
+  <div class="g-box">
+    <h2 class="g-box-title">Multiply</h2>
+    <h2>What must you do to obey this passage? Use "I will" statements</h2>
+    <ul class="g-practices">
+{iwill}
+    </ul>
+{blanks}
+    <h2>Look at your heart</h2>
+    <ol class="g-small">
 {heart}
-  </ol>
-  <div class="g-two">
-    <div>
-      <h2>Live it this week</h2>
-      <ul class="g-practices">
-{practices}
-      </ul>
-    </div>
-    <div>
-      <h2>For small groups</h2>
-      <ol class="g-small">
-{group}
-      </ol>
-    </div>
-  </div>
-  <h2>Memory verse</h2>
-  <div class="g-key">
+    </ol>
+    <div class="g-two">
+      <div>
+        <h2>Who can you share this passage with?</h2>
+        <p class="g-iwill-line"><span class="line"></span></p>
+      </div>
+      <div>
+        <h2>Memory verse</h2>
+        <div class="g-key">
 {key}
-    <p class="g-kref">{E(kv["ref"])} (KJV)</p>
+          <p class="g-kref">{E(kv["ref"])} (KJV)</p>
+        </div>
+      </div>
+    </div>
   </div>
   <h2>Prayer</h2>
   <p class="g-prayer">{E(s['prayer'])}</p>
-{read}  <h2>Notes</h2>
-  <div class="g-notes">
-{notes}
-  </div>
-  <p class="g-foot"><span>postedweekly.com/bible</span><span>Scripture quotations are from the King James Version (public domain).</span></p>
+{read}  <p class="g-foot"><span>postedweekly.com/bible</span><span>Scripture quotations are from the King James Version (public domain).</span></p>
 </main>
 </body>
 </html>

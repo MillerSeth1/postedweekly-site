@@ -108,49 +108,56 @@ def h2(text):
     return f'<h2 style="margin:0 0 8px 0;font-family:{SERIF};font-size:22px;line-height:28px;font-weight:600;color:{GREEN_DARK};">{text}</h2>'
 
 
-def reflect_html(s):
-    r = s["reflect"]
-    li = 'margin:0 0 10px 0;font-family:%s;font-size:15.5px;line-height:24px;color:%s;' % (SANS, INK)
-    heart = "\n".join(f'              <li style="{li}">{E(q)}</li>' for q in r["heart_questions"])
-    practices = "\n".join(f'              <li style="{li}">{E(q)}</li>' for q in r["practices"])
+def dbs_parts(s):
+    c = s.get("connect") or {}
+    d = s["discover"]
+    m = s["multiply"]
+    connect = c.get("questions") or [
+        "What are you thankful for?", "What is a stress or need in your life?",
+        "What is a stress or need in your community?",
+        "How can this group help? If you are studying alone, who could you ask for help or pray with?"]
+    god_secs = d["about_god"]["sections"]
+    ppl_secs = d["about_people"]["sections"]
+    god_excerpt = god_secs[0]["paragraphs"][0] if god_secs else ""
+    ppl_excerpt = ppl_secs[0]["paragraphs"][0] if ppl_secs else ""
+    return connect, god_excerpt, ppl_excerpt, m
+
+
+def dbs_html(s):
+    connect, god_excerpt, ppl_excerpt, m = dbs_parts(s)
+    li = 'margin:0 0 8px 0;font-family:%s;font-size:15.5px;line-height:24px;color:%s;' % (SANS, INK)
+    para = 'margin:0 0 6px 0;font-family:%s;font-size:15.5px;line-height:24px;color:%s;' % (SANS, INK)
+    h3 = 'margin:16px 0 8px 0;font-family:%s;font-size:13px;line-height:18px;letter-spacing:1.2px;text-transform:uppercase;color:%s;font-weight:700;' % (SANS, TERRA)
+    con = "\n".join(f'              <li style="{li}">{E(q)}</li>' for q in connect)
+    iws = "\n".join(f'              <li style="{li}">{E(x)}</li>' for x in m["i_will"])
     ref, vs = key_verse(s)
     mem = "\n            ".join(
         f'<p style="margin:0 0 6px 0;font-family:{SERIF};font-style:italic;font-size:19px;line-height:29px;color:{GREEN_DARK};"><sup style="font-family:{SANS};font-style:normal;font-size:11px;font-weight:700;color:{TERRA};padding-right:5px;">{num}</sup>{E(text)}</p>'
         for num, text in vs)
-    encourage = r.get("memory_encouragement") or "Try to memorize this verse this week."
-    passage, days = read_ahead(s)
-    read = ""
-    if days:
-        items = "\n".join(
-            f'              <li style="{li}"><strong style="color:{GREEN};">{E(lab)}:</strong> <a href="{E(url)}" style="color:{GREEN_DARK};">{E(rf)}</a></li>'
-            for lab, rf, url in days)
-        read = f"""
-            <div style="margin:22px 0 0 0;">
-            {h2("Read ahead before the next study")}
-            <p style="margin:0 0 8px 0;font-family:{SANS};font-size:14px;line-height:21px;color:{MUTED};">Our next study is {E(passage)}. Each reference opens the King James Version.</p>
-            <ul style="margin:0;padding:0 0 0 20px;">
-{items}
-            </ul>
-            </div>"""
     return f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#FFFFFF;border:1px solid {LINE};">
           <tr><td style="padding:20px 22px 18px 22px;">
-            {h2(E(r.get("heading") or "Reflect on Your Life"))}
-            <h3 style="margin:14px 0 8px 0;font-family:{SANS};font-size:13px;line-height:18px;letter-spacing:1.2px;text-transform:uppercase;color:{TERRA};font-weight:700;">Look at your heart</h3>
+            <p style="margin:0 0 4px 0;font-family:{SANS};font-size:13.5px;line-height:20px;color:{MUTED};">Use this study alone or with a group: Connect, Discover, Multiply.</p>
+            {h2("Connect")}
             <ol style="margin:0;padding:0 0 0 22px;">
-{heart}
+{con}
             </ol>
-            <h3 style="margin:16px 0 8px 0;font-family:{SANS};font-size:13px;line-height:18px;letter-spacing:1.2px;text-transform:uppercase;color:{TERRA};font-weight:700;">Live it this week</h3>
+            <div style="margin:18px 0 0 0;">{h2("Discover")}</div>
+            <h3 style="{h3}">What does this passage say about God?</h3>
+            <p style="{para}">{E(god_excerpt)}</p>
+            <h3 style="{h3}">What does this passage say about people?</h3>
+            <p style="{para}">{E(ppl_excerpt)}</p>
+            <div style="margin:18px 0 0 0;">{h2("Multiply")}</div>
+            <h3 style="{h3}">What must you do to obey this passage? Use "I will" statements</h3>
             <ul style="margin:0;padding:0 0 0 22px;">
-{practices}
+{iws}
             </ul>
-            <h3 style="margin:16px 0 8px 0;font-family:{SANS};font-size:13px;line-height:18px;letter-spacing:1.2px;text-transform:uppercase;color:{TERRA};font-weight:700;">Memory verse</h3>
+            <h3 style="{h3}">Who can you share this passage with?</h3>
+            <p style="{para}">{E(m["share_prompt"])}</p>
+            <h3 style="{h3}">Memory verse</h3>
             <div style="background-color:{GREEN_SOFT};border-left:4px solid {GREEN};padding:14px 18px 12px 18px;">
             {mem}
             <p style="margin:6px 0 0 0;font-family:{SANS};font-size:14px;line-height:20px;font-weight:600;color:{GREEN};">{E(ref)} (KJV)</p>
             </div>
-            <p style="margin:8px 0 0 0;font-family:{SANS};font-size:14.5px;line-height:22px;color:{INK};">{E(encourage)}</p>
-            <h3 style="margin:18px 0 8px 0;font-family:{SANS};font-size:13px;line-height:18px;letter-spacing:1.2px;text-transform:uppercase;color:{TERRA};font-weight:700;">Prayer</h3>
-            <p style="margin:0;font-family:{SERIF};font-style:italic;font-size:17.5px;line-height:27px;color:{INK};">{E(s["prayer"])}</p>{read}
           </td></tr>
         </table>"""
 
@@ -203,7 +210,7 @@ def render_html(s):
       <tr><td style="padding:0 32px 28px 32px;">
         <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#FFFFFF;border:1px solid {LINE};">
           <tr><td style="padding:20px 22px 10px 22px;">
-            {reflect_html(s)}
+            {dbs_html(s)}
           </td></tr>
         </table>
       </td></tr>
@@ -234,17 +241,18 @@ def render_text(s):
     out += ["", s["intro"]["heading"].upper(), ""]
     for p in excerpt(s):
         out += [p, ""]
-    r = s["reflect"]
-    out += [f"Read the full study: {url}", "", (r.get("heading") or "Reflect on Your Life").upper(), "", "LOOK AT YOUR HEART", ""]
-    for i, q in enumerate(r["heart_questions"], 1):
+    connect, god_excerpt, ppl_excerpt, m = dbs_parts(s)
+    out += [f"Read the full study: {url}", "", "Use this study alone or with a group: Connect, Discover, Multiply.", "", "CONNECT", ""]
+    for i, q in enumerate(connect, 1):
         out.append(f"{i}. {q}")
-    out += ["", "LIVE IT THIS WEEK", ""]
-    for q in r["practices"]:
-        out.append(f"- {q}")
-    out += ["", "MEMORY VERSE", ""]
+    out += ["", "DISCOVER", "", "What does this passage say about God?", god_excerpt, "", "What does this passage say about people?", ppl_excerpt]
+    out += ["", "MULTIPLY", "", "What must you do to obey this passage? Use \"I will\" statements.", ""]
+    for x in m["i_will"]:
+        out.append(f"- {x}")
+    out += ["", "Who can you share this passage with?", m["share_prompt"], "", "MEMORY VERSE", ""]
     for num, text in vs:
         out.append(f"{num} {text}")
-    out += [f"({ref}, KJV)", r.get("memory_encouragement") or "Try to memorize this verse this week.", "", "PRAYER", "", s["prayer"]]
+    out += [f"({ref}, KJV)"]
     passage, days = read_ahead(s)
     if days:
         out += ["", f"READ AHEAD BEFORE THE NEXT STUDY ({passage})", ""]
