@@ -83,6 +83,8 @@ rule, and each study should be reviewed against it before it is published.
 ## Required structure of each study
 
 The verse-by-verse studies in "Through the Bible" do not use the Connect/Discover/Multiply format. Each study is the teaching itself, in the order below, and keeps its own "For small groups" questions inside "Reflect on Your Life". (Restored Dec 25, 2026 at Seth's request, after the Discovery Bible Study format was tried and set aside for these studies.)
+Discovery Bible Study is a separate weekly topic section at `/bible/discovery/`. It is not part of "Through the Bible". See `bible/discovery/STYLE.md`.
+
 
 1. Title, plus the series label by book and study number (for example "Genesis, Study 2").
 2. A short key-verse callout just under the title: one or two verses, the reference, and the exact KJV text (from the `key_verse` field). Choose the verse or verses that best capture the passage.

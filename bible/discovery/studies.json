@@ -1,0 +1,20 @@
+{
+  "series": "Discovery Bible Study",
+  "cadence": "Weekly, Friday",
+  "separate_from": "Through the Bible",
+  "latest": "birth-of-christ-luke-02-01-20",
+  "studies": [
+    {
+      "slug": "birth-of-christ-luke-02-01-20",
+      "number": 1,
+      "topic": "The Birth of Christ",
+      "passage": "Luke 2:1–20",
+      "title": "The Birth of Christ: Luke 2:1–20 (KJV)",
+      "description": "A Discovery Bible Study on the birth of Christ in Luke 2:1–20 (KJV), with Connect, Discover, and Multiply questions for personal reflection or a group.",
+      "date": "2026-12-25",
+      "file": "bible/discovery/birth-of-christ-luke-02-01-20.html",
+      "guide": "bible/discovery/birth-of-christ-luke-02-01-20-guide.html",
+      "data": "bible/discovery/data/birth-of-christ-luke-02-01-20.json"
+    }
+  ]
+}

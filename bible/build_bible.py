@@ -708,6 +708,39 @@ def card(s, featured=False):
       </article>"""
 
 
+
+def discovery_studies():
+    """Discovery Bible Study entries, if that separate section has been built."""
+    path = os.path.join(HERE, "discovery", "studies.json")
+    if not os.path.exists(path):
+        return []
+    data = json.load(open(path, encoding="utf-8"))
+    return list(data.get("studies", []))
+
+
+def discovery_section():
+    """Separate card on /bible/. Through the Bible stays the main feature above it."""
+    studies = discovery_studies()
+    if not studies:
+        return ""
+    latest = sorted(studies, key=lambda s: (s["date"], int(s["number"])))[-1]
+    return f"""
+  <style>.bible-discovery{{margin-top:18px;padding:22px 24px 8px;border:2px solid #1A6B73;border-radius:14px;background:var(--card)}}.bible-discovery .bible-feed-head h2{{color:#1A6B73}}.bible-discovery .dbs-card-line{{margin:0 0 14px;font-size:17px;line-height:1.55}}</style>
+  <section class="bible-feed bible-discovery" aria-labelledby="discovery-title">
+    <div class="bible-feed-head">
+      <h2 id="discovery-title">Discovery Bible Study</h2>
+    </div>
+    <p class="dbs-card-line">A weekly topic study for personal reflection or a group, using Connect, Discover, Multiply.</p>
+    <article class="bible-card">
+      <p class="bible-label"><span class="beat beat-bible">Discovery Bible Study</span><time datetime="{latest['date']}">{long_date(latest['date'])}</time></p>
+      <h3 class="bible-card-title"><a href="/bible/discovery/{latest['slug']}.html">{E(latest['title'])}</a></h3>
+      <p class="bible-card-passage">{E(latest['passage'])} &middot; King James Version</p>
+      <p class="bible-card-foot"><a class="read-full" href="/bible/discovery/{latest['slug']}.html">Read the study <span aria-hidden="true">&rarr;</span></a> &middot; <a href="/bible/discovery/">See all Discovery Bible Study topics</a></p>
+    </article>
+  </section>
+"""
+
+
 def render_index(studies):
     canon = f"{BASE}/bible/"
     series, standalone = split(studies)
@@ -771,7 +804,7 @@ def render_index(studies):
 {past_html}
     </div>
   </section>
-{standalone_html}{question_box("bible-index", "bible")}
+{standalone_html}{discovery_section()}{question_box("bible-index", "bible")}
 {signup_box(default="bible", uid="bible")}
 </div>
 </main>
@@ -973,10 +1006,24 @@ def build_feed(studies):
             "      <dc:creator>Posted Weekly</dc:creator>",
             "    </item>",
         ]
+    disc = sorted(discovery_studies(), key=lambda s: (s["date"], int(s["number"])), reverse=True)
+    for s in disc:
+        url = f"{BASE}/bible/discovery/{s['slug']}.html"
+        out += [
+            "    <item>",
+            f"      <title>{X(s['title'])}</title>",
+            f"      <link>{X(url)}</link>",
+            f'      <guid isPermaLink="true">{X(url)}</guid>',
+            f"      <pubDate>{rfc822(s['date'], 8)}</pubDate>",
+            f"      <description>{X(s.get('description') or s['title'])}</description>",
+            "      <category>Discovery Bible Study</category>",
+            "      <dc:creator>Posted Weekly</dc:creator>",
+            "    </item>",
+        ]
     out += ["  </channel>", "</rss>", ""]
     with open(FEED_PATH, "w", encoding="utf-8") as f:
         f.write("\n".join(out))
-    print(f"built bible/feed.xml ({len(studies)} items)")
+    print(f"built bible/feed.xml ({len(studies)} studies, {len(disc)} discovery)")
 
 
 def load_all():
