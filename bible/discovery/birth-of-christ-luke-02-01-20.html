@@ -30,6 +30,27 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="/styles.css">
 <style>
+.word-help{margin:0 0 30px;padding:18px 20px 8px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-sm)}
+.word-help h2{font-family:var(--serif);font-weight:600;font-size:26px;margin:0 0 6px;color:var(--green-dark)}
+.wh-note{margin:0 0 12px;font-family:var(--sans);font-size:14px;line-height:1.45;color:var(--muted)}
+.wh-list{list-style:none;margin:0;padding:0}
+.wh-item{padding:10px 0 12px;border-top:1px solid var(--line)}
+.wh-word{margin:0;font-family:var(--serif);font-size:20px;line-height:1.3;color:var(--green-dark)}
+.wh-word a{color:inherit;text-decoration:none}
+.wh-ref{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--terra);margin-left:6px}
+.wh-strongs{margin:3px 0 4px;font-family:var(--sans);font-size:14px;line-height:1.4}
+.wh-num{font-weight:700;color:var(--green)}
+.wh-lemma{font-size:18px;margin:0 4px}
+.wh-translit{font-style:italic;color:var(--muted)}
+.wh-def{margin:0;font-size:16px;line-height:1.5}
+.wh-plain{margin:4px 0 0;font-size:15px;line-height:1.45;color:var(--muted)}
+.wh-plain span{font-family:var(--sans);font-weight:700;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--green)}
+a.wh-link{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--terra)}
+@media (max-width:720px){
+  .word-help{padding:16px 14px 6px}
+  .word-help h2{font-size:23px}
+  .wh-word{font-size:19px}
+}
 .bible-standalone{padding-top:8px}
 .bible-standalone .bible-feed-head h2{font-size:clamp(21px,2.4vw,26px)}
 .bible-standalone .bible-card{padding:18px 20px 16px}
@@ -126,6 +147,7 @@ textarea.bible-ask-input{resize:vertical;min-height:96px}
 }
 </style>
 <style>
+
 .dbs-kicker{font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#1A6B73;margin:0 0 8px}
 .dbs-intro{font-family:var(--serif);font-size:20px;line-height:1.6;margin:0 0 28px;color:#232623}
 .dbs-box{border:2px solid #1A6B73;border-radius:14px;background:var(--card);padding:22px 24px 18px;margin:0 0 22px;box-shadow:var(--shadow-sm)}
@@ -236,27 +258,81 @@ textarea.bible-ask-input{resize:vertical;min-height:96px}
       <p class="dbs-read">Read the passage out loud.</p>
       <div class="dbs-passage">
         <p class="dbs-passage-ref">Luke 2:1–20 (KJV)</p>
-        <p class="bible-verse"><sup class="bible-vn">1</sup>And it came to pass in those days, that there went out a decree from Caesar Augustus, that all the world should be taxed.</p>
+        <p class="bible-verse"><sup class="bible-vn">1</sup>And it came to pass in those days, that there went out a <a class="wh-link" href="#wh-decree">decree</a> from Caesar Augustus, that all the world should be <a class="wh-link" href="#wh-taxed">taxed</a>.</p>
         <p class="bible-verse"><sup class="bible-vn">2</sup>(And this taxing was first made when Cyrenius was governor of Syria.)</p>
-        <p class="bible-verse"><sup class="bible-vn">3</sup>And all went to be taxed, every one into his own city.</p>
+        <p class="bible-verse"><sup class="bible-vn">3</sup>And all went to be <a class="wh-link" href="#wh-taxed">taxed</a>, every one into his own city.</p>
         <p class="bible-verse"><sup class="bible-vn">4</sup>And Joseph also went up from Galilee, out of the city of Nazareth, into Judaea, unto the city of David, which is called Bethlehem; (because he was of the house and lineage of David:)</p>
-        <p class="bible-verse"><sup class="bible-vn">5</sup>To be taxed with Mary his espoused wife, being great with child.</p>
+        <p class="bible-verse"><sup class="bible-vn">5</sup>To be <a class="wh-link" href="#wh-taxed">taxed</a> with Mary his <a class="wh-link" href="#wh-espoused">espoused</a> wife, being great with child.</p>
         <p class="bible-verse"><sup class="bible-vn">6</sup>And so it was, that, while they were there, the days were accomplished that she should be delivered.</p>
-        <p class="bible-verse"><sup class="bible-vn">7</sup>And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger; because there was no room for them in the inn.</p>
+        <p class="bible-verse"><sup class="bible-vn">7</sup>And she brought forth her firstborn son, and wrapped him in <a class="wh-link" href="#wh-swaddling">swaddling clothes</a>, and laid him in a <a class="wh-link" href="#wh-manger">manger</a>; because there was no room for them in the inn.</p>
         <p class="bible-verse"><sup class="bible-vn">8</sup>And there were in the same country shepherds abiding in the field, keeping watch over their flock by night.</p>
         <p class="bible-verse"><sup class="bible-vn">9</sup>And, lo, the angel of the Lord came upon them, and the glory of the Lord shone round about them: and they were sore afraid.</p>
-        <p class="bible-verse"><sup class="bible-vn">10</sup>And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people.</p>
-        <p class="bible-verse"><sup class="bible-vn">11</sup>For unto you is born this day in the city of David a Saviour, which is Christ the Lord.</p>
-        <p class="bible-verse"><sup class="bible-vn">12</sup>And this shall be a sign unto you; Ye shall find the babe wrapped in swaddling clothes, lying in a manger.</p>
+        <p class="bible-verse"><sup class="bible-vn">10</sup>And the angel said unto them, Fear not: for, behold, I bring you good <a class="wh-link" href="#wh-tidings">tidings</a> of great joy, which shall be to all people.</p>
+        <p class="bible-verse"><sup class="bible-vn">11</sup>For unto you is born this day in the city of David a <a class="wh-link" href="#wh-saviour">Saviour</a>, which is Christ the Lord.</p>
+        <p class="bible-verse"><sup class="bible-vn">12</sup>And this shall be a sign unto you; Ye shall find the babe wrapped in <a class="wh-link" href="#wh-swaddling">swaddling clothes</a>, lying in a <a class="wh-link" href="#wh-manger">manger</a>.</p>
         <p class="bible-verse"><sup class="bible-vn">13</sup>And suddenly there was with the angel a multitude of the heavenly host praising God, and saying,</p>
         <p class="bible-verse"><sup class="bible-vn">14</sup>Glory to God in the highest, and on earth peace, good will toward men.</p>
         <p class="bible-verse"><sup class="bible-vn">15</sup>And it came to pass, as the angels were gone away from them into heaven, the shepherds said one to another, Let us now go even unto Bethlehem, and see this thing which is come to pass, which the Lord hath made known unto us.</p>
-        <p class="bible-verse"><sup class="bible-vn">16</sup>And they came with haste, and found Mary, and Joseph, and the babe lying in a manger.</p>
+        <p class="bible-verse"><sup class="bible-vn">16</sup>And they came with haste, and found Mary, and Joseph, and the babe lying in a <a class="wh-link" href="#wh-manger">manger</a>.</p>
         <p class="bible-verse"><sup class="bible-vn">17</sup>And when they had seen it, they made known abroad the saying which was told them concerning this child.</p>
         <p class="bible-verse"><sup class="bible-vn">18</sup>And all they that heard it wondered at those things which were told them by the shepherds.</p>
-        <p class="bible-verse"><sup class="bible-vn">19</sup>But Mary kept all these things, and pondered them in her heart.</p>
+        <p class="bible-verse"><sup class="bible-vn">19</sup>But Mary kept all these things, and <a class="wh-link" href="#wh-pondered">pondered</a> them in her heart.</p>
         <p class="bible-verse"><sup class="bible-vn">20</sup>And the shepherds returned, glorifying and praising God for all the things that they had heard and seen, as it was told unto them.</p>
       </div>
+  <section class="word-help" aria-labelledby="word-help-title">
+    <h2 id="word-help-title">Word help (Strong's Concordance)</h2>
+    <p class="wh-note">Older or important words in this passage, with the Strong's number and Strong's own short definition.</p>
+    <ul class="wh-list">
+      <li class="wh-item" id="wh-decree">
+        <p class="wh-word"><a href="#wh-decree">decree</a> <span class="wh-ref">Luke 2:1</span></p>
+        <p class="wh-strongs"><span class="wh-num">G1378</span> <span class="wh-lemma" lang="el">δόγμα</span> <span class="wh-translit">dógma</span></p>
+        <p class="wh-def">a law (civil, ceremonial or ecclesiastical)</p>
+        <p class="wh-plain"><span>In plain English:</span> An official order.</p>
+      </li>
+      <li class="wh-item" id="wh-taxed">
+        <p class="wh-word"><a href="#wh-taxed">taxed</a> <span class="wh-ref">Luke 2:1</span></p>
+        <p class="wh-strongs"><span class="wh-num">G583</span> <span class="wh-lemma" lang="el">ἀπογράφω</span> <span class="wh-translit">apográphō</span></p>
+        <p class="wh-def">to write off (a copy or list), i.e. enrol</p>
+        <p class="wh-plain"><span>In plain English:</span> Enrolled, as in a census list.</p>
+      </li>
+      <li class="wh-item" id="wh-espoused">
+        <p class="wh-word"><a href="#wh-espoused">espoused</a> <span class="wh-ref">Luke 2:5</span></p>
+        <p class="wh-strongs"><span class="wh-num">G3423</span> <span class="wh-lemma" lang="el">μνηστεύω</span> <span class="wh-translit">mnēsteúō</span></p>
+        <p class="wh-def">to give a souvenir (engagement present), i.e. betroth</p>
+        <p class="wh-plain"><span>In plain English:</span> Betrothed; promised in marriage.</p>
+      </li>
+      <li class="wh-item" id="wh-swaddling">
+        <p class="wh-word"><a href="#wh-swaddling">swaddling clothes</a> <span class="wh-ref">Luke 2:7</span></p>
+        <p class="wh-strongs"><span class="wh-num">G4683</span> <span class="wh-lemma" lang="el">σπαργανόω</span> <span class="wh-translit">sparganóō</span></p>
+        <p class="wh-def">from a derivative of the base of G4682 (σπαράσσω) meaning to strap or wrap with strips); to swathe (an infant after the Oriental custom)</p>
+        <p class="wh-plain"><span>In plain English:</span> Cloth strips used to wrap a newborn.</p>
+      </li>
+      <li class="wh-item" id="wh-manger">
+        <p class="wh-word"><a href="#wh-manger">manger</a> <span class="wh-ref">Luke 2:7</span></p>
+        <p class="wh-strongs"><span class="wh-num">G5336</span> <span class="wh-lemma" lang="el">φάτνη</span> <span class="wh-translit">phátnē</span></p>
+        <p class="wh-def">a crib (for fodder)</p>
+        <p class="wh-plain"><span>In plain English:</span> A feeding trough for animals.</p>
+      </li>
+      <li class="wh-item" id="wh-tidings">
+        <p class="wh-word"><a href="#wh-tidings">tidings</a> <span class="wh-ref">Luke 2:10</span></p>
+        <p class="wh-strongs"><span class="wh-num">G2097</span> <span class="wh-lemma" lang="el">εὐαγγελίζω</span> <span class="wh-translit">euangelízō</span></p>
+        <p class="wh-def">to announce good news (&quot;evangelize&quot;) especially the gospel</p>
+        <p class="wh-plain"><span>In plain English:</span> News. Here, good news.</p>
+      </li>
+      <li class="wh-item" id="wh-saviour">
+        <p class="wh-word"><a href="#wh-saviour">Saviour</a> <span class="wh-ref">Luke 2:11</span></p>
+        <p class="wh-strongs"><span class="wh-num">G4990</span> <span class="wh-lemma" lang="el">σωτήρ</span> <span class="wh-translit">sōtḗr</span></p>
+        <p class="wh-def">a deliverer, i.e. God or Christ</p>
+        <p class="wh-plain"><span>In plain English:</span> A deliverer.</p>
+      </li>
+      <li class="wh-item" id="wh-pondered">
+        <p class="wh-word"><a href="#wh-pondered">pondered</a> <span class="wh-ref">Luke 2:19</span></p>
+        <p class="wh-strongs"><span class="wh-num">G4820</span> <span class="wh-lemma" lang="el">συμβάλλω</span> <span class="wh-translit">symbállō</span></p>
+        <p class="wh-def">to combine, i.e. (in speaking) to converse, consult, dispute, (mentally) to consider, (by implication) to aid, (personally) to join, attack</p>
+        <p class="wh-plain"><span>In plain English:</span> Considered carefully.</p>
+      </li>
+    </ul>
+  </section>
       <ol start="2">
         <li>Retell the passage in your own words.</li>
         <li>What does this passage say about God?</li>

@@ -30,6 +30,27 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="/styles.css">
 <style>
+.word-help{margin:0 0 30px;padding:18px 20px 8px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-sm)}
+.word-help h2{font-family:var(--serif);font-weight:600;font-size:26px;margin:0 0 6px;color:var(--green-dark)}
+.wh-note{margin:0 0 12px;font-family:var(--sans);font-size:14px;line-height:1.45;color:var(--muted)}
+.wh-list{list-style:none;margin:0;padding:0}
+.wh-item{padding:10px 0 12px;border-top:1px solid var(--line)}
+.wh-word{margin:0;font-family:var(--serif);font-size:20px;line-height:1.3;color:var(--green-dark)}
+.wh-word a{color:inherit;text-decoration:none}
+.wh-ref{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--terra);margin-left:6px}
+.wh-strongs{margin:3px 0 4px;font-family:var(--sans);font-size:14px;line-height:1.4}
+.wh-num{font-weight:700;color:var(--green)}
+.wh-lemma{font-size:18px;margin:0 4px}
+.wh-translit{font-style:italic;color:var(--muted)}
+.wh-def{margin:0;font-size:16px;line-height:1.5}
+.wh-plain{margin:4px 0 0;font-size:15px;line-height:1.45;color:var(--muted)}
+.wh-plain span{font-family:var(--sans);font-weight:700;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--green)}
+a.wh-link{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--terra)}
+@media (max-width:720px){
+  .word-help{padding:16px 14px 6px}
+  .word-help h2{font-size:23px}
+  .wh-word{font-size:19px}
+}
 .bible-standalone{padding-top:8px}
 .bible-standalone .bible-feed-head h2{font-size:clamp(21px,2.4vw,26px)}
 .bible-standalone .bible-card{padding:18px 20px 16px}
@@ -195,19 +216,19 @@ textarea.bible-ask-input{resize:vertical;min-height:96px}
   <aside class="bible-key" aria-label="Key verse">
     <p class="bible-key-label">Key verses</p>
     <blockquote class="bible-key-text">
-      <p class="bible-verse"><sup class="bible-vn">1</sup>In the beginning was the Word, and the Word was with God, and the Word was God.</p>
-      <p class="bible-verse"><sup class="bible-vn">14</sup>And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.</p>
+      <p class="bible-verse"><sup class="bible-vn">1</sup>In the beginning was the <a class="wh-link" href="#wh-word">Word</a>, and the <a class="wh-link" href="#wh-word">Word</a> was with God, and the <a class="wh-link" href="#wh-word">Word</a> was God.</p>
+      <p class="bible-verse"><sup class="bible-vn">14</sup>And the <a class="wh-link" href="#wh-word">Word</a> was made flesh, and <a class="wh-link" href="#wh-dwelt">dwelt</a> among us, (and we beheld his <a class="wh-link" href="#wh-glory">glory</a>, the <a class="wh-link" href="#wh-glory">glory</a> as of the only <a class="wh-link" href="#wh-begotten">begotten</a> of the Father,) full of <a class="wh-link" href="#wh-grace">grace</a> and truth.</p>
     </blockquote>
     <p class="bible-key-ref">John 1:1, 14 (KJV)</p>
   </aside>
   <details class="bible-passage bible-passage-full">
     <summary><span>Read the full passage (John 1:1–18, KJV)</span><span class="bible-chevron" aria-hidden="true"></span></summary>
     <div class="bible-passage-text">
-        <p class="bible-verse"><sup class="bible-vn">1</sup>In the beginning was the Word, and the Word was with God, and the Word was God.</p>
+        <p class="bible-verse"><sup class="bible-vn">1</sup>In the beginning was the <a class="wh-link" href="#wh-word">Word</a>, and the <a class="wh-link" href="#wh-word">Word</a> was with God, and the <a class="wh-link" href="#wh-word">Word</a> was God.</p>
         <p class="bible-verse"><sup class="bible-vn">2</sup>The same was in the beginning with God.</p>
         <p class="bible-verse"><sup class="bible-vn">3</sup>All things were made by him; and without him was not any thing made that was made.</p>
         <p class="bible-verse"><sup class="bible-vn">4</sup>In him was life; and the life was the light of men.</p>
-        <p class="bible-verse"><sup class="bible-vn">5</sup>And the light shineth in darkness; and the darkness comprehended it not.</p>
+        <p class="bible-verse"><sup class="bible-vn">5</sup>And the light shineth in darkness; and the darkness <a class="wh-link" href="#wh-comprehended">comprehended</a> it not.</p>
         <p class="bible-verse"><sup class="bible-vn">6</sup>There was a man sent from God, whose name was John.</p>
         <p class="bible-verse"><sup class="bible-vn">7</sup>The same came for a witness, to bear witness of the Light, that all men through him might believe.</p>
         <p class="bible-verse"><sup class="bible-vn">8</sup>He was not that Light, but was sent to bear witness of that Light.</p>
@@ -216,14 +237,62 @@ textarea.bible-ask-input{resize:vertical;min-height:96px}
         <p class="bible-verse"><sup class="bible-vn">11</sup>He came unto his own, and his own received him not.</p>
         <p class="bible-verse"><sup class="bible-vn">12</sup>But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name:</p>
         <p class="bible-verse"><sup class="bible-vn">13</sup>Which were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God.</p>
-        <p class="bible-verse"><sup class="bible-vn">14</sup>And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.</p>
+        <p class="bible-verse"><sup class="bible-vn">14</sup>And the <a class="wh-link" href="#wh-word">Word</a> was made flesh, and <a class="wh-link" href="#wh-dwelt">dwelt</a> among us, (and we beheld his <a class="wh-link" href="#wh-glory">glory</a>, the <a class="wh-link" href="#wh-glory">glory</a> as of the only <a class="wh-link" href="#wh-begotten">begotten</a> of the Father,) full of <a class="wh-link" href="#wh-grace">grace</a> and truth.</p>
         <p class="bible-verse"><sup class="bible-vn">15</sup>John bare witness of him, and cried, saying, This was he of whom I spake, He that cometh after me is preferred before me: for he was before me.</p>
-        <p class="bible-verse"><sup class="bible-vn">16</sup>And of his fulness have all we received, and grace for grace.</p>
-        <p class="bible-verse"><sup class="bible-vn">17</sup>For the law was given by Moses, but grace and truth came by Jesus Christ.</p>
-        <p class="bible-verse"><sup class="bible-vn">18</sup>No man hath seen God at any time; the only begotten Son, which is in the bosom of the Father, he hath declared him.</p>
+        <p class="bible-verse"><sup class="bible-vn">16</sup>And of his fulness have all we received, and <a class="wh-link" href="#wh-grace">grace</a> for <a class="wh-link" href="#wh-grace">grace</a>.</p>
+        <p class="bible-verse"><sup class="bible-vn">17</sup>For the law was given by Moses, but <a class="wh-link" href="#wh-grace">grace</a> and truth came by Jesus Christ.</p>
+        <p class="bible-verse"><sup class="bible-vn">18</sup>No man hath seen God at any time; the only <a class="wh-link" href="#wh-begotten">begotten</a> Son, which is in the bosom of the Father, he hath <a class="wh-link" href="#wh-declared">declared</a> him.</p>
     </div>
     <p class="bible-passage-note">Scripture quotations are from the King James Version, which is in the public domain in the United States.</p>
   </details>
+  <section class="word-help" aria-labelledby="word-help-title">
+    <h2 id="word-help-title">Word help (Strong's Concordance)</h2>
+    <p class="wh-note">Older or important words in this passage, with the Strong's number and Strong's own short definition.</p>
+    <ul class="wh-list">
+      <li class="wh-item" id="wh-word">
+        <p class="wh-word"><a href="#wh-word">Word</a> <span class="wh-ref">John 1:1</span></p>
+        <p class="wh-strongs"><span class="wh-num">G3056</span> <span class="wh-lemma" lang="el">λόγος</span> <span class="wh-translit">lógos</span></p>
+        <p class="wh-def">something said (including the thought); by implication, a topic (subject of discourse), also reasoning (the mental faculty) or motive; by extension, a computation; specially, (with the article in John) the Divine Expression (i.e. Christ)</p>
+        <p class="wh-plain"><span>In plain English:</span> In John, the Word is the Divine Expression, that is, Christ.</p>
+      </li>
+      <li class="wh-item" id="wh-comprehended">
+        <p class="wh-word"><a href="#wh-comprehended">comprehended</a> <span class="wh-ref">John 1:5</span></p>
+        <p class="wh-strongs"><span class="wh-num">G2638</span> <span class="wh-lemma" lang="el">καταλαμβάνω</span> <span class="wh-translit">katalambánō</span></p>
+        <p class="wh-def">to take eagerly, i.e. seize, possess, etc. (literally or figuratively)</p>
+        <p class="wh-plain"><span>In plain English:</span> To seize or take hold of.</p>
+      </li>
+      <li class="wh-item" id="wh-dwelt">
+        <p class="wh-word"><a href="#wh-dwelt">dwelt</a> <span class="wh-ref">John 1:14</span></p>
+        <p class="wh-strongs"><span class="wh-num">G4637</span> <span class="wh-lemma" lang="el">σκηνόω</span> <span class="wh-translit">skēnóō</span></p>
+        <p class="wh-def">to tent or encamp, i.e. (figuratively) to occupy (as a mansion) or (specially), to reside (as God did in the Tabernacle of old, a symbol of protection and communion)</p>
+        <p class="wh-plain"><span>In plain English:</span> Lived, as one who tents or resides among others.</p>
+      </li>
+      <li class="wh-item" id="wh-glory">
+        <p class="wh-word"><a href="#wh-glory">glory</a> <span class="wh-ref">John 1:14</span></p>
+        <p class="wh-strongs"><span class="wh-num">G1391</span> <span class="wh-lemma" lang="el">δόξα</span> <span class="wh-translit">dóxa</span></p>
+        <p class="wh-def">glory (as very apparent), in a wide application (literal or figurative, objective or subjective)</p>
+        <p class="wh-plain"><span>In plain English:</span> Splendor that is plainly seen.</p>
+      </li>
+      <li class="wh-item" id="wh-begotten">
+        <p class="wh-word"><a href="#wh-begotten">begotten</a> <span class="wh-ref">John 1:14</span></p>
+        <p class="wh-strongs"><span class="wh-num">G3439</span> <span class="wh-lemma" lang="el">μονογενής</span> <span class="wh-translit">monogenḗs</span></p>
+        <p class="wh-def">only-born, i.e. sole</p>
+        <p class="wh-plain"><span>In plain English:</span> Only, or sole. The KJV phrase is &quot;only begotten.&quot;</p>
+      </li>
+      <li class="wh-item" id="wh-grace">
+        <p class="wh-word"><a href="#wh-grace">grace</a> <span class="wh-ref">John 1:14</span></p>
+        <p class="wh-strongs"><span class="wh-num">G5485</span> <span class="wh-lemma" lang="el">χάρις</span> <span class="wh-translit">cháris</span></p>
+        <p class="wh-def">graciousness (as gratifying), of manner or act (abstract or concrete; literal, figurative or spiritual; especially the divine influence upon the heart, and its reflection in the life; including gratitude)</p>
+        <p class="wh-plain"><span>In plain English:</span> God&#x27;s gracious favor.</p>
+      </li>
+      <li class="wh-item" id="wh-declared">
+        <p class="wh-word"><a href="#wh-declared">declared</a> <span class="wh-ref">John 1:18</span></p>
+        <p class="wh-strongs"><span class="wh-num">G1834</span> <span class="wh-lemma" lang="el">ἐξηγέομαι</span> <span class="wh-translit">exēgéomai</span></p>
+        <p class="wh-def">to consider out (aloud), i.e. rehearse, unfold</p>
+        <p class="wh-plain"><span>In plain English:</span> Made known; unfolded.</p>
+      </li>
+    </ul>
+  </section>
   <div class="bible-body">
     <h2>Before we begin: who wrote John, and why</h2>
     <p>The first eighteen verses of John&#x27;s Gospel are often called its prologue. Like the overture to a great piece of music, they introduce the themes the rest of the book will develop: the Word, life, light, witness, glory, grace, and truth. Before John tells a single story about Jesus, he tells us who Jesus is.</p>
@@ -233,7 +302,7 @@ textarea.bible-ask-input{resize:vertical;min-height:96px}
     <h3>The Word who was with God and was God (verses 1–2)</h3>
     <blockquote class="bible-sec-verses">
       <p class="bible-sec-ref">John 1:1–2 <span class="bible-translation">(KJV)</span></p>
-      <p class="bible-verse"><sup class="bible-vn">1</sup>In the beginning was the Word, and the Word was with God, and the Word was God.</p>
+      <p class="bible-verse"><sup class="bible-vn">1</sup>In the beginning was the <a class="wh-link" href="#wh-word">Word</a>, and the <a class="wh-link" href="#wh-word">Word</a> was with God, and the <a class="wh-link" href="#wh-word">Word</a> was God.</p>
       <p class="bible-verse"><sup class="bible-vn">2</sup>The same was in the beginning with God.</p>
     </blockquote>
     <p>&quot;In the beginning was the Word, and the Word was with God, and the Word was God.&quot; These opening words echo Genesis 1:1, &quot;In the beginning God created the heaven and the earth.&quot; But notice the difference. Genesis says that in the beginning God created. John says that in the beginning the Word already was. Creation had a starting point; the Word did not. He was already there.</p>
@@ -250,7 +319,7 @@ textarea.bible-ask-input{resize:vertical;min-height:96px}
     <blockquote class="bible-sec-verses">
       <p class="bible-sec-ref">John 1:4–5 <span class="bible-translation">(KJV)</span></p>
       <p class="bible-verse"><sup class="bible-vn">4</sup>In him was life; and the life was the light of men.</p>
-      <p class="bible-verse"><sup class="bible-vn">5</sup>And the light shineth in darkness; and the darkness comprehended it not.</p>
+      <p class="bible-verse"><sup class="bible-vn">5</sup>And the light shineth in darkness; and the darkness <a class="wh-link" href="#wh-comprehended">comprehended</a> it not.</p>
     </blockquote>
     <p>&quot;In him was life; and the life was the light of men.&quot; Throughout John&#x27;s Gospel, &quot;life&quot; points especially to the eternal life that comes through believing in Jesus. That life shines as light for people. Light in Scripture often stands for God&#x27;s truth, guidance, and saving presence: &quot;The LORD is my light and my salvation; whom shall I fear?&quot; (Psalm 27:1).</p>
     <p>&quot;And the light shineth in darkness; and the darkness comprehended it not.&quot; The present tense &quot;shineth&quot; is worth noticing: the light keeps shining. &quot;Comprehended&quot; can mean that the darkness did not understand the light, or that it did not overcome it, and both fit. John&#x27;s Gospel will show both: many do not recognize Jesus, yet the darkness never puts out his light.</p>
@@ -286,7 +355,7 @@ textarea.bible-ask-input{resize:vertical;min-height:96px}
     <h3>The Word was made flesh (verse 14)</h3>
     <blockquote class="bible-sec-verses">
       <p class="bible-sec-ref">John 1:14 <span class="bible-translation">(KJV)</span></p>
-      <p class="bible-verse"><sup class="bible-vn">14</sup>And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.</p>
+      <p class="bible-verse"><sup class="bible-vn">14</sup>And the <a class="wh-link" href="#wh-word">Word</a> was made flesh, and <a class="wh-link" href="#wh-dwelt">dwelt</a> among us, (and we beheld his <a class="wh-link" href="#wh-glory">glory</a>, the <a class="wh-link" href="#wh-glory">glory</a> as of the only <a class="wh-link" href="#wh-begotten">begotten</a> of the Father,) full of <a class="wh-link" href="#wh-grace">grace</a> and truth.</p>
     </blockquote>
     <p>&quot;And the Word was made flesh, and dwelt among us.&quot; This is the heart of the prologue. The eternal Word, who was with God and was God, entered human life fully and truly. &quot;Flesh&quot; here means real humanity.</p>
     <p>The word &quot;dwelt&quot; is worth a closer look. The Greek verb is related to the word for a tent or tabernacle, so it can be heard as &quot;pitched his tent among us.&quot; God told Moses, &quot;And let them make me a sanctuary; that I may dwell among them&quot; (Exodus 25:8), and later &quot;the glory of the LORD filled the tabernacle&quot; (Exodus 40:34). John says that God&#x27;s dwelling with his people has now come in a new and personal way, in the Word made flesh.</p>
@@ -295,8 +364,8 @@ textarea.bible-ask-input{resize:vertical;min-height:96px}
     <blockquote class="bible-sec-verses">
       <p class="bible-sec-ref">John 1:15–17 <span class="bible-translation">(KJV)</span></p>
       <p class="bible-verse"><sup class="bible-vn">15</sup>John bare witness of him, and cried, saying, This was he of whom I spake, He that cometh after me is preferred before me: for he was before me.</p>
-      <p class="bible-verse"><sup class="bible-vn">16</sup>And of his fulness have all we received, and grace for grace.</p>
-      <p class="bible-verse"><sup class="bible-vn">17</sup>For the law was given by Moses, but grace and truth came by Jesus Christ.</p>
+      <p class="bible-verse"><sup class="bible-vn">16</sup>And of his fulness have all we received, and <a class="wh-link" href="#wh-grace">grace</a> for <a class="wh-link" href="#wh-grace">grace</a>.</p>
+      <p class="bible-verse"><sup class="bible-vn">17</sup>For the law was given by Moses, but <a class="wh-link" href="#wh-grace">grace</a> and truth came by Jesus Christ.</p>
     </blockquote>
     <p>Verse 15 returns to John the Baptist: &quot;John bare witness of him, and cried, saying, This was he of whom I spake, He that cometh after me is preferred before me: for he was before me.&quot; John came first in time, but Jesus ranks ahead of him, because Jesus existed before him. The forerunner gladly takes the lower place.</p>
     <p>&quot;And of his fulness have all we received, and grace for grace.&quot; Those who receive Christ draw from his fullness, not their own resources. &quot;Grace for grace&quot; suggests grace upon grace, one gift of grace following another.</p>
@@ -304,7 +373,7 @@ textarea.bible-ask-input{resize:vertical;min-height:96px}
     <h3>The Son who makes the Father known (verse 18)</h3>
     <blockquote class="bible-sec-verses">
       <p class="bible-sec-ref">John 1:18 <span class="bible-translation">(KJV)</span></p>
-      <p class="bible-verse"><sup class="bible-vn">18</sup>No man hath seen God at any time; the only begotten Son, which is in the bosom of the Father, he hath declared him.</p>
+      <p class="bible-verse"><sup class="bible-vn">18</sup>No man hath seen God at any time; the only <a class="wh-link" href="#wh-begotten">begotten</a> Son, which is in the bosom of the Father, he hath <a class="wh-link" href="#wh-declared">declared</a> him.</p>
     </blockquote>
     <p>&quot;No man hath seen God at any time.&quot; God told Moses, &quot;Thou canst not see my face: for there shall no man see me, and live&quot; (Exodus 33:20). God is not unreal because he is unseen; he is holy, and no one has seen him in his full glory.</p>
     <p>&quot;The only begotten Son, which is in the bosom of the Father, he hath declared him.&quot; The Son is in the closest fellowship with the Father. &quot;Declared&quot; means to make known or explain. When Philip asked to see the Father, Jesus answered, &quot;he that hath seen me hath seen the Father&quot; (John 14:9).</p>
@@ -351,8 +420,8 @@ textarea.bible-ask-input{resize:vertical;min-height:96px}
     <div class="bible-memory" aria-labelledby="memory-title">
       <h3 id="memory-title">Memory verse</h3>
       <blockquote class="bible-memory-text">
-        <p class="bible-verse"><sup class="bible-vn">1</sup>In the beginning was the Word, and the Word was with God, and the Word was God.</p>
-        <p class="bible-verse"><sup class="bible-vn">14</sup>And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.</p>
+        <p class="bible-verse"><sup class="bible-vn">1</sup>In the beginning was the <a class="wh-link" href="#wh-word">Word</a>, and the <a class="wh-link" href="#wh-word">Word</a> was with God, and the <a class="wh-link" href="#wh-word">Word</a> was God.</p>
+        <p class="bible-verse"><sup class="bible-vn">14</sup>And the <a class="wh-link" href="#wh-word">Word</a> was made flesh, and <a class="wh-link" href="#wh-dwelt">dwelt</a> among us, (and we beheld his <a class="wh-link" href="#wh-glory">glory</a>, the <a class="wh-link" href="#wh-glory">glory</a> as of the only <a class="wh-link" href="#wh-begotten">begotten</a> of the Father,) full of <a class="wh-link" href="#wh-grace">grace</a> and truth.</p>
       </blockquote>
       <p class="bible-memory-ref">John 1:1, 14 (KJV)</p>
       <p class="bible-memory-note">Try to memorize these verses this week. Say them aloud each morning, and let them remind you who Jesus is and how near he has come.</p>

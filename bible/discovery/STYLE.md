@@ -136,3 +136,10 @@ Then confirm these return 200:
 - `https://postedweekly.com/bible/discovery/<slug>.html`
 - `https://postedweekly.com/bible/discovery/<slug>-guide.html`
 - `https://postedweekly.com/bible/`
+
+## Word help (Strong's Concordance)
+
+Every Discovery Bible Study includes a "Word help (Strong's Concordance)" box with 5–10 words from the passage. Put it right after the full passage in Discover, before "Retell the passage in your own words." Link those words in the passage to their entries.
+
+The rules, sources, licenses, and lookup commands are the same as in `bible/STYLE.md`, under "Word help (Strong's Concordance)". Add `word_help` to `bible/discovery/data/<slug>.json`. The printable guide includes a short Word help list and should stay on one page. The email includes 3–5 words.
+

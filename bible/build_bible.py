@@ -32,6 +32,7 @@ INDEX_PATH = os.path.join(HERE, "studies.json")
 sys.path.insert(0, os.path.join(SITE, "news"))
 sys.path.insert(0, SITE)
 from share import share_row, share_script  # noqa: E402
+import word_help  # noqa: E402
 from build_news import signup_box, SIGNUP_SCRIPT, SIGNUP_ENDPOINT  # noqa: E402
 
 GA = ('<script async src="https://www.googletagmanager.com/gtag/js?id=G-X2KCDVCK8C"></script>'
@@ -59,6 +60,27 @@ SERIES_BLURB = ("An in-depth Bible study from Posted Weekly, published twice a w
                 "through it section by section, with cross-references, personal reflection questions, and a closing prayer.")
 
 PAGE_CSS = """<style>
+.word-help{margin:0 0 30px;padding:18px 20px 8px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-sm)}
+.word-help h2{font-family:var(--serif);font-weight:600;font-size:26px;margin:0 0 6px;color:var(--green-dark)}
+.wh-note{margin:0 0 12px;font-family:var(--sans);font-size:14px;line-height:1.45;color:var(--muted)}
+.wh-list{list-style:none;margin:0;padding:0}
+.wh-item{padding:10px 0 12px;border-top:1px solid var(--line)}
+.wh-word{margin:0;font-family:var(--serif);font-size:20px;line-height:1.3;color:var(--green-dark)}
+.wh-word a{color:inherit;text-decoration:none}
+.wh-ref{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--terra);margin-left:6px}
+.wh-strongs{margin:3px 0 4px;font-family:var(--sans);font-size:14px;line-height:1.4}
+.wh-num{font-weight:700;color:var(--green)}
+.wh-lemma{font-size:18px;margin:0 4px}
+.wh-translit{font-style:italic;color:var(--muted)}
+.wh-def{margin:0;font-size:16px;line-height:1.5}
+.wh-plain{margin:4px 0 0;font-size:15px;line-height:1.45;color:var(--muted)}
+.wh-plain span{font-family:var(--sans);font-weight:700;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--green)}
+a.wh-link{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--terra)}
+@media (max-width:720px){
+  .word-help{padding:16px 14px 6px}
+  .word-help h2{font-size:23px}
+  .wh-word{font-size:19px}
+}
 .bible-standalone{padding-top:8px}
 .bible-standalone .bible-feed-head h2{font-size:clamp(21px,2.4vw,26px)}
 .bible-standalone .bible-card{padding:18px 20px 16px}
@@ -258,10 +280,19 @@ def lookup(s, refs):
     return out
 
 
+def verse_ref(s, ch, n):
+    book = s.get("book")
+    if not book:
+        book = "John" if s["slug"].startswith("john") else s["passage"].split()[0]
+    return f"{book} {ch}:{n}"
+
+
 def verse_lines(s, refs, indent="      "):
-    return "\n".join(
-        f'{indent}<p class="bible-verse"><sup class="bible-vn">{vnum(s, ch, n)}</sup>{E(text)}</p>'
-        for ch, n, text in lookup(s, refs))
+    lines = []
+    for ch, n, text in lookup(s, refs):
+        body = word_help.link_verse_text(text, verse_ref(s, ch, n), s) if s.get("word_help") else E(text)
+        lines.append(f'{indent}<p class="bible-verse"><sup class="bible-vn">{vnum(s, ch, n)}</sup>{body}</p>')
+    return "\n".join(lines)
 
 
 def key_verse_block(s):
@@ -291,7 +322,9 @@ def scripture_block(s):
             out.append(f'        <p class="bible-chapter">Chapter {ch}</p>')
             current = ch
         num = f'{ch}:{int(v["n"])}' if multi else f'{int(v["n"])}'
-        out.append(f'        <p class="bible-verse"><sup class="bible-vn">{num}</sup>{E(v["text"])}</p>')
+        ref = verse_ref(s, ch, int(v["n"]))
+        body = word_help.link_verse_text(v["text"], ref, s) if s.get("word_help") else E(v["text"])
+        out.append(f'        <p class="bible-verse"><sup class="bible-vn">{num}</sup>{body}</p>')
     lines = "\n".join(out)
     return f"""  <details class="bible-passage bible-passage-full">
     <summary><span>Read the full passage ({E(s['passage'])}, KJV)</span><span class="bible-chevron" aria-hidden="true"></span></summary>
@@ -649,6 +682,7 @@ def render_study(s, studies):
   </header>
 {cover}{key_verse_block(s)}
 {scripture_block(s)}
+{word_help.box_html(s)}
   <div class="bible-body">
     <h2>{E(s['intro']['heading'])}</h2>
 {paras(s['intro']['paragraphs'])}
@@ -818,7 +852,7 @@ def render_index(studies):
 
 
 GUIDE_CSS = """
-@page{size:letter;margin:0.45in}
+@page{size:letter;margin:0.32in}
 *{box-sizing:border-box}
 body{margin:0;background:#F3EFE7;color:#1E2320;font-family:'Plus Jakarta Sans',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.45}
 .guide{max-width:8in;margin:24px auto;background:#fff;padding:0.55in 0.6in;border:1px solid #E3DDD2}
@@ -844,9 +878,11 @@ li{margin:0 0 3px}
 .g-practices li::before{content:"";position:absolute;left:0;top:.42em;width:8px;height:8px;border:1.5px solid #1F5143;border-radius:50%}
 .g-small{font-size:13.5px}
 .g-prayer{font-family:'Newsreader',Georgia,serif;font-style:italic;font-size:15px;margin:0}
-.g-notes .line{border-bottom:1px solid #CFC8BA;height:21px}
+.g-notes .line{border-bottom:1px solid #CFC8BA;height:12px}
 .g-read{font-size:13px;margin:0}
-.g-foot{margin-top:12px;padding-top:6px;border-top:1px solid #E3DDD2;font-size:11.5px;color:#5E6661;display:flex;justify-content:space-between;gap:10px}
+.wh-guide{margin:0;padding-left:16px;font-size:10px;line-height:1.25;columns:2;column-gap:18px}
+.wh-guide li{margin:0 0 2px;break-inside:avoid}
+.g-foot{margin-top:2px;padding-top:2px;border-top:1px solid #E3DDD2;font-size:11.5px;color:#5E6661;display:flex;justify-content:space-between;gap:10px}
 @media print{
   body{background:#fff;font-size:10.5pt}
   .guide{max-width:none;margin:0;padding:0;border:0}
@@ -859,6 +895,13 @@ li{margin:0 0 3px}
   .g-two{grid-template-columns:1fr}
 }
 """
+
+
+def word_help_guide(s):
+    block = word_help.guide_html(s, plain=False)
+    if not block:
+        return ""
+    return "  <h2>Word help (Strong's Concordance)</h2>" + chr(10) + "  " + block + chr(10)
 
 
 def render_guide(s):
@@ -885,7 +928,7 @@ def render_guide(s):
     if plan:
         read = ('  <h2>Read ahead before the next study</h2>\n  <p class="g-read">'
                 + " &middot; ".join(f'{E(d["label"])}: {E(d["ref"])}' for d in plan["days"]) + "</p>\n")
-    notes = "\n".join('    <div class="line"></div>' for _ in range(4))
+    notes = "\n".join('    <div class="line"></div>' for _ in range(3))
     title = f"Study Guide: {s['title']}"
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -922,6 +965,7 @@ def render_guide(s):
   <div class="g-passage">
 {chr(10).join(passage)}
   </div>
+{word_help_guide(s)}
   <h2>Look at your heart</h2>
   <ol>
 {heart}

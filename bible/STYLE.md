@@ -504,3 +504,40 @@ twice-weekly routine needs no extra step: just build the study as usual.
 - Each click sends a GA4 event: `gtag('event','share',{method:'facebook'|'x'|'sms'|'email'|'copy'|'native', content_type:'bible', item_id:<study slug>})`.
 - Share previews: study pages use `og:type=article`, `og:site_name` "Posted Weekly", and the default share
   image `https://postedweekly.com/assets/share-default.png` (1200x630), with `twitter:card` `summary_large_image`.
+
+## Word help (Strong's Concordance) (added Dec 25, 2026)
+
+Every study includes a "Word help (Strong's Concordance)" box with 5–10 words from the passage. Pick old or unclear KJV words and key theological words. Put the box right after the key verse and the collapsed full passage, before the intro and the walk-through.
+
+Each entry shows:
+- the KJV word as it appears, with its verse reference
+- the Strong's number (H#### or G####), the original word, and its transliteration
+- Strong's own short definition, quoted from the saved dictionary and not rewritten
+- an optional one-line note labeled "In plain English", written by us and kept separate from Strong's text
+
+Wherever a section's inline verses contain one of the box's words, that word links to its entry in the box. The printable guide includes the same Word help list. The email includes a short version of 3–5 words.
+
+Store the entries in the study JSON as `word_help`. The builder looks up the original word, transliteration, and definition, and checks the Strong's number against the tagged KJV for that exact verse and word. If the tagging is missing or ambiguous, the build stops. Leave that word out rather than guess.
+
+Example entry:
+
+```json
+{"id": "firmament", "word": "firmament", "ref": "Genesis 1:6", "strongs": "H7549", "plain": "The expanse God made on the second day and called Heaven."}
+```
+
+If the displayed KJV phrase is not the tagged token, set `tagged_word` to the tagged token and `match` to the phrase to link. Example: "without form" is tagged on "form"; "swaddling clothes" is tagged on "clothes".
+
+### Sources and licenses
+
+- **Strong's definitions.** James Strong, *Exhaustive Concordance* dictionaries (Hebrew 1894, Greek 1890), public domain. Machine-readable source: Open Scriptures Strong's dictionaries, https://github.com/openscriptures/strongs. The JSON files carry this notice: "Copyright 2009/2010, Open Scriptures. CC-BY-SA." The underlying Strong's definitions are public domain. We quote `strongs_def` only. We do not use copyrighted lexicons such as BDAG or HALOT, and we do not paraphrase modern dictionaries. Saved as `bible/data/strongs/strongs-hebrew.json` and `bible/data/strongs/strongs-greek.json`.
+- **KJV words tagged with Strong's numbers.** CrossWire Bible Society / eBible.org KJV (1769) with Strong's numbers, module `engKJV2006eb`, distributed in the Debian package `sword-text-kjv`. The module states: "This work is not copyrighted. It is in the Public Domain." The module notes that the KJV is public domain outside the United Kingdom, where a royal printing patent still applies. Saved as OSIS text in `bible/data/strongs/tagged/Genesis.osis.txt`, `John.osis.txt`, and `Luke.osis.txt`. Add another book's tagged text there before writing Word help for that book.
+
+### Lookup commands
+
+```bash
+python3 bible/strongs_lookup.py --number H7549
+python3 bible/strongs_lookup.py Genesis 1:6 firmament
+python3 bible/strongs_lookup.py Luke 2:7 clothes
+python3 bible/strongs_lookup.py John 1:1 Word
+```
+

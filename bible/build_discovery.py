@@ -37,6 +37,7 @@ E = html.escape
 sys.path.insert(0, HERE)
 sys.path.insert(0, SITE)
 import build_bible as bb  # noqa: E402
+import word_help  # noqa: E402
 from share import share_row, share_script  # noqa: E402
 from build_news import signup_box, SIGNUP_SCRIPT  # noqa: E402
 
@@ -62,6 +63,7 @@ MULTIPLY = [
 ]
 
 DISC_CSS = """<style>
+
 .dbs-kicker{font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#1A6B73;margin:0 0 8px}
 .dbs-intro{font-family:var(--serif);font-size:20px;line-height:1.6;margin:0 0 28px;color:#232623}
 .dbs-box{border:2px solid #1A6B73;border-radius:14px;background:var(--card);padding:22px 24px 18px;margin:0 0 22px;box-shadow:var(--shadow-sm)}
@@ -104,9 +106,13 @@ def load_studies():
 
 def passage_html(s):
     lines = []
+    book = s["passage"].split()[0]
+    chapter = s["passage"].split()[1].split(":")[0].split("–")[0]
     for v in s["verses"]:
-        lines.append(f'        <p class="bible-verse"><sup class="bible-vn">{int(v["verse"])}</sup>{E(v["text"])}</p>')
-    return "\n".join(lines)
+        ref = f"{book} {chapter}:{int(v['verse'])}"
+        body = word_help.link_verse_text(v["text"], ref, s) if s.get("word_help") else E(v["text"])
+        lines.append(f'        <p class="bible-verse"><sup class="bible-vn">{int(v["verse"])}</sup>{body}</p>')
+    return chr(10).join(lines)
 
 
 def li(items):
@@ -184,6 +190,7 @@ def render_study(s, studies):
         <p class="dbs-passage-ref">{E(s['passage'])} (KJV)</p>
 {passage_html(s)}
       </div>
+{word_help.box_html(s)}
       <ol start="2">
 {li(DISCOVER_AFTER)}
       </ol>
@@ -234,15 +241,17 @@ body{margin:0;background:#F3EFE7;color:#1E2320;font-family:'Plus Jakarta Sans',-
 h1{font-family:'Newsreader',Georgia,serif;font-weight:600;font-size:24px;line-height:1.15;margin:3px 0 2px;color:#163B30}
 .g-ref{margin:0 0 10px;color:#5E6661;font-size:13px}
 .boxes{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
-.box{border:2px solid #1A6B73;border-radius:10px;padding:12px 12px 10px;min-height:8.1in}
+.box{border:2px solid #1A6B73;border-radius:10px;padding:12px 12px 10px;min-height:6.15in}
 .box h2{margin:0 0 8px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#1A6B73}
 .prompt{margin:0 0 2px;font-weight:600;font-size:12px;line-height:1.3}
 .lines{margin:0 0 8px}
-.line{border-bottom:1px solid #C9C2B4;height:22px}
+.line{border-bottom:1px solid #C9C2B4;height:18px}
 .later{margin:6px 0 4px;font-size:11px;font-weight:700;color:#1F5143}
 .passage{font-family:'Newsreader',Georgia,serif;font-size:10.4px;line-height:1.28;margin:0 0 8px}
 .passage p{margin:0 0 2px}
 .passage sup{font-family:'Plus Jakarta Sans',sans-serif;font-size:8px;font-weight:700;color:#1A6B73;padding-right:2px}
+.wh-guide{margin:0 0 8px;padding-left:18px;font-size:11px;line-height:1.3}
+.wh-guide li{margin:0 0 2px}
 .foot{margin:8px 0 0;font-size:11px;color:#5E6661;display:flex;justify-content:space-between}
 @media print{
   body{background:#fff}
@@ -297,6 +306,8 @@ def render_guide(s):
   <p class="g-kicker">Discovery Bible Study &middot; Connect · Discover · Multiply</p>
   <h1>{E(s['title'])}</h1>
   <p class="g-ref">{E(s['passage'])} &middot; King James Version &middot; {bb.long_date(s['date'])}</p>
+  <p class="g-kicker">Word help (Strong's Concordance)</p>
+  {word_help.guide_html(s, limit=5)}
   <div class="boxes">
     <section class="box">
       <h2>Connect</h2>

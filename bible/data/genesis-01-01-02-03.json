@@ -447,5 +447,67 @@
         "ref": "Genesis 2:18–25"
       }
     ]
-  }
+  },
+  "word_help": [
+    {
+      "id": "beginning",
+      "word": "beginning",
+      "ref": "Genesis 1:1",
+      "strongs": "H7225",
+      "plain": "The start. In this verse it is the start of the heaven and the earth."
+    },
+    {
+      "id": "created",
+      "word": "created",
+      "ref": "Genesis 1:1",
+      "strongs": "H1254",
+      "plain": "Made. Here it is God's act of creating."
+    },
+    {
+      "id": "form",
+      "word": "without form",
+      "ref": "Genesis 1:2",
+      "strongs": "H8414",
+      "match": [
+        "without form"
+      ],
+      "plain": "In the phrase \"without form,\" this word describes a desolation.",
+      "tagged_word": "form"
+    },
+    {
+      "id": "void",
+      "word": "void",
+      "ref": "Genesis 1:2",
+      "strongs": "H922",
+      "plain": "Empty."
+    },
+    {
+      "id": "firmament",
+      "word": "firmament",
+      "ref": "Genesis 1:6",
+      "strongs": "H7549",
+      "plain": "The expanse God made on the second day and called Heaven."
+    },
+    {
+      "id": "dominion",
+      "word": "dominion",
+      "ref": "Genesis 1:26",
+      "strongs": "H7287",
+      "plain": "Rule."
+    },
+    {
+      "id": "replenish",
+      "word": "replenish",
+      "ref": "Genesis 1:28",
+      "strongs": "H4390",
+      "plain": "Fill."
+    },
+    {
+      "id": "sanctified",
+      "word": "sanctified",
+      "ref": "Genesis 2:3",
+      "strongs": "H6942",
+      "plain": "Set apart as holy."
+    }
+  ]
 }

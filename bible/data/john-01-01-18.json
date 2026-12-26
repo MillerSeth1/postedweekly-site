@@ -375,5 +375,59 @@
         "ref": "John 1:29–34"
       }
     ]
-  }
+  },
+  "word_help": [
+    {
+      "id": "word",
+      "word": "Word",
+      "ref": "John 1:1",
+      "strongs": "G3056",
+      "plain": "In John, the Word is the Divine Expression, that is, Christ."
+    },
+    {
+      "id": "comprehended",
+      "word": "comprehended",
+      "ref": "John 1:5",
+      "strongs": "G2638",
+      "plain": "To seize or take hold of."
+    },
+    {
+      "id": "dwelt",
+      "word": "dwelt",
+      "ref": "John 1:14",
+      "strongs": "G4637",
+      "plain": "Lived, as one who tents or resides among others."
+    },
+    {
+      "id": "glory",
+      "word": "glory",
+      "ref": "John 1:14",
+      "strongs": "G1391",
+      "plain": "Splendor that is plainly seen."
+    },
+    {
+      "id": "begotten",
+      "word": "begotten",
+      "ref": "John 1:14",
+      "strongs": "G3439",
+      "match": [
+        "begotten"
+      ],
+      "plain": "Only, or sole. The KJV phrase is \"only begotten.\""
+    },
+    {
+      "id": "grace",
+      "word": "grace",
+      "ref": "John 1:14",
+      "strongs": "G5485",
+      "plain": "God's gracious favor."
+    },
+    {
+      "id": "declared",
+      "word": "declared",
+      "ref": "John 1:18",
+      "strongs": "G1834",
+      "plain": "Made known; unfolded."
+    }
+  ]
 }

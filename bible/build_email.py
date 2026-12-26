@@ -15,6 +15,9 @@ import json
 import datetime
 import os
 import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import word_help
 from urllib.parse import quote
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -193,6 +196,9 @@ def render_html(s):
           </td></tr>
         </table>
       </td></tr>
+      <tr><td style="padding:22px 32px 0 32px;">
+        {word_help.email_html(s, 4)}
+      </td></tr>
       <tr><td style="padding:26px 32px 0 32px;">
         <h2 style="margin:0 0 12px 0;font-family:{SERIF};font-size:23px;line-height:29px;font-weight:600;color:{GREEN_DARK};">{E(s['intro']['heading'])}</h2>
 {intro}
@@ -231,6 +237,7 @@ def render_text(s):
     for num, text in vs:
         out.append(f"{num} {text}")
     out += [f"({ref}, KJV)"]
+    out += [""] + word_help.email_text(s, 4)
     out += ["", s["intro"]["heading"].upper(), ""]
     for p in excerpt(s):
         out += [p, ""]

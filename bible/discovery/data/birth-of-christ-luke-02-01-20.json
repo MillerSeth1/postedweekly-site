@@ -91,5 +91,67 @@
     }
   ],
   "leader_note": "Luke places the birth of Jesus in the days of a Roman census, when Joseph and Mary traveled from Nazareth to Bethlehem, the city of David. The first to hear the news were shepherds in the fields, and the angel said the good tidings were for all people. Read the passage aloud, then let the group retell it and answer from the text itself. Resist the urge to explain the passage or to supply the answers. If the conversation slows, invite everyone to look again at a verse they have already read.",
-  "prayer": "Father, thank you that you sent your Son into the world, born in Bethlehem, a Saviour, which is Christ the Lord. Help me to receive the good tidings of great joy, and to ponder them in my heart as Mary did. Give me a willing heart to obey what this passage shows me, and lead me to someone I can share it with this week. In Jesus' name I pray. Amen."
+  "prayer": "Father, thank you that you sent your Son into the world, born in Bethlehem, a Saviour, which is Christ the Lord. Help me to receive the good tidings of great joy, and to ponder them in my heart as Mary did. Give me a willing heart to obey what this passage shows me, and lead me to someone I can share it with this week. In Jesus' name I pray. Amen.",
+  "word_help": [
+    {
+      "id": "decree",
+      "word": "decree",
+      "ref": "Luke 2:1",
+      "strongs": "G1378",
+      "plain": "An official order."
+    },
+    {
+      "id": "taxed",
+      "word": "taxed",
+      "ref": "Luke 2:1",
+      "strongs": "G583",
+      "plain": "Enrolled, as in a census list."
+    },
+    {
+      "id": "espoused",
+      "word": "espoused",
+      "ref": "Luke 2:5",
+      "strongs": "G3423",
+      "plain": "Betrothed; promised in marriage."
+    },
+    {
+      "id": "swaddling",
+      "word": "swaddling clothes",
+      "ref": "Luke 2:7",
+      "strongs": "G4683",
+      "tagged_word": "clothes",
+      "match": [
+        "swaddling clothes"
+      ],
+      "plain": "Cloth strips used to wrap a newborn."
+    },
+    {
+      "id": "manger",
+      "word": "manger",
+      "ref": "Luke 2:7",
+      "strongs": "G5336",
+      "plain": "A feeding trough for animals."
+    },
+    {
+      "id": "tidings",
+      "word": "tidings",
+      "ref": "Luke 2:10",
+      "strongs": "G2097",
+      "plain": "News. Here, good news."
+    },
+    {
+      "id": "saviour",
+      "word": "Saviour",
+      "ref": "Luke 2:11",
+      "strongs": "G4990",
+      "plain": "A deliverer."
+    },
+    {
+      "id": "pondered",
+      "word": "pondered",
+      "ref": "Luke 2:19",
+      "strongs": "G4820",
+      "plain": "Considered carefully."
+    }
+  ]
 }

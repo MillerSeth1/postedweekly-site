@@ -15,6 +15,9 @@ import json
 import os
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import word_help
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "discovery", "data")
 DEFAULT_OUT = "/workspace/sgl-legado/blog-service/bible-email/discovery"
@@ -127,6 +130,7 @@ def render_html(s):
         <p style="margin:0 0 18px 0;font-family:{SERIF};font-size:18px;line-height:28px;color:{INK};">{E(s['intro'])}</p>
       </td></tr>
       <tr><td style="padding:0 32px 8px 32px;">
+        {word_help.email_html(s, 4)}
         {connect}
         {discover}
         {multiply}
@@ -153,7 +157,7 @@ def render_html(s):
 
 def render_text(s):
     url = f"{BASE}/bible/discovery/{s['slug']}.html"
-    out = ["POSTED WEEKLY - DISCOVERY BIBLE STUDY", "", s["title"], "", s["intro"], "", "CONNECT", ""]
+    out = ["POSTED WEEKLY - DISCOVERY BIBLE STUDY", "", s["title"], "", s["intro"], ""] + word_help.email_text(s, 4) + ["CONNECT", ""]
     for i, q in enumerate(CONNECT, 1):
         out.append(f"{i}. {q}")
     if int(s["number"]) > 1:
