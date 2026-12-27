@@ -647,3 +647,281 @@ article.post > .share-row-top{margin:-6px 0 26px}
   .signup-bar-btn{padding:9px 16px;width:auto}
   .signup-bar-lists{margin-top:3px;gap:2px 16px}
 }
+
+/* ==========================================================================
+   Design polish (Dec 27, 2026): calm, classic editorial look across the site,
+   plus the new homepage. Everything above is unchanged; these rules refine it.
+   ========================================================================== */
+:root{
+  --paper:#F8F5EF;
+  --paper-2:#F0EBE1;
+  --card:#FFFDF9;
+  --ink:#1B1C1A;
+  --muted:#5A5C58;
+  --line:#E4DDD0;
+  --line-strong:#CFC6B5;
+  --rule:#1B1C1A;
+  --green:#1E4D40;
+  --green-dark:#143A30;
+  --green-soft:#E6EEE9;
+  --terra:#A4502F;
+  --terra-soft:#F5E6DD;
+  --radius:10px;
+  --shadow-sm:0 1px 1px rgba(27,28,26,.03);
+  --shadow-md:0 10px 28px -18px rgba(27,28,26,.30);
+}
+body{background:var(--paper)}
+
+/* ---------- Header: one compact row on every screen ---------- */
+header.top{background:rgba(248,245,239,.94);border-bottom:1px solid var(--line)}
+header.top .wrap{min-height:64px;padding-top:8px;padding-bottom:8px;gap:16px}
+.logo{font-size:25px;font-weight:600;letter-spacing:-.012em;color:var(--ink);gap:9px}
+.logo::before{width:9px;height:9px;box-shadow:0 0 0 3px var(--terra-soft)}
+.logo:hover{color:var(--green)}
+.logo[aria-current="page"]{color:var(--ink)}
+nav[aria-label="Primary"]{gap:4px 28px}
+nav[aria-label="Primary"] a{font-size:14px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:#3A3C39;padding:10px 0}
+nav[aria-label="Primary"] a:hover{color:var(--green)}
+nav[aria-label="Primary"] a[aria-current="page"]{color:var(--ink)}
+nav[aria-label="Primary"] a[aria-current="page"]::after{bottom:5px;height:2px;background:var(--terra)}
+@media (max-width:720px){
+  header.top .wrap{flex-wrap:nowrap;min-height:58px;gap:12px;padding-top:6px;padding-bottom:6px}
+  nav[aria-label="Primary"]{width:auto;justify-content:flex-end;gap:4px 18px;margin-left:auto}
+  .logo{font-size:21px}
+  nav[aria-label="Primary"] a{font-size:12.5px;letter-spacing:.06em}
+}
+@media (max-width:400px){
+  header.top .wrap{padding-left:18px;padding-right:18px}
+  nav[aria-label="Primary"]{gap:4px 14px}
+  nav[aria-label="Primary"] a{font-size:12px;letter-spacing:.05em}
+  .logo{font-size:20px}
+}
+
+/* ---------- Footer ---------- */
+footer{border-top:1px solid var(--rule);padding:30px 0 34px;margin-top:24px}
+footer .brand{color:var(--ink);font-size:19px}
+.footer-nav{display:flex;gap:18px}
+.footer-nav a{font-size:12.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase}
+
+/* ---------- Sign-up bar ---------- */
+.signup-bar-form{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0 12px}
+.signup-bar-line{font-size:19px;font-weight:600}
+.signup-bar-input{border-radius:6px;background:var(--card)}
+.signup-bar-btn{border-radius:6px;letter-spacing:.01em}
+.brief-signup{border-radius:10px;border-top-width:3px;box-shadow:none}
+.brief-signup-input,.brief-signup-btn{border-radius:6px}
+
+/* ---------- Share buttons ---------- */
+.share-btn{border-radius:6px;border-color:var(--line-strong);background:var(--card);font-weight:600;min-height:40px}
+.share-label{font-size:11.5px;letter-spacing:.16em}
+@media (max-width:480px){
+  .share-row{gap:6px}
+  .share-btn{padding:7px 11px;font-size:13px;min-height:38px}
+}
+
+/* ---------- News masthead ---------- */
+.news-mast{padding:38px 0 0;text-align:center}
+.news-mast-row{flex-direction:column;align-items:center;gap:8px}
+.news-name{font-size:clamp(46px,6vw,72px);font-weight:600;letter-spacing:-.03em;line-height:.98}
+.news-edition{font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.news-standard{margin:16px 0 0;padding:11px 0 12px;border-top:3px double var(--rule);border-bottom:1px solid var(--rule);font-size:17px;line-height:1.45;text-align:center}
+.news-mast .signup-bar{text-align:left}
+.news-edition-share-top{display:flex;justify-content:center}
+.news-edition-share-top .share-row{justify-content:center}
+@media (max-width:720px){
+  .news-mast{padding-top:26px}
+  .news-name{font-size:46px}
+  .news-standard{font-size:16px;text-align:left}
+  .news-edition-share-top,.news-edition-share-top .share-row{justify-content:flex-start}
+}
+
+/* Beat filters stay on Articles only */
+.news-filters{display:none!important}
+
+/* ---------- News front page: lead, stories, brief ---------- */
+.feature-feed{padding-top:34px}
+.news-feed-head h2{font-size:clamp(26px,3vw,34px);letter-spacing:-.015em}
+.news-feed-head .eyebrow{letter-spacing:.16em;font-size:12px}
+.section-intro{font-size:16px;line-height:1.55}
+.feature-card{background:transparent;border:0;border-top:1px solid var(--line-strong);border-radius:0;box-shadow:none;padding:20px 0 6px}
+.feature-card[data-beat]{border-top-color:var(--line-strong)}
+.feature-lead{background:transparent;border-top:0;padding:6px 0 26px;margin-top:22px;border-bottom:1px solid var(--rule)}
+.feature-lead .feature-title{font-size:clamp(32px,4.2vw,50px);line-height:1.06;letter-spacing:-.022em;max-width:960px;margin-top:14px}
+.feature-lead .feature-deck{font-size:clamp(19px,1.8vw,22px);line-height:1.4;color:#33352F;max-width:820px}
+.feature-lead .feature-sum{font-size:16.5px;max-width:820px;color:#3C3F3C}
+.feature-title{font-size:25px;line-height:1.16}
+.feature-deck{font-size:17.5px;color:#33352F}
+.feature-grid{gap:8px 40px;margin-top:8px}
+.feature-foot{border-top:0;padding-top:6px}
+.beat{background:transparent!important;padding:0;border-radius:0;font-size:11.5px;letter-spacing:.12em}
+.news-meta{font-size:12.5px;gap:4px 10px}
+.orig-label{font-size:11px;letter-spacing:.12em;color:var(--muted)}
+.news-card{background:transparent;border:0;border-top:1px solid var(--line-strong);border-radius:0;box-shadow:none;padding:18px 0 4px}
+.news-card[data-beat]{border-left:0}
+.brief-feed{border-top:3px double var(--rule);margin-top:44px;padding-top:28px}
+.brief-grid{gap:6px 36px}
+.brief-card .news-title{font-size:20.5px;line-height:1.22}
+.brief-card .news-sum{font-size:15px}
+.news-src{border-top:0;padding-top:4px}
+.read-full{border-bottom:1.5px solid var(--terra);font-weight:600}
+@media (max-width:720px){
+  .feature-lead{padding:4px 0 22px;margin-top:18px}
+  .feature-lead .feature-title{font-size:32px}
+  .feature-card{padding:18px 0 4px}
+  .feature-grid,.brief-grid{gap:4px}
+}
+
+/* ---------- News archive ---------- */
+.news-archive{border-top:1px solid var(--rule)}
+
+/* ---------- News article reading ---------- */
+.news-article{max-width:740px;padding-top:30px}
+.news-back{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:26px}
+.news-article-head{text-align:left;padding-bottom:22px;border-bottom:1px solid var(--rule);margin-bottom:30px}
+.news-article-head h1{font-size:clamp(33px,4.6vw,50px);line-height:1.06;letter-spacing:-.022em;margin:12px 0 16px}
+.news-deck{font-size:21.5px;line-height:1.4;color:#33352F}
+.news-byline{font-size:12.5px;letter-spacing:.04em;padding-top:14px;margin-top:4px;border-top:1px solid var(--line)}
+.news-article-body{font-family:var(--serif);font-size:20px;line-height:1.68;color:#222420}
+.news-article-body h2{font-family:var(--serif);font-size:28px;margin:40px 0 12px}
+.news-article-body h2:empty{display:none}
+.news-article-body p{margin-bottom:22px}
+.news-article-body .bottom-line{font-family:var(--sans);font-size:16.5px;line-height:1.6;border-radius:0 8px 8px 0}
+.news-sources{background:var(--paper-2);border:0;border-top:2px solid var(--rule);border-radius:0;padding:20px 24px 18px}
+.news-sources li a{font-family:var(--serif);font-size:17.5px;font-weight:500}
+.news-more{border-top:3px double var(--rule)}
+@media (max-width:720px){
+  .news-article{padding-top:22px}
+  .news-deck{font-size:19px}
+  .news-article-body{font-size:18.5px;line-height:1.66}
+  .news-sources{padding:18px 18px 14px}
+}
+
+/* ---------- Articles listing ---------- */
+.blog-head{padding-top:44px;padding-left:28px;padding-right:28px}
+.blog-head h1{letter-spacing:-.022em}
+.card{border-radius:10px;box-shadow:none;background:var(--card)}
+.card:hover{transform:none;box-shadow:var(--shadow-md)}
+.featured{border-radius:12px;box-shadow:none}
+.filter{background:var(--card)}
+
+/* ---------- Bible harmony (structure untouched) ---------- */
+.bible-landing .bible-land-head h1{color:var(--ink);letter-spacing:-.025em}
+.bible-tabs a{letter-spacing:.01em}
+
+/* ---------- Homepage ---------- */
+.home-hero{padding:46px 0 26px;text-align:center}
+.home-hero-date{margin:0 0 12px;font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.home-hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(52px,8vw,92px);line-height:.98;letter-spacing:-.03em;margin:0 0 18px;color:var(--ink)}
+.home-hero-deck{margin:0 auto;max-width:720px;font-family:var(--serif);font-size:clamp(18px,1.7vw,21px);line-height:1.5;color:#3A3C38}
+.home-pillars{list-style:none;margin:28px 0 0;padding:14px 0 0;border-top:3px double var(--rule);border-bottom:1px solid var(--rule);display:grid;grid-template-columns:repeat(3,1fr)}
+.home-pillars li{padding:4px 22px 16px;border-left:1px solid var(--line-strong)}
+.home-pillars li:first-child{border-left:0}
+.home-pillars a{display:flex;flex-direction:column;gap:3px;text-decoration:none;color:var(--ink)}
+.home-pillar-name{font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--green)}
+.home-pillars a:hover .home-pillar-name{text-decoration:underline;text-underline-offset:4px}
+.home-pillar-desc{font-family:var(--serif);font-style:italic;font-size:16px;color:var(--muted)}
+.home-page .signup-bar-wrap{margin-top:4px}
+
+.home-sec{padding:48px 0 8px}
+.home-sec + .home-sec{border-top:0}
+.home-sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:6px 24px;flex-wrap:wrap;padding-bottom:14px;border-bottom:1px solid var(--rule);margin-bottom:26px}
+.home-sec-head .eyebrow{margin:0 0 4px;font-size:12px;letter-spacing:.16em}
+.home-sec-head h2{margin:0;font-size:clamp(28px,3.2vw,38px);letter-spacing:-.02em;line-height:1.08}
+.home-sec-meta{margin:0 0 4px auto;font-size:13px;color:var(--muted);font-weight:500}
+.home-sec-head .more-link{margin-bottom:4px;font-size:14.5px}
+
+.home-news-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:0 44px}
+.home-lead{padding-right:44px;border-right:1px solid var(--line-strong);margin-right:-44px}
+.home-lead-title{font-family:var(--serif);font-weight:600;font-size:clamp(30px,3.6vw,44px);line-height:1.07;letter-spacing:-.022em;margin:12px 0 14px}
+.home-lead-title a,.home-side-title a,.home-bible-title a{color:var(--ink);text-decoration:none}
+.home-lead-title a:hover,.home-side-title a:hover,.home-bible-title a:hover{color:var(--green);text-decoration:underline;text-decoration-thickness:1px}
+.home-lead-deck{font-family:var(--serif);font-size:21px;line-height:1.4;color:#33352F;margin:0 0 12px}
+.home-lead-sum{font-size:16px;line-height:1.6;color:#3C3F3C;margin:0 0 16px}
+.home-lead-foot{margin:0}
+.home-news-side{display:flex;flex-direction:column}
+.home-side-story{padding:0 0 20px;margin-bottom:20px;border-bottom:1px solid var(--line)}
+.home-side-title{font-family:var(--serif);font-weight:600;font-size:23px;line-height:1.18;letter-spacing:-.012em;margin:8px 0 8px}
+.home-side-deck{margin:0;font-family:var(--serif);font-size:16.5px;line-height:1.45;color:#44463F}
+.home-briefs-head{margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
+.home-briefs ul{list-style:none;margin:0;padding:0}
+.home-briefs li{padding:9px 0;border-top:1px solid var(--line)}
+.home-briefs li a{font-family:var(--serif);font-size:17px;line-height:1.3;font-weight:500;color:var(--ink);text-decoration:none}
+.home-briefs li a:hover{color:var(--green);text-decoration:underline}
+
+.home-bible{padding-top:52px}
+.home-bible .home-sec-head{border-top:3px double var(--rule);padding-top:22px}
+.home-bible-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:0 44px}
+.home-bible-feature{padding-right:44px;border-right:1px solid var(--line-strong);margin-right:-44px}
+.home-bible-title{font-family:var(--serif);font-weight:600;font-size:clamp(28px,3.2vw,38px);line-height:1.1;letter-spacing:-.02em;margin:12px 0 12px}
+.home-bible-deck{font-family:var(--serif);font-size:19px;line-height:1.5;color:#3A3C38;margin:0 0 18px}
+.home-keyverse{margin:0 0 20px;padding:16px 22px 14px;background:var(--green-soft);border-left:4px solid var(--green);border-radius:0 10px 10px 0}
+.home-keyverse figcaption{font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--terra);margin-bottom:6px}
+.home-keyverse blockquote{margin:0;font-family:var(--serif);font-style:italic;font-size:20px;line-height:1.5;color:var(--green-dark)}
+.home-keyverse p{margin:8px 0 0;font-size:13.5px;font-weight:600;color:var(--green)}
+.home-bible-links{display:flex;flex-direction:column}
+.home-bible-links a{display:flex;flex-direction:column;gap:4px;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.home-bible-links a:first-child{padding-top:2px}
+.home-bible-links a:last-child{border-bottom:0}
+.home-bl-name{font-family:var(--serif);font-weight:600;font-size:22px;line-height:1.2;color:var(--green-dark)}
+.home-bible-links a:hover .home-bl-name{text-decoration:underline;text-underline-offset:4px}
+.home-bl-desc{font-size:14.5px;line-height:1.45;color:var(--muted)}
+
+.home-articles{padding-top:52px;padding-bottom:40px}
+.home-articles .home-sec-head{border-top:3px double var(--rule);padding-top:22px}
+.home-article-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.home-article-grid .card h3{font-size:20px}
+.home-article-grid .card p{font-size:14.5px}
+
+@media (max-width:980px){
+  .home-article-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:860px){
+  .home-news-grid,.home-bible-grid{grid-template-columns:1fr;gap:0}
+  .home-lead,.home-bible-feature{padding-right:0;border-right:0;margin-right:0;padding-bottom:24px;margin-bottom:22px;border-bottom:1px solid var(--line-strong)}
+}
+@media (max-width:720px){
+  .home-hero{padding:30px 0 20px}
+  .home-hero h1{font-size:54px;margin-bottom:14px}
+  .home-hero-deck{font-size:18px;text-align:left}
+  .home-pillars{margin-top:22px;grid-template-columns:1fr;padding:0;text-align:left}
+  .home-pillars li{border-left:0;border-top:1px solid var(--line);padding:12px 0}
+  .home-pillars li:first-child{border-top:0}
+  .home-pillars a{flex-direction:row;align-items:baseline;justify-content:space-between;gap:12px}
+  .home-pillar-desc{font-size:15px;text-align:right}
+  .home-sec{padding-top:36px}
+  .home-sec-head{margin-bottom:20px;align-items:baseline}
+  .home-sec-meta{order:3;flex-basis:100%;margin:0}
+  .home-lead-title{font-size:31px}
+  .home-lead-deck{font-size:19px}
+  .home-article-grid{grid-template-columns:1fr;gap:18px}
+  .home-keyverse blockquote{font-size:18.5px}
+}
+
+@media (max-width:720px){
+  .blog-head{padding-left:20px;padding-right:20px}
+  .news-mast{padding-top:22px}
+  .news-standard{margin-top:12px;padding:9px 0 10px}
+  .news-mast .signup-bar{margin-top:4px}
+  .news-edition-share-top{margin-top:12px}
+  .feature-feed{padding-top:22px}
+  .home-sec-head{display:grid;grid-template-columns:1fr auto;align-items:baseline}
+  .home-sec-head .more-link{justify-self:end}
+  .home-sec-meta{grid-column:1/-1;order:0;margin:2px 0 0}
+}
+@media (max-width:720px){
+  .home-sec-head > div{grid-column:1;grid-row:1}
+  .home-sec-head .more-link{grid-column:2;grid-row:1;align-self:end;margin-bottom:5px}
+  .home-sec-head .home-sec-meta{grid-column:1/-1;grid-row:2}
+}
+@media (max-width:720px){
+  .home-sec-head > div{grid-column:1/-1;grid-row:1}
+  .home-sec-head .home-sec-meta{grid-column:1;grid-row:2;margin-top:6px}
+  .home-sec-head .more-link{grid-column:2;grid-row:2;align-self:baseline;margin-bottom:0}
+  .home-bible .home-sec-head .more-link,.home-articles .home-sec-head .more-link{grid-column:1/-1;justify-self:start}
+}
+
+@media (max-width:720px){.home-sec-head .home-sec-meta{white-space:nowrap}}
+@media (max-width:720px){
+  .home-sec-head .home-sec-meta{grid-column:1/-1;grid-row:2;white-space:normal}
+  .home-news .home-sec-head .more-link{grid-column:1/-1;grid-row:3;justify-self:start;margin-top:6px}
+}

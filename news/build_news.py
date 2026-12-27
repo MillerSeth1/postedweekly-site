@@ -54,7 +54,7 @@ NAV = """<header class="top"><div class="wrap">
   <nav aria-label="Primary">
     <a href="/news/" aria-current="page">News</a>
     <a href="/bible/">Bible</a>
-    <a href="/">Articles</a>
+    <a href="/articles/">Articles</a>
   </nav>
 </div></header>"""
 
@@ -758,6 +758,20 @@ def main():
     build_feed()
     extra = f" and {len(edition_articles(ed))} articles" if v2 else ""
     print(f"built news/{d}.html" + extra + f"; latest={index['latest']}")
+    if index["latest"] == d:
+        refresh_homepage()
+
+
+def refresh_homepage():
+    """Rebuild the homepage so it shows the newest edition (build_home.py at the site root)."""
+    import sys as _sys
+    if SITE not in _sys.path:
+        _sys.path.insert(0, SITE)
+    try:
+        import build_home
+        build_home.refresh()
+    except Exception as exc:
+        print(f"homepage not rebuilt: {exc}")
 
 
 if __name__ == "__main__":

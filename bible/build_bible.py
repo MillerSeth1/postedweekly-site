@@ -44,7 +44,7 @@ NAV = """<header class="top"><div class="wrap">
   <nav aria-label="Primary">
     <a href="/news/">News</a>
     <a href="/bible/" aria-current="page">Bible</a>
-    <a href="/">Articles</a>
+    <a href="/articles/">Articles</a>
   </nav>
 </div></header>"""
 
@@ -1340,6 +1340,18 @@ def build(targets):
         f.write(render_index(plain))
     print(f"built bible/index.html; latest={index['latest']}")
     build_feed(plain)
+    refresh_homepage()
+
+
+def refresh_homepage():
+    """Rebuild the homepage so it shows the newest Bible study (build_home.py at the site root)."""
+    if SITE not in sys.path:
+        sys.path.insert(0, SITE)
+    try:
+        import build_home
+        build_home.refresh()
+    except Exception as exc:
+        print(f"homepage not rebuilt: {exc}")
 
 
 def main():
