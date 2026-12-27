@@ -1,5 +1,5 @@
 {
-  "latest": "2026-12-26",
+  "latest": "2026-12-27",
   "editions": [
     {
       "date": "2026-12-23",
@@ -70,6 +70,24 @@
         "news/2026-12-26-mortgage-rates-7-21-percent-freddie-mac.html"
       ],
       "brief_article_count": 5
+    },
+    {
+      "date": "2026-12-27",
+      "file": "news/2026-12-27.html",
+      "data": "news/data/2026-12-27.json",
+      "article_count": 3,
+      "brief_count": 4,
+      "headline_count": 7,
+      "articles": [
+        "news/2026-12-27-court-pauses-border-wall-tohono-oodham-roads.html",
+        "news/2026-12-27-arizona-bill-repeal-sb1070-ban-287g-agreements.html",
+        "news/2026-12-27-ssi-dec-31-payment-social-security-2027-changes.html",
+        "news/2026-12-27-university-of-arizona-cyber-incident-netid-shutdown.html",
+        "news/2026-12-27-sfo-delays-storm-air-traffic-controller-staffing.html",
+        "news/2026-12-27-norovirus-outbreaks-below-last-year-cdc-norostat.html",
+        "news/2026-12-27-perryville-prison-water-arizona-no-state-testing.html"
+      ],
+      "brief_article_count": 4
     }
   ]
 }
