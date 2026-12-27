@@ -1,8 +1,8 @@
 {
   "series": "Through the Bible",
   "cadence": "Twice weekly, Sunday and Wednesday mornings",
-  "latest": "genesis-01-01-02-03",
-  "next": "Genesis 2:4–25",
+  "latest": "genesis-02-04-25",
+  "next": "Genesis 3:1–24",
   "studies": [
     {
       "slug": "genesis-01-01-02-03",
@@ -15,6 +15,18 @@
       "file": "bible/genesis-01-01-02-03.html",
       "data": "bible/data/genesis-01-01-02-03.json",
       "next": "Genesis 2:4–25"
+    },
+    {
+      "slug": "genesis-02-04-25",
+      "book": "Genesis",
+      "study": 2,
+      "series": "Through the Bible",
+      "passage": "Genesis 2:4–25",
+      "title": "The Garden and the First Marriage: A Bible Study of Genesis 2:4–25 (KJV)",
+      "date": "2026-12-27",
+      "file": "bible/genesis-02-04-25.html",
+      "data": "bible/data/genesis-02-04-25.json",
+      "next": "Genesis 3:1–24"
     }
   ],
   "standalone": [
