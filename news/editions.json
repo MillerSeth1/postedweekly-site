@@ -93,10 +93,11 @@
       "date": "2026-12-28",
       "file": "news/2026-12-28.html",
       "data": "news/data/2026-12-28.json",
-      "article_count": 4,
+      "article_count": 5,
       "brief_count": 5,
-      "headline_count": 9,
+      "headline_count": 10,
       "articles": [
+        "news/2026-12-28-cuba-severs-diplomatic-ties-us-diplomats-ordered-out-havana.html",
         "news/2026-12-28-faa-extends-cuba-airspace-ban-tuesday-airline-cancellations.html",
         "news/2026-12-28-us-strikes-havana-naval-shipyard-cuba-faa-airspace.html",
         "news/2026-12-28-cochise-county-spacex-data-center-appeals.html",

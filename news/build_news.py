@@ -45,6 +45,23 @@ BEATS = [
 BEAT_NAMES = dict(BEATS)
 E = html.escape
 
+
+_LINK_RE = re.compile(r"\[([^\]\n]+?)\]\(((?:https://postedweekly\.com)?/[^\s)]+)\)")
+
+
+def inline(text):
+    """Escape text, turning internal Markdown links [label](/path) into <a> tags."""
+    out, pos = [], 0
+    for m in _LINK_RE.finditer(text):
+        out.append(E(text[pos:m.start()]))
+        href = m.group(2)
+        if href.startswith("https://postedweekly.com"):
+            href = href[len("https://postedweekly.com"):]
+        out.append(f'<a href="{E(href)}">{E(m.group(1))}</a>')
+        pos = m.end()
+    out.append(E(text[pos:]))
+    return "".join(out)
+
 GA = ('<script async src="https://www.googletagmanager.com/gtag/js?id=G-X2KCDVCK8C"></script>'
       "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
       "gtag('js',new Date());gtag('config','G-X2KCDVCK8C');</script>")
@@ -547,9 +564,9 @@ def render_article(a, ed, editions, edition_all=None):
         body.append(f'    <h2>{E(s["heading"])}</h2>')
         for p in s["paragraphs"]:
             if p.startswith("Bottom line:"):
-                body.append(f'    <p class="bottom-line"><strong>Bottom line:</strong>{E(p[len("Bottom line:"):])}</p>')
+                body.append(f'    <p class="bottom-line"><strong>Bottom line:</strong>{inline(p[len("Bottom line:"):])}</p>')
             else:
-                body.append(f"    <p>{E(p)}</p>")
+                body.append(f"    <p>{inline(p)}</p>")
     pool = edition_all if edition_all is not None else ed["articles"]
     others = [o for o in pool if o["slug"] != a["slug"]]
     if edition_all is not None:
@@ -787,9 +804,9 @@ def feed_content_html(a, url):
             out.append(f"<h2>{E(sec['heading'])}</h2>")
         for para in sec.get("paragraphs", []):
             if para.startswith("Bottom line:"):
-                out.append(f"<p><strong>Bottom line:</strong>{E(para[len('Bottom line:'):])}</p>")
+                out.append(f"<p><strong>Bottom line:</strong>{inline(para[len('Bottom line:'):])}</p>")
             else:
-                out.append(f"<p>{E(para)}</p>")
+                out.append(f"<p>{inline(para)}</p>")
     if a.get("sources"):
         out.append("<h2>Sources</h2>")
         out.append("<p>This article was written by Posted Weekly from the reporting and documents below.</p>")
