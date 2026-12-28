@@ -80,7 +80,7 @@ def bible_tabs(active):
 
 FOOTER = """<footer><div class="wrap">
   <span class="brand">Posted Weekly</span>
-  <span>&copy; 2026 Posted Weekly &middot; <a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a> &middot; <a href="/bible/feed.xml" type="application/rss+xml">RSS</a></span>
+  <span>&copy; 2026 Posted Weekly &middot; <a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a> &middot; <a href="/bible/feed.xml" type="application/rss+xml">RSS</a> &middot; <a href="/about/">About</a></span>
 </div></footer>"""
 
 SERIES_NAME = "Through the Bible"
@@ -1238,11 +1238,12 @@ def build_feed(studies):
         f"    <lastBuildDate>{rfc822(newest, 7)}</lastBuildDate>",
         f'    <atom:link href="{BASE}/bible/feed.xml" rel="self" type="application/rss+xml"/>',
     ]
+    entries = []  # (sort date, sort hour, original order, item lines)
     for s in studies:
         url = f"{BASE}/bible/{s['slug']}.html"
         desc = s.get("deck") or s.get("description", "")
         cat = s.get("book") or s.get("series", "Bible study")
-        out += [
+        entries.append((s["date"], 7, [
             "    <item>",
             f"      <title>{X(s['title'])}</title>",
             f"      <link>{X(url)}</link>",
@@ -1252,10 +1253,10 @@ def build_feed(studies):
             f"      <category>{X(cat)}</category>",
             "      <dc:creator>Posted Weekly</dc:creator>",
             "    </item>",
-        ]
+        ]))
     special = os.path.join(HERE, "special", "the-birth-of-christ.html")
     if os.path.exists(special):
-        out += [
+        entries.append(("2026-12-25", 8, [
             "    <item>",
             "      <title>The Birth of Christ: What Scripture Says and Why We Celebrate on December 25</title>",
             f"      <link>{BASE}/bible/special/the-birth-of-christ.html</link>",
@@ -1265,11 +1266,11 @@ def build_feed(studies):
             "      <category>Special Articles</category>",
             "      <dc:creator>Posted Weekly</dc:creator>",
             "    </item>",
-        ]
+        ]))
     disc = sorted(discovery_studies(), key=lambda s: (s["date"], int(s["number"])), reverse=True)
     for s in disc:
         url = f"{BASE}/bible/discovery/{s['slug']}.html"
-        out += [
+        entries.append((s["date"], 8, [
             "    <item>",
             f"      <title>{X(s['title'])}</title>",
             f"      <link>{X(url)}</link>",
@@ -1279,7 +1280,12 @@ def build_feed(studies):
             "      <category>Discover the Bible</category>",
             "      <dc:creator>Posted Weekly</dc:creator>",
             "    </item>",
-        ]
+        ]))
+    # Newest first across studies, Special Articles, and Discover the Bible.
+    # sorted() is stable, so items published at the same time keep their earlier order.
+    entries = sorted(enumerate(entries), key=lambda x: (x[1][0], x[1][1], -x[0]), reverse=True)
+    for _, (_, _, lines) in entries:
+        out += lines
     out += ["  </channel>", "</rss>", ""]
     with open(FEED_PATH, "w", encoding="utf-8") as f:
         f.write("\n".join(out))

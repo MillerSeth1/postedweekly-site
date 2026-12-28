@@ -302,7 +302,7 @@ def build():
 </main>
 <footer><div class="wrap">
   <span class="brand">Posted Weekly</span>
-  <nav class="footer-nav" aria-label="Footer"><a href="/news/">News</a><a href="/bible/">Bible</a><a href="/articles/">Articles</a></nav>
+  <nav class="footer-nav" aria-label="Footer"><a href="/news/">News</a><a href="/bible/">Bible</a><a href="/articles/">Articles</a><a href="/about/">About</a></nav>
   <span>&copy; 2026 Posted Weekly &middot; <a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a></span>
 </div></footer>
 {signup_script}

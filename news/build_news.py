@@ -60,7 +60,7 @@ NAV = """<header class="top"><div class="wrap">
 
 FOOTER = """<footer><div class="wrap">
   <span class="brand">Posted Weekly</span>
-  <span>&copy; 2026 Posted Weekly &middot; <a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a> &middot; <a href="/news/feed.xml" type="application/rss+xml">RSS</a></span>
+  <span>&copy; 2026 Posted Weekly &middot; <a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a> &middot; <a href="/news/feed.xml" type="application/rss+xml">RSS</a> &middot; <a href="/about/">About</a></span>
 </div></footer>"""
 
 SCRIPT = """<script>
@@ -483,6 +483,58 @@ def render_v2(ed, editions, canonical_path):
 """
 
 
+# ---------------- Article timestamps ----------------
+
+AZ = datetime.timezone(datetime.timedelta(hours=-7), "MST")
+TIMES_PATH = os.path.join(HERE, "article_times.json")
+
+
+def _content_sha1(a):
+    import hashlib
+    key = json.dumps({k: a.get(k) for k in ("headline", "deck", "summary", "sections", "sources", "title")},
+                     sort_keys=True, ensure_ascii=False)
+    return hashlib.sha1(key.encode("utf-8")).hexdigest()
+
+
+def _now_iso():
+    return datetime.datetime.now(AZ).replace(microsecond=0).isoformat()
+
+
+def article_times(articles):
+    """Return {slug: (published, modified)} as full ISO 8601 timestamps with -07:00.
+
+    Times are kept in news/article_times.json so rebuilds (template changes) never
+    change them. A new article is stamped with the current Arizona time when it is
+    first built; an article whose text changes later gets a new modified time.
+    """
+    times = json.load(open(TIMES_PATH, encoding="utf-8")) if os.path.exists(TIMES_PATH) else {}
+    changed = False
+    for a in articles:
+        slug, sha = a["slug"], _content_sha1(a)
+        rec = times.get(slug)
+        if rec is None:
+            now = _now_iso()
+            times[slug] = {"published": now, "modified": now, "content_sha1": sha}
+            changed = True
+        elif rec.get("content_sha1") != sha:
+            rec["modified"] = _now_iso()
+            rec["content_sha1"] = sha
+            changed = True
+    if changed:
+        with open(TIMES_PATH, "w", encoding="utf-8") as f:
+            json.dump(times, f, indent=2, ensure_ascii=False)
+            f.write("\n")
+    out = {}
+    for a in articles:
+        rec = times[a["slug"]]
+        pub = rec["published"]
+        mod = rec.get("modified") or pub
+        if mod < pub:
+            mod = pub
+        out[a["slug"]] = (pub, mod)
+    return out
+
+
 def render_article(a, ed, editions, edition_all=None):
     d = ed["date"]
     canon = f"{BASE}/news/{a['slug']}.html"
@@ -508,10 +560,11 @@ def render_article(a, ed, editions, edition_all=None):
     more = "\n".join(
         f'      <li><a href="/news/{o["slug"]}.html"><span class="news-meta">{beat_pill(o["beat"])}</span><span class="more-title">{E(o["headline"])}</span></a></li>'
         for o in others)
+    pub_ts, mod_ts = article_times([a])[a["slug"]]
     ld = {
         "@context": "https://schema.org", "@type": "NewsArticle",
         "headline": a["headline"], "description": a["deck"],
-        "datePublished": a["date"], "dateModified": a["date"],
+        "datePublished": pub_ts, "dateModified": mod_ts,
         "mainEntityOfPage": canon, "url": canon, "isAccessibleForFree": True,
         "articleSection": html.unescape(BEAT_NAMES[a["beat"]]),
         "author": {"@type": "Organization", "name": "Posted Weekly", "url": BASE + "/"},
@@ -519,7 +572,11 @@ def render_article(a, ed, editions, edition_all=None):
                       "logo": {"@type": "ImageObject", "url": BASE + "/apple-touch-icon.png"}},
         "citation": [s["url"] for s in a["sources"]],
     }
-    return f"""{head(title, a["deck"], canon, ld, "article")}
+    page_head = head(title, a["deck"], canon, ld, "article").replace(
+        "</head>",
+        f'<meta property="article:published_time" content="{pub_ts}">\n'
+        f'<meta property="article:modified_time" content="{mod_ts}">\n</head>', 1)
+    return f"""{page_head}
 <body class="news-page news-article-page">
 <a class="skip" href="#main">Skip to content</a>
 {NAV}
@@ -658,6 +715,92 @@ def X(text):
     return html.escape(str(text), quote=True)
 
 
+
+def rfc822_now():
+    """RFC 822 date for the current build time in Arizona (-0700, no DST)."""
+    return datetime.datetime.now(AZ).strftime("%a, %d %b %Y %H:%M:%S") + " -0700"
+
+
+_ABBR = {"a.m.", "p.m.", "u.s.", "mr.", "mrs.", "ms.", "dr.", "st.", "jr.", "sr.", "sen.", "rep.",
+         "gov.", "gen.", "lt.", "sgt.", "capt.", "col.", "vs.", "no.", "inc.", "co.", "corp.",
+         "jan.", "feb.", "mar.", "apr.", "jun.", "jul.", "aug.", "sep.", "sept.", "oct.", "nov.", "dec."}
+
+
+def _sentence_ends(text):
+    """Indexes just after sentence-ending punctuation, skipping common abbreviations."""
+    ends = []
+    for m in re.finditer(r"[.!?][\"'\u201d\u2019)]*(?=\s|$)", text):
+        start = text.rfind(" ", 0, m.start()) + 1
+        word = text[start:m.end()].lower()
+        if m.group(0).startswith(".") and (word in _ABBR or re.fullmatch(r"(?:[a-z]\.){2,}", word)):
+            continue
+        ends.append(m.end())
+    return ends
+
+
+def feed_excerpt(a, low=300, high=420):
+    """Clean plain-text excerpt of about 320-420 characters, ending on a sentence where possible."""
+    parts = []
+    for t in (a.get("deck") or "", a.get("summary") or ""):
+        t = " ".join(str(t).split())
+        if t and t not in parts:
+            parts.append(t)
+    for sec in a.get("sections", []):
+        for para in sec.get("paragraphs", []):
+            t = " ".join(str(para).split())
+            if t.startswith("Bottom line:"):
+                continue
+            if t and t not in parts:
+                parts.append(t)
+    text = " ".join(parts)
+    ends = _sentence_ends(text)
+    in_range = [e for e in ends if low <= e <= high]
+    if in_range:
+        # Prefer the end closest to about 380 characters.
+        best = min(in_range, key=lambda e: abs(e - 380))
+        return text[:best].strip()
+    # No sentence ends inside the target range: finish the current sentence if it
+    # ends soon after, so the excerpt still ends on a sentence boundary.
+    later = [e for e in ends if e > high]
+    if later and later[0] <= high + 80:
+        return text[:later[0]].strip()
+    clauses = [m.end() for m in re.finditer(r"[;:,](?=\s)", text) if low + 20 <= m.end() <= high]
+    if clauses:
+        return text[:clauses[-1]].rstrip(" ;:,") + "\u2026"
+    if len(text) <= high:
+        return text.strip()
+    cut = text.rfind(" ", 0, high - 1)
+    return text[:cut if cut > low else high - 1].rstrip(" ,;:") + "\u2026"
+
+
+def _cdata(markup):
+    return "<![CDATA[" + markup.replace("]]>", "]]]]><![CDATA[>") + "]]>"
+
+
+def feed_content_html(a, url):
+    """Full clean article body HTML for content:encoded (headings, paragraphs, sources)."""
+    out = []
+    if a.get("deck"):
+        out.append(f"<p><strong>{E(a['deck'])}</strong></p>")
+    for sec in a.get("sections", []):
+        if sec.get("heading"):
+            out.append(f"<h2>{E(sec['heading'])}</h2>")
+        for para in sec.get("paragraphs", []):
+            if para.startswith("Bottom line:"):
+                out.append(f"<p><strong>Bottom line:</strong>{E(para[len('Bottom line:'):])}</p>")
+            else:
+                out.append(f"<p>{E(para)}</p>")
+    if a.get("sources"):
+        out.append("<h2>Sources</h2>")
+        out.append("<p>This article was written by Posted Weekly from the reporting and documents below.</p>")
+        out.append("<ul>")
+        for src in a["sources"]:
+            out.append(f'<li><a href="{E(src["url"])}">{E(src["title"])}</a> ({E(src["name"])})</li>')
+        out.append("</ul>")
+    out.append(f'<p><a href="{E(url)}">Read this story on Posted Weekly</a></p>')
+    return "\n".join(out)
+
+
 def build_feed():
     """Write news/feed.xml (RSS 2.0) from every edition's article pages, newest first."""
     idx_path = os.path.join(HERE, "editions.json")
@@ -682,18 +825,18 @@ def build_feed():
     newest = items[0][0] if items else datetime.date.today().isoformat()
     out = [
         '<?xml version="1.0" encoding="UTF-8"?>',
-        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">',
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">',
         "  <channel>",
         "    <title>Posted Weekly News</title>",
         f"    <link>{BASE}/news/</link>",
         "    <description>Original daily news from Posted Weekly: national, economy, defense and aviation, science and tech, and Arizona and Southwest stories, each written in our own words.</description>",
         "    <language>en-us</language>",
-        f"    <lastBuildDate>{rfc822(newest, 8)}</lastBuildDate>",
+        f"    <lastBuildDate>{rfc822_now()}</lastBuildDate>",
         f'    <atom:link href="{BASE}/news/feed.xml" rel="self" type="application/rss+xml"/>',
     ]
     for edate, pos, a, rel in items:
         url = f"{BASE}/{rel}"
-        desc = a.get("deck") or a.get("summary", "")
+        desc = feed_excerpt(a)
         out += [
             "    <item>",
             f"      <title>{X(a['headline'])}</title>",
@@ -701,6 +844,7 @@ def build_feed():
             f'      <guid isPermaLink="true">{X(url)}</guid>',
             f"      <pubDate>{rfc822(edate, 8)}</pubDate>",
             f"      <description>{X(desc)}</description>",
+            f"      <content:encoded>{_cdata(feed_content_html(a, url))}</content:encoded>",
             f"      <category>{X(BEAT_LABELS.get(a['beat'], a['beat']))}</category>",
             "      <dc:creator>Posted Weekly</dc:creator>",
             "    </item>",
