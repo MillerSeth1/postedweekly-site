@@ -2,6 +2,96 @@
   "date": "2026-12-28",
   "articles": [
     {
+      "slug": "2026-12-28-faa-extends-cuba-airspace-ban-tuesday-airline-cancellations",
+      "beat": "defense-aviation",
+      "headline": "FAA extends Cuban airspace ban to Tuesday morning as Cuba flights stay canceled",
+      "deck": "U.S. airlines and U.S.-registered aircraft cannot fly over Cuba until 9 a.m. Eastern on Tuesday, Dec. 29. American Airlines canceled all 24 of its Monday Cuba flights, and Europe's aviation safety agency advised carriers to avoid the airspace through Jan. 4.",
+      "summary": "The FAA extended its ban on U.S. flights in Cuban airspace until 9 a.m. Eastern (7 a.m. Arizona time) on Tuesday, Dec. 29, after an early Monday U.S. strike on a military facility and naval shipyard at Havana's port. American Airlines canceled all 24 of its Monday Cuba flights, Delta Air Lines and Southwest Airlines dropped their Havana trips, and the European Union Aviation Safety Agency advised operators to stay out of Cuban airspace through Jan. 4, 2027.",
+      "date": "2026-12-28",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Twenty-four flights. That is how many trips American Airlines canceled between the United States and Cuba on Monday, Dec. 28, after U.S. forces struck a military facility and naval shipyard at the Port of Havana before dawn.",
+            "The disruption is set to last longer than first announced. The Federal Aviation Administration pushed its ban on U.S. flights over Cuba from Monday afternoon to 9 a.m. Eastern time on Tuesday, Dec. 29, which is 7 a.m. in Arizona. The replacement notice keeps U.S. airlines, U.S. commercial operators, pilots holding FAA certificates and U.S.-registered civil aircraft out of the Havana flight information region at every altitude, citing safety risks tied to ongoing military activity."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "If you were booked to Cuba on Monday, the three U.S. airlines that fly there canceled those trips, and the FAA window now runs into Tuesday morning. Check your airline's app before leaving for the airport.",
+            "Even a trip that never touches Cuba can be affected. Many flights between Florida and the Caribbean, Mexico and northern South America normally cross the island, and routing around it adds time. Southwest Airlines listed Monday flights to Aruba, Cancun, Grand Cayman, Havana, Montego Bay and San Jose, Costa Rica, as routes that could be delayed or canceled. American Airlines issued a change-fee waiver covering its six Cuban airports plus Caracas and Maracaibo in Venezuela, Ocho Rios in Jamaica and Tulum in Mexico.",
+            "Miami International Airport said flights other than those to Cuba were delayed because of the restrictions, with slower baggage delivery and longer lines for rebooking."
+          ]
+        },
+        {
+          "heading": "Which flights were canceled or rerouted",
+          "paragraphs": [
+            "American, the largest U.S. carrier serving Cuba, said planes already in the air when the closure began were sent around Cuban airspace or to nearby airports to refuel. Three of its overnight flights from South America to Miami diverted to Cancun.",
+            "Delta Air Lines canceled its Monday round trip between Miami and Havana, and Southwest Airlines canceled its Tampa-Havana round trip. Southwest said a few of its other flights in the region would take different paths.",
+            "Foreign airlines are not bound by the FAA order, but several dropped Havana service anyway. Spain's Air Europa canceled its Madrid-Havana flights for Monday and Tuesday. Lufthansa Group, the parent of Lufthansa, Swiss and Austrian Airlines, said it would stay out of Cuban airspace for a minimum of 24 hours."
+          ]
+        },
+        {
+          "heading": "Europe tells airlines to stay away through Jan. 4",
+          "paragraphs": [
+            "The European Union Aviation Safety Agency issued a conflict zone bulletin Monday telling operators not to fly in the Havana flight information region at any altitude. The bulletin is valid until Jan. 4, 2027, unless it is reviewed sooner.",
+            "EASA said weapons, air-defense systems and the possible activation of surface-to-air missiles create a high risk that civil aircraft could be misidentified. It also warned of spillover risks in neighboring airspace. Unlike the FAA order, the European bulletin is advice rather than a legal prohibition."
+          ]
+        },
+        {
+          "heading": "Washington and Havana trade warnings",
+          "paragraphs": [
+            "President Trump said at a news conference at Mar-a-Lago on Monday that the strike accomplished its military objective and destroyed what he described as Cuba's offensive drone and missile program. He said \"all options are always on the table\" and warned that any offensive move by Cuba would be met with a more severe attack. Defense Secretary Pete Hegseth said F-35 fighter jets carried out the strike.",
+            "Cuban President Miguel Díaz-Canel called the attack limited but completely unjustified and denied that Cuba has offensive weapons aimed at U.S. territory. He said one person was hurt and that Cuba's armed forces were ready to repel any aggression, while saying Havana would try to avoid escalation. NPR reported that Cuban Foreign Minister Bruno Rodríguez Parrilla ordered American diplomats to leave Havana and that Cuba severed diplomatic relations with the United States."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "The FAA notice expires at 9 a.m. Eastern on Tuesday, Dec. 29, so the next question is whether the agency extends it again. Watch also for airline announcements about Tuesday and later Cuba flights, and for any revision of the European bulletin before Jan. 4."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
+          "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
+        },
+        {
+          "name": "FlightGlobal",
+          "title": "Airlines cancel flights as US attacks Cuba",
+          "url": "https://www.flightglobal.com/airlines/2026/12/airlines-cancel-flights-as-us-attacks-cuba/"
+        },
+        {
+          "name": "FlightGlobal",
+          "title": "EASA advises carriers to avoid Cuban airspace completely",
+          "url": "https://www.flightglobal.com/ops-safety/2026/12/easa-advises-carriers-to-avoid-cuban-airspace-completely/"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Major airlines halt flights to Cuba after US air strikes",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes"
+        },
+        {
+          "name": "The Dallas Morning News",
+          "title": "American, Southwest cancel flights to Cuba in wake of U.S. airstrikes",
+          "url": "https://www.dallasnews.com/business/airlines/article/american-airlines-southwest-cancel-cuba-flights-us-22599842.php"
+        },
+        {
+          "name": "Southwest Airlines",
+          "title": "Travel Advisories & Alerts: Cuban Airspace Closure",
+          "url": "https://www.southwest.com/travel-advisory/"
+        },
+        {
+          "name": "NPR",
+          "title": "U.S. launches 'precision strikes' on Cuba and says more action is possible",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+        }
+      ]
+    },
+    {
       "slug": "2026-12-28-us-strikes-havana-naval-shipyard-cuba-faa-airspace",
       "beat": "defense-aviation",
       "headline": "U.S. strikes a Havana naval shipyard, and the FAA closes Cuban airspace to U.S. flights",
