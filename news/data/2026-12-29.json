@@ -2,6 +2,83 @@
   "date": "2026-12-29",
   "articles": [
     {
+      "slug": "2026-12-29-faa-narrows-cuba-flight-ban-eastern-cuba",
+      "beat": "defense-aviation",
+      "headline": "FAA ends Havana flight ban but keeps eastern Cuba off-limits to U.S. planes",
+      "deck": "U.S. airlines can again fly over Havana and Santa Clara, while flights into Santiago de Cuba and Guantánamo remain restricted until Wednesday.",
+      "summary": "The FAA let its broad Havana airspace ban expire at noon Arizona time on Tuesday, Dec. 29, and replaced it with a smaller prohibition covering part of eastern Cuba until noon Wednesday. Airlines are setting their own schedules for restoring service, and American Airlines does not expect to resume Cuba flights before Jan. 2.",
+      "date": "2026-12-29",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Travelers bound for Havana can expect fewer U.S. government limits on flights after the Federal Aviation Administration narrowed its Cuba airspace ban on Tuesday. Those flying to the eastern end of the island still face a prohibition.",
+            "The earlier notice, NOTAM A0061/26, covered the whole Havana flight information region, known as MUFH. The FAA let it expire at 2 p.m. ET and did not renew it. A NOTAM is a notice issued to pilots."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Since noon MST today in Arizona, U.S. airlines have been allowed to fly over Havana, Santa Clara, and the parts of Holguín outside the remaining restricted area without first getting FAA permission. Holguín's eastern portion is still inside that area.",
+            "The change does not mean canceled flights will now operate. Each airline decides when to restart service, so passengers should confirm their flight status with their carrier before leaving for the airport.",
+            "The remaining ban began at 1:43 p.m. ET (11:43 a.m. MST) on Tuesday, 17 minutes before the broader one ended. It is set to last until 2 p.m. ET (noon MST) on Wednesday, Dec. 30."
+          ]
+        },
+        {
+          "heading": "Santiago de Cuba and Guantánamo remain inside the restricted area",
+          "paragraphs": [
+            "The replacement notice, NOTAM A0062/26, marks out four corners of an area in eastern Cuba. According to The Contrail, that area includes the airports serving Santiago de Cuba and Guantánamo. The prohibition extends from the ground up, with no upper altitude limit.",
+            "The FAA said the restrictions remain because of \"safety-of-flight risks associated with ongoing military activity.\"",
+            "The notice covers U.S. airlines and other U.S. commercial operators, pilots and others using FAA certificates, and operators of U.S.-registered civil aircraft. Foreign air carriers operating U.S.-registered planes are exempt, as are FAA-certificated crew members flying those planes for such carriers.",
+            "Flights with special authorization may also enter. Operators seeking FAA authorization must contact the FAA Washington Operations Center. A pilot in command can depart from the restriction during an emergency that requires immediate action to keep the flight safe."
+          ]
+        },
+        {
+          "heading": "Airlines take different approaches to restoring Cuba service",
+          "paragraphs": [
+            "American Airlines has canceled its Cuba flights through Jan. 1. The airline told Aviacionline that it expects to restart them on Jan. 2 if conditions permit, and that it is arranging planes, crews, and other resources for that return.",
+            "Southwest Airlines kept its Tampa–Havana service paused through Tuesday, Aviacionline reported. Delta Air Lines told passengers to expect disruptions to its Cuba flights on both Tuesday and Wednesday.",
+            "The disruptions began after U.S. military strikes on Havana early Monday, Dec. 28. CBS News reported that American and Delta canceled their Cuba flights that day and that Miami International Airport saw cancellations and delays."
+          ]
+        },
+        {
+          "heading": "European regulator still advises avoiding the whole region",
+          "paragraphs": [
+            "The European Union Aviation Safety Agency has not narrowed its own guidance. Its bulletin CZIB-2026-10 continues to advise European operators to stay out of the entire Havana flight information region at every altitude through Jan. 4, 2027. Unlike the FAA notice, the European bulletin is a recommendation.",
+            "Related: [Our earlier report on the FAA's extension of the broader Cuba flight ban](/news/2026-12-29-faa-extends-cuba-flight-ban-tuesday-afternoon-poll.html)."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "The next FAA deadline is Wednesday at noon MST, when the eastern Cuba notice expires unless the agency changes it. Travelers can also watch for Southwest announcements after Tuesday's pause, for American's planned return on Jan. 2, and for any revision to the European advisory before Jan. 4."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Federal Aviation Administration",
+          "title": "KICZ NOTAM A0062/26: Prohibition against certain flights in portions of the territory and airspace of Cuba",
+          "url": "https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0062_26_CUBA.pdf"
+        },
+        {
+          "name": "The Contrail",
+          "title": "FAA Shrinks Cuba Flight Ban, Leaves East Off-Limits to U.S. Airlines",
+          "url": "https://www.thecontrail.org/cuba-miami-airspace-rumors-faa-special-operations-reroutes-dec-2026/"
+        },
+        {
+          "name": "Aviacionline",
+          "title": "FAA extends ban on flying in Cuban airspace for a second time",
+          "url": "https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/central-america-and-caribbean/caribbean/faa-extends-ban-on-flying-in-cuban-airspace-for-a-second-time_a6b33e00f5854ea63b18eae1e"
+        },
+        {
+          "name": "CBS News",
+          "title": "American Airlines, Delta cancel Cuba flights after FAA airspace ban amid U.S. strikes",
+          "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/"
+        }
+      ]
+    },
+    {
       "slug": "2026-12-29-senate-democrats-demand-halt-cuba-strikes-allies",
       "beat": "defense-aviation",
       "headline": "18 Senate Democrats demand halt to Cuba strikes as European allies object",
