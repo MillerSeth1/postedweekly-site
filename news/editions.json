@@ -120,10 +120,11 @@
       "date": "2026-12-29",
       "file": "news/2026-12-29.html",
       "data": "news/data/2026-12-29.json",
-      "article_count": 3,
+      "article_count": 4,
       "brief_count": 5,
-      "headline_count": 8,
+      "headline_count": 9,
       "articles": [
+        "news/2026-12-29-faa-extends-cuba-flight-ban-tuesday-afternoon-poll.html",
         "news/2026-12-29-veterans-law-combat-injured-retirement-pay.html",
         "news/2026-12-29-chicago-budget-deadline-shutdown.html",
         "news/2026-12-29-arizona-opts-out-federal-scholarship-tax-credit.html",

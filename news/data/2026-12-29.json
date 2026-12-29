@@ -2,6 +2,80 @@
   "date": "2026-12-29",
   "articles": [
     {
+      "slug": "2026-12-29-faa-extends-cuba-flight-ban-tuesday-afternoon-poll",
+      "beat": "defense-aviation",
+      "headline": "FAA extends Cuba flight ban to Tuesday afternoon as most Americans oppose strike",
+      "deck": "The latest five-hour extension keeps U.S. flights out of the Havana area until noon Arizona time, as a Washington Post poll finds 58% of Americans against the U.S. airstrikes.",
+      "summary": "The FAA again extended its ban on U.S. flights near Havana on Tuesday, Dec. 29, now until 2 p.m. Eastern (noon Arizona time), citing risks from continued military activity. A Washington Post poll taken Monday found that 58% of Americans oppose the U.S. airstrikes in Cuba and 60% favor new congressional limits on presidential strikes.",
+      "date": "2026-12-29",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Travelers headed to or through the area around Havana face at least five more hours of restricted airspace after the Federal Aviation Administration extended its ban on Tuesday morning. The restriction had been set to end at 9 a.m. Eastern, and it now runs until 2 p.m. Eastern, CNN reported.",
+            "The FAA said its restriction exists because of \"safety-of-flight risks associated with ongoing military activity,\" CNN reported. Aviation officials announced it in a NOTAM, a notice sent to pilots. Monday afternoon had been the original end time, and the FAA extended the ban before today's change."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "In Arizona, the new deadline is noon MST today. According to CBS News Miami, passengers should contact their carrier or look up their flight's current status and confirm it is operating before going to the airport. The disruption also affects other destinations: American Airlines told CBS News Miami it is flying some routes around the affected airspace.",
+            "Even if the FAA lifts the ban at noon, American Airlines does not plan to restart Cuba flights right away. The carrier has suspended its Cuba service through Jan. 1 and expects to resume on Jan. 2, depending on conditions, CNBC reported."
+          ]
+        },
+        {
+          "heading": "Miami travelers see cancellations on Cuba and other routes",
+          "paragraphs": [
+            "Officials at Miami International Airport counted 79 canceled flights and 18 delayed flights by 8 a.m. on Tuesday, according to CBS News Miami. Of the cancellations, 18 involved flights to or from Cuba.",
+            "According to CBS News Miami, two Argentine travelers, a father and his daughter, had their aircraft reverse course near Puerto Rico on Monday and bring them back to Miami."
+          ]
+        },
+        {
+          "heading": "Poll finds majority opposition, with most Republicans in support",
+          "paragraphs": [
+            "The Washington Post surveyed Americans by text message on Monday. Of those polled, 58% opposed the U.S. airstrikes on a Cuban military base, 27% supported them and 15% were unsure, according to CNN. Among Republicans, 60% supported the strikes.",
+            "More respondents thought the strikes would make the United States less safe (40%) than safer (22%). Just 11% called Cuba a serious threat, while 40% believed the country posed some danger without reaching that level.",
+            "A separate question asked whether Congress should add limits on when a president can launch strikes. Support for such limits stood at 60%, compared with 25% opposed and 15% unsure. That support included 88% of Democrats, 63% of independents and 24% of Republicans."
+          ]
+        },
+        {
+          "heading": "Security Council meets as other permanent members question justification",
+          "paragraphs": [
+            "The flight ban followed Monday's U.S. strike in Havana. President Trump said the operation targeted Cuba's drone and missile programs and that Cuban weapons threatened the United States, NPR reported. President Miguel Díaz-Canel rejected that account, saying Cuba has not developed offensive weapons to attack U.S. territory. Cuba subsequently cut diplomatic ties with the United States.",
+            "The U.N. Security Council was scheduled to hold an emergency session Tuesday morning, with China and Russia backing Havana's call for the meeting, NPR reported. According to CNN, the council's four other permanent members besides the United States — Russia, China, France and the United Kingdom — have questioned the reasons given for the U.S. action."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "The next immediate test for travelers is whether the FAA lets the restriction expire at 2 p.m. Eastern on Tuesday or extends it again. After that, watch whether American Airlines resumes Cuba flights on Jan. 2. Democrats, who take control of Congress on Jan. 3, have said they will pursue war powers resolutions to limit military action."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNN",
+          "title": "Cuba strike latest: Trump says US may go further but faces calls for restraint",
+          "url": "https://www.cnn.com/2026/12/29/politics/live-news/us-cuba-strikes-fallout"
+        },
+        {
+          "name": "CBS News Miami",
+          "title": "Flights from MIA to Cuba canceled as FAA extends airspace restrictions due to safety concerns",
+          "url": "https://www.cbsnews.com/miami/news/cuba-flights-airspace-restrictions-mia-december-2026/"
+        },
+        {
+          "name": "NPR",
+          "title": "U.N. Security Council to hold emergency meeting on Trump’s Cuba attack",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+        },
+        {
+          "name": "CNBC",
+          "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+          "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
+        }
+      ]
+    },
+    {
       "slug": "2026-12-29-veterans-law-combat-injured-retirement-pay",
       "beat": "defense-aviation",
       "headline": "About 59,000 combat-injured veterans to get full retirement and disability pay",
