@@ -2,6 +2,88 @@
   "date": "2026-12-29",
   "articles": [
     {
+      "slug": "2026-12-29-senate-democrats-demand-halt-cuba-strikes-allies",
+      "beat": "defense-aviation",
+      "headline": "18 Senate Democrats demand halt to Cuba strikes as European allies object",
+      "deck": "The senators want Congress briefed on the intelligence behind Monday's attack, while France and the United Kingdom withhold support for the U.S. action.",
+      "summary": "Eighteen Senate Democrats, including Senate Democratic Leader Chuck Schumer, demanded Tuesday that President Trump stop any further military action against Cuba and brief Congress on the intelligence behind Monday's strikes. French President Emmanuel Macron and British Prime Minister Andy Burnham were among European leaders who also objected to the strikes.",
+      "date": "2026-12-29",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Eighteen Senate Democrats, including Senate Democratic Leader Chuck Schumer, sent a letter to President Trump on Tuesday. In it, the senators wrote that President Trump should \"halt any further illegal military action against Cuba,\" ABC News reported.",
+            "The lawmakers called for a congressional briefing on whatever intelligence Washington used to justify Monday's strikes. Their letter also repeated the Democrats' position that any additional U.S. military operations in Cuba require approval from Congress."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "A briefing on the intelligence would let lawmakers assess the case for the strikes, which matters to American voters whose representatives could be asked to decide on any further military action. The senators say Congress must approve such action in advance.",
+            "For air travelers, the Federal Aviation Administration's restriction on U.S. operators in the Havana flight information region runs until noon Arizona time Tuesday (2 p.m. in Havana), Aviacionline reported. American Airlines does not plan to resume Cuba service before Jan. 2, and its return depends on the FAA lifting the restriction. The FAA advised passengers to confirm flight status with their airlines."
+          ]
+        },
+        {
+          "heading": "U.S. officials differ over the drone threat",
+          "paragraphs": [
+            "President Trump announced Monday that the U.S. had struck military facilities and a shipyard at the port of Havana, saying Cuba was developing weapons capable of targeting the United States, ABC News reported.",
+            "Two U.S. officials familiar with the intelligence told Reuters that nothing in that intelligence indicates Cuba can carry out a drone attack against the United States. According to Hindustan Times' summary of that reporting, the officials added that intelligence points to outdated Cuban drones.",
+            "President Trump called Cuba a \"direct threat,\" Hindustan Times reported. Ambassador Mike Waltz told the U.N. Security Council on Tuesday that the United States \"will not tolerate an offensive military capability right off our shores,\" according to ABC News.",
+            "President Miguel Díaz-Canel said Tuesday that Cuba and Russia share the view that the U.S. action violated international law, The Guardian reported."
+          ]
+        },
+        {
+          "heading": "European leaders differ on how far to go",
+          "paragraphs": [
+            "French President Emmanuel Macron said the strikes broke international law and argued that only people themselves can bring about change in their country, The Guardian reported.",
+            "British Prime Minister Andy Burnham said he \"can't support\" the U.S. action because he had not seen evidence justifying it. Prime Minister Andy Burnham did not go as far as declaring it a violation of international law, The Guardian reported.",
+            "Irish President Catherine Connolly and Slovak Prime Minister Robert Fico also described the strikes as violations of international law. Austrian Vice-Chancellor Andi Babler said the strike was \"entirely unjustifiable.\""
+          ]
+        },
+        {
+          "heading": "Neighbors call for diplomacy as China disputes U.S. claim",
+          "paragraphs": [
+            "The foreign ministries of Brazil, Canada and Mexico asked the United States in a joint statement to respect Cuba's sovereignty and leave room for diplomacy, France 24 reported.",
+            "At the Security Council, Chinese Ambassador Fu Cong rejected a statement by Ambassador Mike Waltz that China conducts intelligence work from Cuba. Ambassador Fu Cong called that claim \"entirely without factual basis and utterly groundless,\" according to The Guardian, citing AP."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "The administration is weighing additional strikes while also exploring talks with Havana, according to Hindustan Times' summary of Reuters reporting. President Trump said Tuesday's agenda included a conversation between Secretary of State Marco Rubio and senior Cuban officials.",
+            "On Monday, House Democratic Leader Hakeem Jeffries announced plans for a resolution next week to prohibit U.S. military hostilities against Cuba."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ABC News",
+          "title": "Cuba live updates: US Ambassador Mike Waltz defends military action at UN Security Council meeting",
+          "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+        },
+        {
+          "name": "Hindustan Times (Reuters)",
+          "title": "White House under pressure to prove Cuba posed a threat to US after Trump's airstrikes on Havana",
+          "url": "https://www.hindustantimes.com/world-news/us-news/white-house-under-pressure-to-prove-cuba-posed-a-threat-to-us-after-trumps-airstrikes-on-havana-101798542240644.html"
+        },
+        {
+          "name": "The Guardian",
+          "title": "US doubles down on claim Cuba attack was 'to protect American homeland' as UN chief, Russia and China condemn strikes – live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
+        },
+        {
+          "name": "France 24",
+          "title": "Brazil, Canada and Mexico urge US to halt further strikes on Cuba",
+          "url": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba"
+        },
+        {
+          "name": "Aviacionline",
+          "title": "FAA extends ban on flying in Cuban airspace for a second time",
+          "url": "https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/central-america-and-caribbean/caribbean/faa-extends-ban-on-flying-in-cuban-airspace-for-a-second-time_a6b33e00f5854ea63b18eae1e"
+        }
+      ]
+    },
+    {
       "slug": "2026-12-29-us-defends-cuba-strikes-un-russia-china-condemn",
       "beat": "defense-aviation",
       "headline": "U.S. defends Cuba strikes at U.N., citing drone threat as Russia and China object",

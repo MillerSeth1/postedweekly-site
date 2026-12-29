@@ -120,10 +120,11 @@
       "date": "2026-12-29",
       "file": "news/2026-12-29.html",
       "data": "news/data/2026-12-29.json",
-      "article_count": 6,
+      "article_count": 7,
       "brief_count": 5,
-      "headline_count": 11,
+      "headline_count": 12,
       "articles": [
+        "news/2026-12-29-senate-democrats-demand-halt-cuba-strikes-allies.html",
         "news/2026-12-29-us-defends-cuba-strikes-un-russia-china-condemn.html",
         "news/2026-12-29-un-chief-condemns-cuba-strikes-travel-advisory-level-3.html",
         "news/2026-12-29-faa-extends-cuba-flight-ban-tuesday-afternoon-poll.html",
