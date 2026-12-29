@@ -2,6 +2,76 @@
   "date": "2026-12-28",
   "articles": [
     {
+      "slug": "2026-12-28-un-security-council-cuba-meeting-trump-further-action",
+      "beat": "defense-aviation",
+      "headline": "U.N. Security Council meets Tuesday on Cuba strike as President Trump weighs more action",
+      "deck": "The 15-member council takes up the U.S. strike on Havana at 10 a.m. Eastern on Tuesday, Dec. 29, while President Trump says further military steps remain possible.",
+      "summary": "The U.N. Security Council will hold an emergency meeting on the U.S. strike on Cuba at 10 a.m. Eastern (8 a.m. Arizona time) on Tuesday, Dec. 29, according to a U.N. media alert. President Trump said Monday the United States is prepared to go further if Cuba does not give the answers he wants, while the Pentagon said it had planned for a Cuban response that never came.",
+      "date": "2026-12-28",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Fifteen nations on the U.N. Security Council will gather in New York at 10 a.m. Eastern on Tuesday, Dec. 29, for an emergency session on Monday's U.S. strike on Havana, according to a U.N. media alert reported by Xinhua. In Arizona, that is 8 a.m.",
+            "The session sits under the council's standing agenda item on threats to international peace and security. It was scheduled as President Trump signaled the strike may not be the last. \"If they don't come up with the right answers, we're not finished,\" President Trump said Monday, according to The Guardian, later adding that \"we may go all the way.\""
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "For now the standoff is playing out in statements and at the United Nations, not in an exchange of fire. Still, the president's remarks leave room for more U.S. military action about 100 miles from Florida.",
+            "Travelers should know the FAA ban on U.S. flights over Cuba runs until 7 a.m. Arizona time Tuesday. The U.S. Embassy in Havana has also paused routine consular services until Jan. 1, 2027, keeping only emergency help, CiberCuba reported."
+          ]
+        },
+        {
+          "heading": "The Pentagon planned for a Cuban response that did not come",
+          "paragraphs": [
+            "Joint Chiefs Chairman General Dan Caine told reporters in Palm Beach that the mission had four goals: wipe out Cuba's drone weapons, protect the U.S. naval base at Guantanamo Bay, stand ready to pull embassy staff out of Havana, and prepare for whatever followed, CiberCuba reported.",
+            "No evacuation took place because Cuba did not strike back. General Caine said no threat had materialized \"so far.\" He said the four F-35A jets flew at night, on a weekend and in poor weather to lower the risk to civilians. Cuban President Miguel Díaz-Canel has said one person was hurt."
+          ]
+        },
+        {
+          "heading": "The White House points to shipping lanes",
+          "paragraphs": [
+            "Mike Waltz, who is set to become White House press secretary, gave another reason on Fox News: protecting U.S. exports of liquefied natural gas that move through the Straits of Florida near Havana. He said the administration would not let Cuba become \"the Houthis of the Caribbean,\" The Guardian reported.",
+            "Senator Mark Warner and Representative Jim Himes, who are in line to chair the intelligence panels in each chamber in 2027, said after a briefing that they saw no sign of an imminent threat that justified the strike."
+          ]
+        },
+        {
+          "heading": "Allies and rivals alike urge restraint",
+          "paragraphs": [
+            "European Union foreign policy chief Kaja Kallas said the U.S. use of force raised serious questions about its legal basis, and European Commission President Ursula von der Leyen called for restraint and quick de-escalation.",
+            "French President Emmanuel Macron said the strike broke international law. The Kremlin called it aggression, China's foreign ministry pledged support for Cuban sovereignty, and both the British government and Australian Prime Minister Anthony Albanese urged that escalation be avoided.",
+            "U.N. Secretary-General António Guterres has said the strike violated the U.N. Charter. Cuba's U.N. ambassador, Ernesto Soberón Guzmán, told reporters that council members must act firmly to defend a member state's right to peace, Xinhua reported."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "The council meets at 8 a.m. Arizona time Tuesday. Watch whether any member puts forward a resolution and how the United States answers, since as a permanent member it can veto one. The FAA airspace notice is set to expire an hour earlier, and Cuba has not given a firm date for U.S. diplomats to leave.",
+            "Earlier coverage: [Cuban President Díaz-Canel says the U.S. government seeks to \"exterminate\" Cuba](https://postedweekly.com/news/2026-12-28-diaz-canel-us-seeks-to-exterminate-cuba-state-tv.html)."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Xinhua",
+          "title": "UN Security Council to hold emergency meeting on Cuba",
+          "url": "https://english.news.cn/20261229/dfc64e7240c64f0c862016c198cddb3e/c.html"
+        },
+        {
+          "name": "The Guardian",
+          "title": "US 'may go all the way', says Trump as world leaders condemn strikes on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+        },
+        {
+          "name": "CiberCuba",
+          "title": "The Pentagon prepared to evacuate staff from its embassy in Havana, reveals General Caine",
+          "url": "https://en.cibercuba.com/noticias/2026-12-28-u1-e208512-s27061-nid349416-pentagono-preparo-evacuar-al-personal-embajada"
+        }
+      ]
+    },
+    {
       "slug": "2026-12-28-diaz-canel-us-seeks-to-exterminate-cuba-state-tv",
       "beat": "defense-aviation",
       "headline": "Cuban President Díaz-Canel says the U.S. government seeks to \"exterminate\" Cuba",
