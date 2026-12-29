@@ -935,5 +935,18 @@ def refresh_homepage():
         print(f"homepage not rebuilt: {exc}")
 
 
+def refresh_preview_images():
+    """Give every article page its own social/search preview image (og_preview.py)."""
+    import sys as _sys
+    if SITE not in _sys.path:
+        _sys.path.insert(0, SITE)
+    try:
+        import og_preview
+        og_preview.refresh_after_build()
+    except Exception as exc:
+        print(f"preview images not updated: {exc}")
+
+
 if __name__ == "__main__":
     main()
+    refresh_preview_images()
