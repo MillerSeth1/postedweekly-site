@@ -2,6 +2,66 @@
   "date": "2026-12-28",
   "articles": [
     {
+      "slug": "2026-12-28-american-airlines-pauses-cuba-flights-through-new-years",
+      "beat": "defense-aviation",
+      "headline": "American Airlines halts Cuba flights through New Year's Day after Havana strike",
+      "deck": "The largest U.S. carrier serving Cuba does not expect normal service to return until Saturday, Jan. 2, even if federal regulators reopen the island's airspace sooner.",
+      "summary": "American Airlines said Monday, Dec. 28, that it is pausing its flights to and from Cuba through New Year's Day and expects to resume normal operations on Jan. 2, 2027. Other U.S. airlines also canceled Cuba service, and Miami International Airport reported delays affecting passengers on other routes.",
+      "date": "2026-12-28",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Travelers counting on American Airlines to get them to or from Cuba will be without those flights for the rest of 2026. The airline said late Monday, Dec. 28, that its suspension lasts until 11:59 p.m. Eastern time on Friday, Jan. 1, 2027, according to CBS News.",
+            "American has more flights between the United States and Cuba than any other U.S. airline, and it canceled all 24 of its Cuba flights on Monday after U.S. forces struck Havana before dawn, CNBC reported. The carrier expects regular service to return Saturday, Jan. 2."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "The FAA's current ban is due to end at 9 a.m. Eastern (7 a.m. Arizona time) on Tuesday, Dec. 29. That deadline does not mean American will start flying to Cuba again then. Passengers booked on the airline should plan around a pause that runs nearly four days longer.",
+            "American has waived change fees for Cuba trips and for some flights to other destinations, including Tulum, Mexico, and Ocho Rios, Jamaica, CBS News and CNBC reported. American also advised passengers on other Caribbean and Latin American routes to check for delays or cancellations before going to the airport."
+          ]
+        },
+        {
+          "heading": "The airline's return depends on the FAA",
+          "paragraphs": [
+            "Federal regulators extended their restriction Monday because ongoing military activity posed a risk to flight safety. The FAA also recommended that Canadian airlines stay away, CNBC reported.",
+            "American said it is reviewing the risks under its usual safety procedures while watching for a chance to operate safely in Cuban airspace, CBS News reported. The airline is routing some flights around the closed area, as it did for aircraft already in the air when the restriction began.",
+            "President Trump said Monday that the U.S. strike destroyed drones and other weapons. Cuba severed diplomatic relations with the United States later that day. [Our earlier report](https://postedweekly.com/news/2026-12-28-un-security-council-cuba-meeting-trump-further-action.html) covers the U.N. Security Council's emergency meeting scheduled for Tuesday."
+          ]
+        },
+        {
+          "heading": "Other airlines and Miami passengers are affected too",
+          "paragraphs": [
+            "Southwest Airlines is keeping its only Cuba route, between Tampa and Havana, on hold Tuesday, CNBC reported. Delta Air Lines canceled its Monday round trip between Miami and Havana and said its detours around Cuba could lengthen other Caribbean flights, according to CBS News.",
+            "Miami International Airport said the restrictions delayed flights that were not going to Cuba. Baggage arrived late, and passengers waited longer to rebook, the airport said in statements reported by both outlets.",
+            "CNBC reported that the airport was opening an area for stranded travelers.",
+            "The disruption comes after a year of reduced service. CNBC cited Cirium aviation data showing 941 flights scheduled into and out of Cuba this December, compared with 1,688 in December 2025. Airlines had already cut back as fuel shortages limited operations."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "The first decision to watch is whether the FAA extends its airspace restriction beyond 7 a.m. Arizona time Tuesday. If the airspace reopens, passengers would still need confirmation from their own airline about when flights will return.",
+            "After that, watch for Delta and Southwest to announce their schedules for later in the week, and for American to confirm whether its full Cuba service will resume on Jan. 2."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+          "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
+        },
+        {
+          "name": "CBS News",
+          "title": "American Airlines, Delta cancel Cuba flights after FAA airspace ban amid U.S. strikes",
+          "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/"
+        }
+      ]
+    },
+    {
       "slug": "2026-12-28-un-security-council-cuba-meeting-trump-further-action",
       "beat": "defense-aviation",
       "headline": "U.N. Security Council meets Tuesday on Cuba strike as President Trump weighs more action",
