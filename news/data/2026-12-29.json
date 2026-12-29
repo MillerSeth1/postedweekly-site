@@ -2,6 +2,87 @@
   "date": "2026-12-29",
   "articles": [
     {
+      "slug": "2026-12-29-house-democrats-jan-5-war-powers-vote-cuba",
+      "beat": "defense-aviation",
+      "headline": "House Democrats set Jan. 5 war powers vote to limit further U.S. strikes on Cuba",
+      "deck": "Democrats plan a joint resolution with the Senate that would go to President Trump, with a veto requiring two-thirds of both chambers to overcome.",
+      "summary": "House Democrats are aiming for a Tuesday, Jan. 5, 2027, floor vote on a joint resolution with the Senate to prohibit U.S. military hostilities against Cuba. If both chambers pass it, President Trump could sign or veto the measure.",
+      "date": "2026-12-29",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Members of the new Congress take office on Sunday, Jan. 3, and Democrats are targeting Tuesday, Jan. 5, for a House floor vote on prohibiting U.S. military hostilities against Cuba. Democrats will hold majorities in both chambers when it convenes, the New York Post reported.",
+            "The proposal follows U.S. airstrikes on Havana early Monday, Dec. 28. Politico first reported the target date, and the New York Post confirmed it."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "The planned vote would put each participating representative on record about limits on military action. For American taxpayers, Senate Democrats have also asked what the operation cost and which munitions were used, The Well News reported.",
+            "A House vote alone would not change the law. As a joint resolution, the measure would first need approval from both the House and the Senate and would then go to President Trump, who could sign or veto it."
+          ]
+        },
+        {
+          "heading": "Democrats choose a joint resolution with the Senate",
+          "paragraphs": [
+            "Representative Gregory Meeks of New York, who is due to chair the House Foreign Affairs Committee, said Tuesday that Democrats will pursue a joint resolution together with the Senate, Common Dreams reported. A joint resolution can carry the force of law, while a concurrent resolution is not sent to the president.",
+            "\"Yes, we expect him to veto it,\" Representative Gregory Meeks told MS NOW, according to Common Dreams, referring to President Trump.",
+            "House Democratic Leader Hakeem Jeffries announced the broader plan on Monday, as [Posted Weekly reported that day](/news/2026-12-28-democrats-war-powers-resolution-cuba-strikes-congress.html). \"Next week, House Democrats will advance a war powers resolution to prohibit military hostilities against Cuba while keeping our promise to end the failed war in the Middle East,\" House Democratic Leader Hakeem Jeffries posted, according to the New York Post."
+          ]
+        },
+        {
+          "heading": "Democrats and Republicans differ over the threat",
+          "paragraphs": [
+            "On Tuesday, 18 Senate Democrats, including Senate Democratic Leader Chuck Schumer, sent President Trump a letter seeking an end to any further military action and answers about the strikes, as [Posted Weekly reported earlier today](/news/2026-12-29-senate-democrats-demand-halt-cuba-strikes-allies.html). The senators wrote that Cuba poses no imminent threat, according to The Well News.",
+            "President Trump said the strikes were aimed at drones and missiles that endangered U.S. security, BBC reported. Secretary of State Marco Rubio said it was \"simply intolerable\" for Cuba to have sophisticated offensive drones 90 miles from the United States, according to CBS News.",
+            "Most Republicans defended the operation, CBS News reported. Senator John Thune, the Senate Republican leader, cited Cuba's alignment with adversaries and wrote that \"neutralizing any threat posed by them is a national security imperative.\"",
+            "Representative Jim Jordan of Ohio, the incoming House Republican leader, wrote: \"A communist regime just 90 miles from the United States cannot be allowed to possess weapons that threaten our country,\" according to CBS News. Some Republicans questioned the decision, including Republican Senator John Curtis of Utah, who wanted the administration to justify acting before Congress authorized anything, CBS News reported."
+          ]
+        },
+        {
+          "heading": "Overriding a veto takes two-thirds of each chamber",
+          "paragraphs": [
+            "If President Trump vetoes the measure, Congress could still enact it only with two-thirds majorities in both the House and the Senate, The Well News reported. The same outlet reported that Democrats lack those supermajorities.",
+            "The War Powers Resolution of 1973 separately limits the use of U.S. forces in hostilities to 60 days unless Congress declares war or approves the action, with a possible 30 additional days to withdraw troops, The Well News reported. CBS News reported that the Trump administration regards that law as unconstitutional."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Senate Democrats asked for the administration's answers by Monday, Jan. 4, the day after the new Congress begins and the day before the targeted House vote, according to The Well News. Near the end of January, the Senate Foreign Relations Committee may also question Secretary of State Marco Rubio: Senator Chris Coons, the committee's incoming Democratic chair, has requested that appearance, CBS News reported."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "New York Post",
+          "title": "US strikes Cuba live updates: Mike Waltz fires back after UN Security Council attacks US on Havana strikes",
+          "url": "https://nypost.com/2026/12/29/us-news/us-attacks-havana-cuba-live-updates/"
+        },
+        {
+          "name": "Common Dreams",
+          "title": "Democrats Urged to Pass Cuba War Powers Resolution That Trump Can't Veto",
+          "url": "https://www.commondreams.org/news/cuba-war-powers-resolution"
+        },
+        {
+          "name": "CBS News",
+          "title": "Democrats call Cuba strikes \"reckless\" and urge war powers vote. Most — but not all — Republicans side with Trump.",
+          "url": "https://www.cbsnews.com/news/cuba-strikes-trump-havana-congress-reactions-war-powers/"
+        },
+        {
+          "name": "BBC News",
+          "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo"
+        },
+        {
+          "name": "The Well News",
+          "title": "Democrats Ready War Powers Fight Over Cuba",
+          "url": "https://www.thewellnews.com/congress/democrats-ready-war-powers-fight-over-cuba/"
+        }
+      ]
+    },
+    {
       "slug": "2026-12-29-faa-narrows-cuba-flight-ban-eastern-cuba",
       "beat": "defense-aviation",
       "headline": "FAA ends Havana flight ban but keeps eastern Cuba off-limits to U.S. planes",
