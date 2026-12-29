@@ -93,10 +93,11 @@
       "date": "2026-12-28",
       "file": "news/2026-12-28.html",
       "data": "news/data/2026-12-28.json",
-      "article_count": 10,
+      "article_count": 11,
       "brief_count": 5,
-      "headline_count": 15,
+      "headline_count": 16,
       "articles": [
+        "news/2026-12-29-us-intelligence-cuba-drone-threat-doubt.html",
         "news/2026-12-28-american-airlines-pauses-cuba-flights-through-new-years.html",
         "news/2026-12-28-un-security-council-cuba-meeting-trump-further-action.html",
         "news/2026-12-28-diaz-canel-us-seeks-to-exterminate-cuba-state-tv.html",

@@ -2,6 +2,98 @@
   "date": "2026-12-28",
   "articles": [
     {
+      "slug": "2026-12-29-us-intelligence-cuba-drone-threat-doubt",
+      "beat": "defense-aviation",
+      "headline": "U.S. intelligence questions Cuban drone threat as strikes face scrutiny",
+      "deck": "Officials who spoke on condition of anonymity described Cuba's drone technology as outdated, while the administration says the island's weapons justified striking first.",
+      "summary": "U.S. intelligence does not show that Cuba can attack the United States with drones, two U.S. officials told Reuters, and administration officials told lawmakers there was no imminent Cuban attack, according to ABC News. The administration maintains that Cuba's weapons were a threat and has left open the possibility of more strikes.",
+      "date": "2026-12-29",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Two U.S. officials told Reuters that American intelligence has not shown Cuba to be capable of attacking the United States with drones. Those officials described the island's drone technology as outdated. President Trump gave a different assessment when explaining Monday's strikes on Havana, saying Cuba posed a \"direct threat.\"",
+            "The conflicting accounts come hours before the U.N. Security Council is scheduled to hold an emergency meeting on the strikes at 10 a.m. Eastern time (8 a.m. Arizona time) Tuesday, Dec. 29."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Americans planning trips to Cuba now face a higher warning from the State Department. It moved Cuba from Level 2 to Level 3, \"reconsider travel,\" and warned about possible unrest, ABC News and NBC News reported.",
+            "The FAA restriction on U.S. flights through Cuban airspace, notice A0060/26, expires at 7 a.m. Arizona time today. CNN reported that regulators have not said whether they will extend it. Check with your airline before traveling; [our earlier report](https://postedweekly.com/news/2026-12-28-american-airlines-pauses-cuba-flights-through-new-years.html) covers American Airlines' longer pause."
+          ]
+        },
+        {
+          "heading": "Lawmakers were told no Cuban attack was imminent",
+          "paragraphs": [
+            "Administration officials told congressional leaders that there was no evidence Cuba was about to attack, ABC News reported, citing multiple sources familiar with the conversations. Those officials maintained that having Cuban drones and other offensive weapons so near the United States was enough reason to strike first, the sources said.",
+            "Secretary of State Marco Rubio told lawmakers during a Monday briefing that a preventive strike does not require proof of an immediate threat, ABC News reported. NBC News separately reported that President Trump said on Monday there was no evidence of Cuban plans to attack, while arguing that Cuba's stock of weapons pointed to a possible future attack."
+          ]
+        },
+        {
+          "heading": "Administration cites risks to the homeland",
+          "paragraphs": [
+            "President Trump described Cuba's weapons program as a \"new and deadly threat\" and said Monday's operation aimed to destroy drones and other arms, Reuters reported. President Trump also alleged that the island was used for espionage against the U.S.",
+            "Reuters reported that Ambassador Mike Waltz of the U.S. mission to the U.N. defended the strike as a necessary step to protect the homeland. In a Fox News interview, Ambassador Mike Waltz said \"all options are on the table,\" leaving open the possibility of further attacks.",
+            "Some Republican lawmakers defended that reasoning to ABC News, citing Cuba's ties with Russia and China and accusing Cuba of sponsoring terrorism. Lawmakers from both parties, however, said officials had not given them a full account of what Cuba's drones could do, ABC News reported."
+          ]
+        },
+        {
+          "heading": "Cuba and outside experts dispute the threat",
+          "paragraphs": [
+            "Cuban President Miguel Díaz-Canel said Cuba has no offensive weapons meant for striking the United States, according to Reuters and NBC News. Cuban Ambassador Ernesto Soberón Guzmán, who represents Cuba at the U.N., told ABC News that Cuba had \"never\" planned such an attack.",
+            "Defense experts interviewed by NBC News said the drones shown in photos released by the administration appeared to have limited speed and range. Some of those experts said the U.S. naval base at Guantanamo Bay, on Cuba's southeastern coast, could still be at risk if fighting escalated. The CIA declined to comment to NBC News on Cuba's drones or the intelligence about them."
+          ]
+        },
+        {
+          "heading": "Congress and neighboring countries respond",
+          "paragraphs": [
+            "House Minority Leader Hakeem Jeffries said House Democrats will move forward next week with a war powers resolution, a measure meant to stop further U.S. military action against Cuba, Reuters and NBC News reported.",
+            "Brazil, Canada and Mexico jointly called on the United States to avoid more military action and respect Cuban sovereignty, Reuters and NBC News reported."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Traveler conditions could change this morning if the FAA lifts or extends its restriction. An hour after it expires, the Security Council meets at the request of Russia and China, according to CNN.",
+            "Reuters reported that President Trump said Secretary of State Marco Rubio was due to talk with senior Cuban officials Tuesday. On Monday, Cuban officials denied holding talks with the U.S. Next week, attention shifts to the House Democrats' war powers resolution."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Citizen (Reuters)",
+          "title": "Trump faces mounting questions over Cuba strikes as US weighs next steps",
+          "url": "https://www.thecitizen.co.tz/tanzania/news/international/trump-faces-mounting-questions-over-cuba-strikes-as-us-weighs-next-steps-11263590"
+        },
+        {
+          "name": "ABC News",
+          "title": "Trump officials told lawmakers no evidence of imminent Cuba attack: Sources",
+          "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban?id=139205514&entryId=139225110"
+        },
+        {
+          "name": "ABC News",
+          "title": "Cuba 'never' made plans to attack US: Cuban ambassador",
+          "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban?id=139205514&entryId=139218891"
+        },
+        {
+          "name": "ABC News",
+          "title": "Cuba strike live updates: UN Security Council expected to hold meeting Tuesday",
+          "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+        },
+        {
+          "name": "NBC News",
+          "title": "U.S. launches ‘precision’ strike against Cuba, Trump says",
+          "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
+        },
+        {
+          "name": "CNN",
+          "title": "What's next for Cuba? Trump says US may go further but faces calls for restraint",
+          "url": "https://www.cnn.com/2026/12/29/politics/live-news/us-cuba-strikes-fallout"
+        }
+      ]
+    },
+    {
       "slug": "2026-12-28-american-airlines-pauses-cuba-flights-through-new-years",
       "beat": "defense-aviation",
       "headline": "American Airlines halts Cuba flights through New Year's Day after Havana strike",
@@ -439,7 +531,7 @@
           "heading": "",
           "paragraphs": [
             "Diplomatic relations between Washington and Havana, restored in July 2015, ended again on Monday, Dec. 28, hours after U.S. warplanes hit a naval shipyard in the Cuban capital.",
-            "Cuban Foreign Minister Bruno Rodríguez Parrilla said at a Havana news conference that his government was severing diplomatic relations with the United States. He said a firm deadline would be set for U.S. diplomatic staff to leave Cuba, without giving a date, and that Cuba was suspending flights returning Cuban migrants from the U.S."
+            "At a news conference in Havana, Cuban Foreign Minister Bruno Rodríguez Parrilla announced that his government was severing diplomatic relations with the United States. He said a firm deadline would be set for U.S. diplomatic staff to leave Cuba, without giving a date, and that Cuba was suspending flights returning Cuban migrants from the U.S."
           ]
         },
         {

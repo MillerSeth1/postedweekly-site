@@ -216,8 +216,8 @@
   },
   "2026-12-28-cuba-severs-diplomatic-ties-us-diplomats-ordered-out-havana": {
     "published": "2026-12-28T13:15:06-07:00",
-    "modified": "2026-12-28T13:16:27-07:00",
-    "content_sha1": "25f13a349446730b9a6f0015d7f0987a972db7bd"
+    "modified": "2026-12-29T04:21:29-07:00",
+    "content_sha1": "f6c2bd2f8d17ef5beaec4894138be214a9df5f01"
   },
   "2026-12-28-miami-celebrates-havana-braces-after-us-strike-on-cuba": {
     "published": "2026-12-28T14:37:14-07:00",
@@ -243,5 +243,10 @@
     "published": "2026-12-28T20:01:18-07:00",
     "modified": "2026-12-28T20:01:18-07:00",
     "content_sha1": "99686a4734359b49f1a89575ec077784a93c84ed"
+  },
+  "2026-12-29-us-intelligence-cuba-drone-threat-doubt": {
+    "published": "2026-12-29T04:20:14-07:00",
+    "modified": "2026-12-29T04:20:14-07:00",
+    "content_sha1": "210b39a5253889b73a7e2e6d9bd4f2ad308c72da"
   }
 }
