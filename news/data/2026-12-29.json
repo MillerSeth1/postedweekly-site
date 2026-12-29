@@ -2,6 +2,88 @@
   "date": "2026-12-29",
   "articles": [
     {
+      "slug": "2026-12-29-us-defends-cuba-strikes-un-russia-china-condemn",
+      "beat": "defense-aviation",
+      "headline": "U.S. defends Cuba strikes at U.N., citing drone threat as Russia and China object",
+      "deck": "Washington says Iran helped Cuba amass weapons like those used by Yemen's Houthis, but the evidence remains in dispute as President Trump prepares to meet Latin American allies.",
+      "summary": "Ambassador Mike Waltz defended Monday's U.S. strikes on Cuba at the U.N. Security Council on Tuesday, while Russia's and China's ambassadors criticized the action. A U.S. official told CNN that the strikes are expected to dominate President Trump's meeting with Latin American allies Tuesday evening.",
+      "date": "2026-12-29",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "The safety of millions of people in Florida and of ships in the Gulf of Mexico was central to the U.S. defense of its Cuba strikes at the U.N. Security Council on Tuesday. Russia's and China's representatives rejected Washington's justification, leaving the council's major powers divided over Monday's attack."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "The dispute over evidence affects how the public can judge the risk to Florida residents and to ships carrying goods through the Gulf. It also bears on whether the U.S. government can make a convincing case for any further strikes against Cuba.",
+            "For travelers, the State Department's Level 3 advisory tells Americans to reconsider trips to Cuba, CNN reported. The Federal Aviation Administration's ban on U.S. airline flights in the Havana area lasts until noon Arizona time Tuesday, which is 2 p.m. Eastern.",
+            "Separately, American Airlines will not fly its Cuba routes at least until after Jan. 1, CBS News Miami reported. Passengers should confirm their flights with the airline before heading to the airport."
+          ]
+        },
+        {
+          "heading": "U.S. ambassador compares Cuba to Yemen's Houthis",
+          "paragraphs": [
+            "Ambassador Mike Waltz, the U.S. representative to the U.N., told the council that Cuba had been \"stockpiling the same technology\" that Iran-backed Houthi fighters used against ships in the Red Sea, CNN reported. Ambassador Mike Waltz said Iran \"aided\" Havana.",
+            "Ambassador Mike Waltz said President Trump \"would not allow a tottering, destabilizing, failed state of the Cuban regime to become the Houthis of the Caribbean.\"",
+            "Ambassador Mike Waltz held up maps and photos and said they showed Cuban weapons, CNN reported. Ambassador Mike Waltz said Cuba endangered Gulf shipping routes and, in Florida, millions of civilians. Ambassador Mike Waltz also named nuclear power plants and military headquarters among the places under threat.",
+            "\"Yesterday President Trump did his duty,\" Ambassador Mike Waltz said. \"He acted to protect the American homeland from a growing offensive military threat, just 90 miles off of … Florida.\""
+          ]
+        },
+        {
+          "heading": "Experts question Cuba's ability to threaten shipping",
+          "paragraphs": [
+            "CNN reported that publicly available material does not show that Cuba has sea-going drones capable of endangering commercial vessels. The network said Cuba's navy is small and lacks fuel, and that Cuba has no history of threatening shipping.",
+            "According to CNN, military experts doubt that drones pictured in images released by the administration pose a serious threat to the U.S. AP reported similar doubts among weapons experts. President Miguel Díaz-Canel's government denies the U.S. allegations, AP reported."
+          ]
+        },
+        {
+          "heading": "Russia and China call for a different course",
+          "paragraphs": [
+            "Ambassador Vasily Nebenzya of Russia said Moscow \"categorically condemns this premeditated, entirely unprovoked and unlawful use of force,\" CNN reported. Ambassador Vasily Nebenzya said Cuba had no offensive weapons intended for an attack on the United States and that the White House had failed to provide proof of any such plans.",
+            "Ambassador Fu Cong of China urged Washington to \"avoid further escalation of tensions, and return to the right path of dialogue and cooperation.\" Ambassador Fu Cong placed the Cuba strikes alongside the U.S. use of military force against Venezuela and Iran earlier this year and questioned whether those actions respected the sovereignty of other countries."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "President Trump hosts the Shield of the Americas meeting Tuesday evening at Mar-a-Lago. A U.S. official told CNN that Cuba is expected to be the main topic and that the visiting leaders are expected to express support for the strikes.",
+            "Expected guests include President Nayib Bukele of El Salvador, President Javier Milei of Argentina and Colombian Vice President José Manuel Restrepo, CNN reported. The expected attendees also include the leaders of Bolivia, Panama and Trinidad and Tobago, along with the Dominican Republic's leader.",
+            "By noon Arizona time Tuesday, the FAA is set to let its flight ban expire unless it extends it again. Then, on Sunday, Jan. 3, a new Congress begins under Democratic control. Senator Tim Kaine said Democrats plan to push war powers resolutions restricting military action, NPR reported."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNN",
+          "title": "Cuba strike latest: UN Security Council meets to discuss US attack",
+          "url": "https://www.cnn.com/2026/12/29/politics/live-news/us-cuba-strikes-fallout"
+        },
+        {
+          "name": "The Straits Times (Reuters)",
+          "title": "UN urges restraint after US strikes on Cuba",
+          "url": "https://www.straitstimes.com/world/un-chief-calls-for-restraint-at-security-council-meeting-on-cuba-strikes"
+        },
+        {
+          "name": "The Journal (Associated Press)",
+          "title": "Top UN body debates US strike on Cuba as world leaders condemn it and call for restraint",
+          "url": "https://www.the-journal.com/articles/associated-press/critics-around-the-globe-rebuke-us-attack-on-cuba-as-trump-seeks-to-reassert-american-dominance/"
+        },
+        {
+          "name": "CBS News Miami",
+          "title": "Flights from MIA to Cuba canceled as FAA extends airspace restrictions due to safety concerns",
+          "url": "https://www.cbsnews.com/miami/news/cuba-flights-airspace-restrictions-mia-december-2026/"
+        },
+        {
+          "name": "NPR",
+          "title": "U.N. Security Council to hold emergency meeting on Trump’s Cuba attack",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+        }
+      ]
+    },
+    {
       "slug": "2026-12-29-un-chief-condemns-cuba-strikes-travel-advisory-level-3",
       "beat": "defense-aviation",
       "headline": "U.N. chief condemns U.S. strikes on Cuba as State Department raises travel warning",
