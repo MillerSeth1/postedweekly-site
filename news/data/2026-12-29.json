@@ -2,6 +2,91 @@
   "date": "2026-12-29",
   "articles": [
     {
+      "slug": "2026-12-29-rubio-call-castro-grandson-cuba-deal-warning",
+      "beat": "defense-aviation",
+      "headline": "Secretary Rubio seeks Cuba deal through Castro's grandson, warns of more strikes",
+      "deck": "Cuban officials have denied holding talks with Washington, and Havana says it will not negotiate under pressure.",
+      "summary": "Secretary of State Marco Rubio spoke on Dec. 28 with Raúl Guillermo Rodríguez Castro, whose grandfather is former Cuban President Raúl Castro, saying the U.S. still wants a deal and warning of further military action without progress. Cuban leaders have denied that conversations took place.",
+      "date": "2026-12-29",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "A short phone call on Dec. 28 carried two messages from the United States to Cuba: Washington still wanted a deal, and further talks would need to make progress to avoid possible new military action.",
+            "Secretary of State Marco Rubio made the call to Raúl Guillermo Rodríguez Castro, whose grandfather is former Cuban President Raúl Castro, USA TODAY reported. The conversation followed U.S. strikes on Havana that day.",
+            "The New York Times first reported the call, and a source familiar with the conversation confirmed it to USA TODAY. USA TODAY described it as the first known call between the Trump administration and Havana since the strikes, and the first confirmed conversation between intermediaries for the two governments since talks stalled earlier this year."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "For Americans trying to understand the conflict, the practical question is whether diplomacy leads to an agreement or the U.S. takes further military action. The two governments give conflicting accounts of whether they are talking, and none of the reports on the call describe an agreement.",
+            "Any future deal could affect who controls major parts of Cuba's economy. USA TODAY previously reported that the administration pursued an economic arrangement covering ports, energy, mining and tourism, and pressed Cuban leaders to give up control of major state-owned industries. Cuba resisted a complete transfer."
+          ]
+        },
+        {
+          "heading": "President Trump says U.S. reserves all options",
+          "paragraphs": [
+            "On Tuesday, Dec. 29, President Trump hosted a dinner at Mar-a-Lago for Latin American countries in his coalition against drug cartels. President Trump said Secretary Rubio \"has been dispatched to deliver our terms\" and was speaking with the Cubans daily and hourly, according to USA TODAY. \"We reserve all options to defend our country,\" President Trump added.",
+            "President Trump also said, \"We're going to continue on, we're going to have a free Cuba,\" USA TODAY reported. Referring to U.S. policy toward the region, he said Washington would never seek permission to defend itself and would use whatever means necessary to advance its \"new and strengthened Monroe Doctrine.\""
+          ]
+        },
+        {
+          "heading": "Cuban government denies holding talks",
+          "paragraphs": [
+            "Bloomberg reported that Raúl Guillermo Rodríguez Castro holds no official post in Cuba's Communist Party but has been a main contact for U.S. officials this year. CiberCuba reported that the two have been in contact over negotiations since January 2026 without reaching an agreement, and that The New York Times did not report how Raúl Guillermo Rodríguez Castro responded to Secretary Rubio.",
+            "On Dec. 28, Cuban Ambassador to the United Nations Ernesto Soberón Guzmán denied that Havana and Washington had spoken at any point surrounding the attack, Bloomberg reported. CiberCuba reported that Cuban Foreign Minister Bruno Rodríguez Parrilla made a similar denial.",
+            "President Miguel Díaz-Canel said that day that Cuba does not engage in dialogue \"under coercion or intimidation,\" according to The Guardian. He also said Cuba remained willing to hold constructive talks with the U.S. on equal terms that respected Cuban sovereignty, CGTN, a Chinese state broadcaster, reported."
+          ]
+        },
+        {
+          "heading": "Talks follow criticism of strikes at the United Nations",
+          "paragraphs": [
+            "The White House faced pressure to provide evidence of the threat it says justified the strikes, ABC News reported. The U.S. said its attack destroyed weapons, while Cuban Ambassador to the United Nations Ernesto Soberón Guzmán said Cuba posed no threat to the United States.",
+            "At Tuesday's U.N. Security Council meeting, British Prime Minister Andy Burnham said Britain could not support the strike, and France called it a violation of international law, ABC News reported. Several Latin American leaders at the Florida dinner expressed strong support for the strike, while Mexico and the Caribbean Community offered to mediate."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "President Trump said on Monday that Secretary Rubio had conversations planned with top Cuban figures on Monday and Tuesday, USA TODAY reported. The next signs to watch are whether the Cuban government addresses the reported call directly and whether either side announces further talks or an agreement."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "USA TODAY",
+          "title": "Rubio tells Castro's grandson US wants deal, warns of more strikes",
+          "url": "https://www.usatoday.com/story/news/world/2026/12/29/rubio-raul-castro-grandson-deal-warning/93415908007/"
+        },
+        {
+          "name": "Livemint (Bloomberg)",
+          "title": "Rubio Spoke to Castro Family Member After Strikes on Cuba",
+          "url": "https://www.livemint.com/news/us-news/rubio-spoke-to-castro-family-member-after-strikes-on-cuba-11798585899394.html"
+        },
+        {
+          "name": "CiberCuba",
+          "title": "Marco Rubio spoke with Raúl Castro's grandson after the attack on Havana, reveals The New York Times",
+          "url": "https://en.cibercuba.com/noticias/2026-12-29-u1-e135253-s27061-nid349565-rubio-advirtio-cangrejo-posibles-acciones-militares"
+        },
+        {
+          "name": "ABC News (Australia)",
+          "title": "US and Cuba clash at UN Security Council as Britain says it 'can't support' Havana strike",
+          "url": "https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Cuban president says country won’t be intimidated into talks with US - video",
+          "url": "https://www.theguardian.com/world/video/2026/dec/29/cuban-president-says-country-wont-be-intimidated-into-talks-with-us-video"
+        },
+        {
+          "name": "CGTN",
+          "title": "Cuban president rejects dialogue under coercion",
+          "url": "https://news.cgtn.com/news/2026-12-29/Cuban-president-rejects-dialogue-under-coercion-1TgdlaC2OXu/p.html"
+        }
+      ]
+    },
+    {
       "slug": "2026-12-29-house-democrats-jan-5-war-powers-vote-cuba",
       "beat": "defense-aviation",
       "headline": "House Democrats set Jan. 5 war powers vote to limit further U.S. strikes on Cuba",
