@@ -1,8 +1,8 @@
 {
   "series": "Through the Bible",
   "cadence": "Twice weekly, Sunday and Wednesday mornings",
-  "latest": "genesis-02-04-25",
-  "next": "Genesis 3:1–24",
+  "latest": "genesis-03-01-24",
+  "next": "Genesis 4:1–26",
   "studies": [
     {
       "slug": "genesis-01-01-02-03",
@@ -27,6 +27,18 @@
       "file": "bible/genesis-02-04-25.html",
       "data": "bible/data/genesis-02-04-25.json",
       "next": "Genesis 3:1–24"
+    },
+    {
+      "slug": "genesis-03-01-24",
+      "book": "Genesis",
+      "study": 3,
+      "series": "Through the Bible",
+      "passage": "Genesis 3:1–24",
+      "title": "The Fall and the First Promise: A Bible Study of Genesis 3:1–24 (KJV)",
+      "date": "2026-12-30",
+      "file": "bible/genesis-03-01-24.html",
+      "data": "bible/data/genesis-03-01-24.json",
+      "next": "Genesis 4:1–26"
     }
   ],
   "standalone": [
