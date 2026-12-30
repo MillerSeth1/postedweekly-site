@@ -2,6 +2,98 @@
   "date": "2026-12-30",
   "articles": [
     {
+      "slug": "2026-12-30-trump-rubio-cuba-terms-un-experts-condemn",
+      "beat": "defense-aviation",
+      "headline": "Cuba's future remains uncertain as U.S. and Havana clash over proposed terms",
+      "deck": "President Trump says Secretary of State Marco Rubio delivered undisclosed U.S. terms to Cuba, which Havana disputes. Ten independent U.N. experts called Monday's strikes an act of aggression.",
+      "summary": "President Trump described U.S. talks with Cuba as going well, while the Cuban government says no such talks are happening and President Miguel Díaz-Canel rejected surrender. Ten independent U.N. experts said Wednesday that the U.S. strikes on Havana violated the U.N. Charter.",
+      "date": "2026-12-30",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Ten independent U.N. experts condemned the Dec. 28 U.S. strikes on Havana on Wednesday, Dec. 30, Reuters reported from Geneva. Their statement came as Washington and Havana continued to disagree over whether the two governments are negotiating."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Washington has not made its terms public. Whether the crisis ends in a negotiated settlement or brings more U.S. strikes remains uncertain, with consequences for Cubans and for Americans traveling to the island.",
+            "The experts asked Washington to stop restricting fuel shipments and end sanctions against Cuba. They said vulnerable Cubans, especially children and pregnant women, were suffering as a result. CNN reported that some regional flights resumed from Havana late Tuesday, while Federal Aviation Administration restrictions remained in place over eastern Cuba."
+          ]
+        },
+        {
+          "heading": "President Trump describes positive talks and defends strikes",
+          "paragraphs": [
+            "Speaking Tuesday at the Shield of the Americas meeting in Florida, President Trump characterized Secretary of State Marco Rubio's contacts with Cuba as \"very good talks,\" CNN reported. President Trump said Secretary Rubio had been sent to deliver the U.S. \"terms\" and was in touch with Cuban counterparts daily and hourly.",
+            "President Trump ruled out apologizing, CNN reported, saying he would \"never apologize\" and defending force used to protect the nation. President Trump has cited a \"direct threat\" to justify striking a military facility and a naval shipyard, Reuters reported.",
+            "Secretary Rubio declined on Tuesday to identify his contacts or reveal the U.S. proposal, Latin Times reported. Secretary Rubio argued that serious diplomacy could not take place publicly and said Washington did not want \"dominion\" or \"domination\" over Cuba."
+          ]
+        },
+        {
+          "heading": "Havana denies negotiations and rules out surrender",
+          "paragraphs": [
+            "Cuban Foreign Minister Bruno Rodríguez denied that any talks were taking place, Latin Times reported. Havana announced Monday that it was severing diplomatic relations with Washington, but diplomats from both countries have stayed at their posts.",
+            "On Wednesday, President Miguel Díaz-Canel said on a radio program that Cubans would neither bow nor surrender, according to the EFE news agency in Spain's El Periódico. President Díaz-Canel said giving in would leave Cuba under a power that would humiliate the country and wipe out the achievements of its revolution.",
+            "CNN correspondent Patrick Oppmann said from Havana that Cuban officials were \"less willing to take any kind of deal\" after the strikes."
+          ]
+        },
+        {
+          "heading": "Cuban envoy says armed forces are ready to fight",
+          "paragraphs": [
+            "Cuban Ambassador to the United Nations Ernesto Soberón Guzmán told the U.N. Security Council on Tuesday that Cuba's military was in a state of \"full combat readiness,\" The Economic Times reported. Ambassador Soberón Guzmán called on other countries to help stop further U.S. military action.",
+            "Ambassador Mike Waltz, who represents the United States at the United Nations, supported the operation at the same meeting. According to the BBC, Ambassador Waltz said Cuba was building up its ability to make drones that could attack Florida and commercial ships."
+          ]
+        },
+        {
+          "heading": "Independent U.N. experts call strikes an act of aggression",
+          "paragraphs": [
+            "The experts, appointed by the U.N. Human Rights Council to work independently, described the strikes as an act of aggression that violated the U.N. Charter, the treaty governing the United Nations. They said that owning weapons is not, on its own, an armed attack or a threat.",
+            "According to Reuters, the experts said Cubans should determine their country's future without military force or foreign interference. They asked the U.S. not to carry out additional strikes."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Pope Leo has urged both governments to begin urgent dialogue, CNN reported. Further developments to watch are whether Washington publishes its proposal and whether Havana acknowledges any contact.",
+            "The House is also due to vote Tuesday, Jan. 5, on a measure that Democrats are planning to limit further U.S. military action against Cuba, as [Posted Weekly reported](/news/2026-12-29-house-democrats-jan-5-war-powers-vote-cuba.html)."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNN",
+          "title": "Live updates: Cuba ‘less willing’ to make a deal following strikes, as Trump says US has delivered ‘our terms’",
+          "url": "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout"
+        },
+        {
+          "name": "HuffPost (Reuters)",
+          "title": "UN Experts Condemn U.S. Military Strikes On Cuba",
+          "url": "https://www.huffpost.com/entry/united-nations-experts-condemn-us-military-strikes-on-cuba_n_6b35005ee4b0871b5abf2802"
+        },
+        {
+          "name": "Latin Times",
+          "title": "Rubio Won't Name His Cuba Contacts as Havana Denies Any Talks",
+          "url": "https://www.latintimes.com/rubio-cuba-contacts-proposal-secret-after-havana-strikes-603674"
+        },
+        {
+          "name": "El Periódico (EFE)",
+          "title": "Díaz-Canel insiste en que Cuba no está dispuesta a \"plegarse y rendirse o arrodillarse\" ante EEUU",
+          "url": "https://www.elperiodico.com/es/internacional/20261230/diaz-canel-cuba-rendirse-arrodillarse-eeuu-137939796"
+        },
+        {
+          "name": "The Economic Times",
+          "title": "Cuban armed forces in 'full combat readiness', envoy says at UN Security Council meeting after US strikes",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/cuban-armed-forces-in-full-combat-readiness-envoy-says-at-un-security-council-meeting-after-us-strikes/articleshow/137148010.cms"
+        },
+        {
+          "name": "BBC News",
+          "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"
+        }
+      ]
+    },
+    {
       "slug": "2026-12-30-health-law-hospital-prices-medicare-pharmacies",
       "beat": "national",
       "headline": "Medicare pharmacy coverage expands under new health law; price rules wait until 2028",
