@@ -2,6 +2,83 @@
   "date": "2026-12-30",
   "articles": [
     {
+      "slug": "2026-12-30-cuba-american-airlines-overflights-germany-dissidents",
+      "beat": "defense-aviation",
+      "headline": "American Airlines flies over Cuba again as Caribbean travelers still face disruption",
+      "deck": "Two American Airlines flights crossed Cuban skies on the way to Jamaica, but U.S. carriers have not resumed service to Cuba. Germany questioned the legality of Monday's U.S. strikes, and rights groups reported detentions of Cuban activists.",
+      "summary": "American Airlines made the first U.S. carrier flights over Cuba on Wednesday since Monday's U.S. strikes, although airlines continue to suspend flights landing on the island. Germany questioned whether the strikes complied with international law, and rights groups said several Cuban activists had been detained.",
+      "date": "2026-12-30",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Passengers traveling through the Caribbean got a limited sign Wednesday, Dec. 30, that some air routes over Cuba are reopening. The Guardian reported that two American Airlines jets bound for Jamaica passed through Cuban airspace, the first time a U.S. airline had done so since the United States struck Cuba on Monday.",
+            "Flying over the island is not the same as flying into it. Those two planes were headed to another country, and U.S. airlines are still holding off on trips to Cuba itself."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Caribbean travelers may still have longer trips or delays. CNN reported that thousands of Americans may be unable to leave Cuba after airlines canceled flights serving Havana.",
+            "According to FlightGlobal, Southwest Airlines told the publication that affected customers are being informed of delays and may change or cancel their bookings without penalty."
+          ]
+        },
+        {
+          "heading": "U.S. and European regulators take different approaches",
+          "paragraphs": [
+            "A large share of regional air traffic uses Cuban skies. The Guardian cited Jamaica's tourism minister as saying that 92% of flights arriving in Jamaica cross over Cuba.",
+            "FlightGlobal reported Wednesday that the Federal Aviation Administration (FAA) narrowed its ban on Tuesday so that it covers only eastern Cuba, including the areas over Guantanamo Bay and Santiago de Cuba. FlightGlobal said that restriction was scheduled to last until noon Arizona time (2 p.m. Eastern) on Wednesday.",
+            "The European Union Aviation Safety Agency continues to recommend that airlines stay out of all Cuban airspace until Jan. 4, according to FlightGlobal. Lufthansa Group told FlightGlobal its airlines would avoid overflying Havana's airspace until that date as a precaution."
+          ]
+        },
+        {
+          "heading": "Canceled Cuba service and longer Caribbean routes continue",
+          "paragraphs": [
+            "FlightGlobal reported that Delta Air Lines canceled its Miami-to-Havana flights until Dec. 31 and warned that rerouting other Caribbean flights could add time and cause delays. American Airlines, the largest U.S. operator on Cuban routes, has reportedly suspended every flight to the island until Jan. 1.",
+            "Southwest told FlightGlobal it now expects its Tampa-Havana route to restart Jan. 2. About 20 of Southwest's other regional flights are taking detours, and the FAA has imposed some limits because those alternate routes are crowded, the airline said."
+          ]
+        },
+        {
+          "heading": "Germany questions legal basis of U.S. strikes",
+          "paragraphs": [
+            "In Berlin on Wednesday, German government spokesperson Sebastian Hille said that, based on the information available so far, Germany does not conclude that the U.S. military action complied with international law, The Guardian reported. CNN reported that German government spokesperson Sebastian Hille also pledged German support for diplomatic efforts to lower tensions.",
+            "The Guardian reported that President Trump has defended the strikes by saying Cuba had been secretly developing drones, missiles and other weapons. President Miguel Díaz-Canel said Cuban drones never threatened the United States, according to The Guardian, citing AFP.",
+            "CNN said its review of photos posted by President Trump suggested Cuba's drone program was basic and raised questions about the threat. Mexican President Claudia Sheinbaum repeated Wednesday that, in Mexico's view, Cuba posed no risk to the United States that would justify the attack, CNN reported."
+          ]
+        },
+        {
+          "heading": "Rights groups report detentions as talks face obstacles",
+          "paragraphs": [
+            "Several rights organizations said Cuban dissident Manuel Cuesta Morúa and other activists were detained after the U.S. strikes, CNN reported. According to CNN, the opposition group led by Manuel Cuesta Morúa, Council for the Democratic Transition in Cuba, released a video that appears to show him being held shortly after the early Monday strikes.",
+            "CNN Havana bureau chief Patrick Oppmann reported from Havana that Cuban officials now appear less open to reaching any agreement with Washington, CNN said. President Trump, meanwhile, described contacts between Secretary of State Marco Rubio and Cuban officials as going very well, The Guardian reported."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "The next developments for travelers are whether the FAA lets its eastern Cuba restriction expire Wednesday afternoon, whether Delta resumes its Havana flights after Dec. 31, and whether more airlines use Cuban airspace ahead of Jan. 4, the date named in Europe's advisory. Another question is the status of the detained activists."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
+        },
+        {
+          "name": "FlightGlobal",
+          "title": "Cuban and other Caribbean flights remain disrupted as FAA scales back restrictions",
+          "url": "https://www.flightglobal.com/airlines/2026/12/cuban-and-other-caribbean-flights-remain-disrupted-as-faa-scales-back-restrictions/"
+        },
+        {
+          "name": "CNN",
+          "title": "Live updates: Cuba ‘less willing’ to make a deal following strikes, as Trump says US has delivered ‘our terms’",
+          "url": "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout"
+        }
+      ]
+    },
+    {
       "slug": "2026-12-30-trump-rubio-cuba-terms-un-experts-condemn",
       "beat": "defense-aviation",
       "headline": "Cuba's future remains uncertain as U.S. and Havana clash over proposed terms",

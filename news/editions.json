@@ -146,10 +146,11 @@
       "date": "2026-12-30",
       "file": "news/2026-12-30.html",
       "data": "news/data/2026-12-30.json",
-      "article_count": 4,
+      "article_count": 5,
       "brief_count": 5,
-      "headline_count": 9,
+      "headline_count": 10,
       "articles": [
+        "news/2026-12-30-cuba-american-airlines-overflights-germany-dissidents.html",
         "news/2026-12-30-trump-rubio-cuba-terms-un-experts-condemn.html",
         "news/2026-12-30-health-law-hospital-prices-medicare-pharmacies.html",
         "news/2026-12-30-hyundai-kia-engine-settlement-owners.html",
