@@ -2,6 +2,85 @@
   "date": "2026-12-30",
   "articles": [
     {
+      "slug": "2026-12-30-cuba-faa-extends-eastern-flight-ban-new-years-day",
+      "beat": "defense-aviation",
+      "headline": "Eastern Cuba flight ban extends to New Year's Day as Havana denies U.S. talks",
+      "deck": "U.S. aviation officials prolonged restrictions over eastern Cuba on Wednesday, while a Cuban diplomat said the two governments are in communication but are not negotiating.",
+      "summary": "The Federal Aviation Administration extended its ban on flights over eastern Cuba through noon Arizona time on Friday, Jan. 1. On Wednesday, Deputy Foreign Minister Carlos Fernández de Cossío described contacts between Cuba and the United States as communication rather than negotiations.",
+      "date": "2026-12-30",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Holiday airline passengers and pilots will have to wait two more days for a change in the skies over eastern Cuba. The Federal Aviation Administration (FAA) extended its restrictions there on Wednesday, Dec. 30, through New Year's Day, according to AVweb.",
+            "The previous deadline, noon Arizona time Wednesday, has now moved to noon Arizona time on Friday, Jan. 1. That is 2 p.m. Eastern time on Jan. 1."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Anyone with a flight to or from Cuba around the New Year should confirm the booking directly with the airline. The opening of most Cuban airspace has allowed some planes to cross the island again, but U.S. airlines still are not serving Cuban airports.",
+            "CNN reported that it remains unknown whether the FAA will extend the eastern ban again."
+          ]
+        },
+        {
+          "heading": "Extended ban covers Santiago de Cuba and Guantanamo Bay",
+          "paragraphs": [
+            "AVweb reported that the FAA's latest notice to pilots, designated A0064/26, leaves Tuesday's boundaries unchanged. It bars most U.S. civil aircraft and pilots licensed by the FAA from flying at any height within that area, including over Santiago de Cuba and Guantanamo Bay.",
+            "The restriction follows U.S. military strikes around Havana on Monday. The FAA initially closed all Cuban airspace to U.S. aviation before narrowing the ban on Tuesday.",
+            "European guidance is broader. The European Union Aviation Safety Agency still recommends that the operators it oversees stay out of the entire Havana Flight Information Region, the area for which Havana manages air traffic services, through Jan. 4, AVweb reported."
+          ]
+        },
+        {
+          "heading": "Airline schedules recover unevenly across the Caribbean",
+          "paragraphs": [
+            "AVweb reported that American Airlines expects to begin flying to Cuban airports again on Jan. 2. Spain's Air Europa announced Wednesday that its Cuban flights would remain suspended until Jan. 4.",
+            "Southwest Airlines expects its round-trip service between Tampa and Havana to return on Jan. 2, both CNN and FlightGlobal reported. CNN said Southwest and Delta Air Lines told it their Cuba flights are paused through Jan. 1. Delta did not tell CNN when it would restart Miami-to-Havana service.",
+            "Some other carriers are taking a different approach. Panama's Copa Airlines said it was resuming flights to and from Cuba during daylight hours on Wednesday, CNN reported.",
+            "Detours are also affecting trips to other Caribbean countries. Southwest told FlightGlobal that about 20 of its regional flights are using slightly longer routes, and the airline said affected customers can rebook or cancel without a penalty."
+          ]
+        },
+        {
+          "heading": "Havana distinguishes communication from negotiations",
+          "paragraphs": [
+            "Cuban Deputy Foreign Minister Carlos Fernández de Cossío wrote on X on Wednesday that neither negotiations nor an organized dialogue is underway between Cuba and the United States, CNN reported. Deputy Foreign Minister Carlos Fernández de Cossío added that the two sides have communicated, as they normally do, and that Cuba is prepared to address disagreements through dialogue.",
+            "That account differs from the one President Trump gave on Tuesday. President Trump said then that Secretary of State Marco Rubio was having very good talks with Cuban officials and had been sent to present the U.S. terms, according to CNN."
+          ]
+        },
+        {
+          "heading": "President Trump's national security meeting focuses on Iran",
+          "paragraphs": [
+            "Separately, CNN reported Wednesday that President Trump was meeting with senior members of the national security team to discuss Iran, citing two administration officials. One official said the meeting included Defense Secretary Pete Hegseth and Joint Chiefs Chairman General Dan Caine.",
+            "CNN described the meeting as part of a series of discussions about the war in the Middle East, held two days after President Trump ordered the strikes on Cuba."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "The next FAA deadline is noon Arizona time on New Year's Day. American Airlines and Southwest expect to resume their Cuba flights the following day, Jan. 2, while the European advisory and Air Europa's suspension extend to Jan. 4.",
+            "Diplomatically, the question remains whether communication between Washington and Havana leads to talks that both governments recognize as negotiations."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "AVweb",
+          "title": "Restrictions Over Eastern Cuban Airspace Extended",
+          "url": "https://avweb.com/aviation-news/restrictions-over-cuba-airspace-extended/"
+        },
+        {
+          "name": "CNN",
+          "title": "Live updates: Cuba ‘less willing’ to make a deal following strikes, as Trump says US has delivered ‘our terms’",
+          "url": "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout"
+        },
+        {
+          "name": "FlightGlobal",
+          "title": "Cuban and other Caribbean flights remain disrupted as FAA scales back restrictions",
+          "url": "https://www.flightglobal.com/airlines/2026/12/cuban-and-other-caribbean-flights-remain-disrupted-as-faa-scales-back-restrictions/"
+        }
+      ]
+    },
+    {
       "slug": "2026-12-30-cuba-american-airlines-overflights-germany-dissidents",
       "beat": "defense-aviation",
       "headline": "American Airlines flies over Cuba again as Caribbean travelers still face disruption",

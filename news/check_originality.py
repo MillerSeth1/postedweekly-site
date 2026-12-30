@@ -76,7 +76,7 @@ def words_with_case(s):
     """Return list of (lower_word, original_word)."""
     s = norm_text(s)
     s = s.replace("'", "").replace("\u2019", "")
-    toks = re.findall(r"[A-Za-z0-9]+(?:[.-][A-Za-z0-9]+)*", s)
+    toks = re.findall(r"[^\W_]+(?:[.-][^\W_]+)*", s)
     out = []
     for t in toks:
         # split dotted abbreviations like U.S. into us
