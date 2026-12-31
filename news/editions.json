@@ -1,5 +1,5 @@
 {
-  "latest": "2026-12-30",
+  "latest": "2026-12-31",
   "editions": [
     {
       "date": "2026-12-23",
@@ -162,6 +162,25 @@
         "news/2026-12-30-epa-diesel-truck-warranty-rules.html",
         "news/2026-12-30-hunting-fishing-license-data-breach.html",
         "news/2026-12-30-chicago-budget-passes-taxes-fees.html"
+      ],
+      "brief_article_count": 5
+    },
+    {
+      "date": "2026-12-31",
+      "file": "news/2026-12-31.html",
+      "data": "news/data/2026-12-31.json",
+      "article_count": 3,
+      "brief_count": 5,
+      "headline_count": 8,
+      "articles": [
+        "news/2026-12-31-us-embassy-americans-consider-leaving-cuba.html",
+        "news/2026-12-31-arizona-colorado-river-cuts-2027.html",
+        "news/2026-12-31-federal-savers-match-2027.html",
+        "news/2026-12-31-california-youth-social-media-law.html",
+        "news/2026-12-31-federal-agencies-encryption-ai-warning.html",
+        "news/2026-12-31-arizona-speed-red-light-camera-limits.html",
+        "news/2026-12-31-point-reyes-cheese-listeria-recall.html",
+        "news/2026-12-31-illinois-upfront-pricing-hidden-fees.html"
       ],
       "brief_article_count": 5
     }
