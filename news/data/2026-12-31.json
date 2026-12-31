@@ -2,6 +2,86 @@
   "date": "2026-12-31",
   "articles": [
     {
+      "slug": "2026-12-31-cuba-deploys-troops-havana-new-year-warning",
+      "beat": "defense-aviation",
+      "headline": "Cuban troops and armored vehicles appear across Havana before New Year's Day",
+      "deck": "Cuban President Miguel Díaz-Canel told the public that threats persist, as the two governments continue to differ over what the U.S. strikes targeted.",
+      "summary": "Cuba increased its military presence in Havana on Thursday, with soldiers, armed vehicles and anti-aircraft weapons seen in several parts of the capital. President Miguel Díaz-Canel warned in a New Year's message that threats to the island continue.",
+      "date": "2026-12-31",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Havana residents and visitors encountered Cuban soldiers and military hardware at several key locations on Thursday, three days after U.S. forces attacked the city. Reuters reported that Cuba was raising its armed forces' visibility in the capital, according to CiberCuba, which relayed the news agency's account.",
+            "The deployment comes as Cuba prepares to mark the 68th anniversary of its revolution on Friday, Jan. 1."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Drivers in Havana faced a closure on one street next to the Interior Ministry, where guards carrying rifles were posted, CiberCuba reported, citing Reuters. Neither that reporting nor CNN's account gave a troop count or said when the units arrived.",
+            "For Americans still on the island, the wider standoff also matters. President Trump has told Congress that U.S. forces are ready to protect the U.S. Embassy and the naval base at Guantanamo Bay if Cuba escalates, The Independent reported. EFE reported Thursday that U.S. diplomats remain in Cuba while they wait for a final deadline to depart."
+          ]
+        },
+        {
+          "heading": "Soldiers and air defenses seen in central and western Havana",
+          "paragraphs": [
+            "In the Plaza de la Revolución, CiberCuba reported, Reuters witnesses saw at least one armed military vehicle together with anti-aircraft batteries, weapons designed to defend against aircraft. CNN correspondent Patrick Oppmann also shared a photo of an armored vehicle parked on the square's grass, accompanied by three uniformed service members.",
+            "Farther west, several soldiers wearing green and carrying long guns stood near Náutico, according to CiberCuba. Another military vehicle was at an important intersection in Siboney, a neighborhood where senior Cuban officials live.",
+            "Oppmann linked the movements to preparations for possible further U.S. attacks, CiberCuba reported. On Wednesday, President Miguel Díaz-Canel visited a local defense council in Havana's Diez de Octubre municipality and wrote on social media that the country was continuing to prioritize preparation."
+          ]
+        },
+        {
+          "heading": "Cuban leader calls for unity in a difficult new year",
+          "paragraphs": [
+            "In a video message for 2027, President Miguel Díaz-Canel warned that neither threats nor dangers had ended, EFE reported. He described 2026 as a hard, painful and bitter year that was ending with what he called U.S. aggression.",
+            "President Miguel Díaz-Canel accused the U.S. of wanting to control other nations' futures, while saying Cuba had learned from the past year and received solidarity from other peoples. He also recalled the 32 Cuban soldiers killed earlier in the year during a U.S. operation in Venezuela that ended with the capture of former President Nicolás Maduro, EFE reported. In a separate post, President Miguel Díaz-Canel hoped 2027 would bring greater unity."
+          ]
+        },
+        {
+          "heading": "Washington and Havana describe the targeted site differently",
+          "paragraphs": [
+            "Cuba's ambassador to the United Nations, Ernesto Soberón Guzmán, told Bloomberg Television on Wednesday that the U.S. strike hit an army \"enterprise facility,\" The Japan Times reported. Ambassador Ernesto Soberón Guzmán said Cuba has never developed or obtained offensive military power capable of attacking the United States.",
+            "President Trump said the U.S. dropped 32 bombs on a site storing air and sea attack drones that he said could reach the American coast, The Japan Times reported. Cuba reported one person injured and announced that it was cutting diplomatic ties.",
+            "In his letter to Congress, President Trump said the operation was meant to protect Americans and U.S. interests, according to The Independent. He described the strikes as limited and designed to reduce civilian casualties."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Friday's anniversary will show whether the military remains on Havana's streets during the national holiday. On Wednesday, President Miguel Díaz-Canel referred to the coming days as highly symbolic dates, according to an EFE report published by Unitel. EFE also reported Thursday that flights from Miami and Tampa were still arriving at Havana's José Martí International Airport, while U.S. diplomats awaited word on their departure."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "CiberCuba",
+          "title": "Armed military vehicles, anti-aircraft batteries, and soldiers at strategic points in Havana",
+          "url": "https://en.cibercuba.com/noticias/2026-12-31-u1-e13-s27061-nid349805-vehiculos-militares-armados-baterias-antiaereas-soldados"
+        },
+        {
+          "name": "EFE",
+          "title": "Díaz-Canel advierte a los cubanos que «ni las amenazas ni los peligros han terminado»",
+          "url": "https://efe.com/mundo/2026-12-31/diaz-canel-felicita-mensaje-fin-ano-2027/"
+        },
+        {
+          "name": "The Japan Times",
+          "title": "U.S. strike hit Cuban army ‘enterprise facility,’ envoy says",
+          "url": "https://www.japantimes.co.jp/news/2026/12/31/world/us-cuban-army-enterprise-facility/"
+        },
+        {
+          "name": "The Independent",
+          "title": "US-Cuba strikes latest: Trump warns army ready to defend Guantanamo Bay if Havana attacks",
+          "url": "https://www.independent.co.uk/news/world/americas/cuba-trump-strikes-live-updates-b3110684.html"
+        },
+        {
+          "name": "EFE via Unitel",
+          "title": "Díaz-Canel advierte a los cubanos de que \"ni las amenazas ni los peligros han terminado\"",
+          "url": "https://unitel.bo/noticias/agencias/diaz-canel-advierte-a-los-cubanos-de-que-ni-las-amenazas-ni-los-peligros-han-terminado-BL25848955"
+        }
+      ]
+    },
+    {
       "slug": "2026-12-31-us-embassy-americans-consider-leaving-cuba",
       "beat": "defense-aviation",
       "headline": "U.S. Embassy advises Americans in Cuba to consider leaving as cancellations mount",
