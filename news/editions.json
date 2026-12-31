@@ -146,10 +146,11 @@
       "date": "2026-12-30",
       "file": "news/2026-12-30.html",
       "data": "news/data/2026-12-30.json",
-      "article_count": 6,
+      "article_count": 7,
       "brief_count": 5,
-      "headline_count": 11,
+      "headline_count": 12,
       "articles": [
+        "news/2026-12-30-cuba-cia-drone-assessment-congress-notified.html",
         "news/2026-12-30-cuba-faa-extends-eastern-flight-ban-new-years-day.html",
         "news/2026-12-30-cuba-american-airlines-overflights-germany-dissidents.html",
         "news/2026-12-30-trump-rubio-cuba-terms-un-experts-condemn.html",
