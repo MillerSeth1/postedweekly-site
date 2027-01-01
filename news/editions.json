@@ -190,10 +190,11 @@
       "date": "2027-01-01",
       "file": "news/2027-01-01.html",
       "data": "news/data/2027-01-01.json",
-      "article_count": 3,
+      "article_count": 4,
       "brief_count": 4,
-      "headline_count": 7,
+      "headline_count": 8,
       "articles": [
+        "news/2027-01-01-cuba-castro-new-year-message-trump.html",
         "news/2027-01-01-rotor-act-ads-b-in-law-potomac-collision.html",
         "news/2027-01-01-trump-communist-control-act-cuba-memo.html",
         "news/2027-01-01-arizona-new-laws-licenses-motorcycles-screenings.html",

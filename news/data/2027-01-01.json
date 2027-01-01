@@ -2,6 +2,104 @@
   "date": "2027-01-01",
   "articles": [
     {
+      "slug": "2027-01-01-cuba-castro-new-year-message-trump",
+      "beat": "defense-aviation",
+      "headline": "Cubans begin 2027 under heavy security as President Trump predicts Castro family exit",
+      "deck": "Former President Raúl Castro called for unity in his first public message since the Dec. 28 U.S. strike. President Trump said he expects the Castro family to leave the island.",
+      "summary": "President Trump said on New Year's Eve that he thinks the Castro family will leave Cuba, while former President Raúl Castro issued a New Year message calling on Cubans to unite. Cuba marked 68 years since its revolution as armored vehicles and anti-aircraft guns stood in Havana.",
+      "date": "2027-01-01",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "A 21-gun salute rang out over Havana harbor at midnight, marking 68 years since the 1959 Cuban revolution. This year, the holiday arrived four days after the United States struck a naval shipyard in the capital, and Washington and Havana remained divided over Cuba's government.",
+            "President Trump told reporters on Thursday, Dec. 31, at Mar-a-Lago in Florida that he expects the Castro family to depart. \"I would think they will be leaving, yeah,\" President Trump said, according to Newsweek."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Americans with family in Cuba or plans to travel there still face an uncertain situation. The U.S. Embassy in Havana has advised U.S. citizens to \"consider departing Cuba.\" International airlines canceled flights after the strike, EL PAÍS reported.",
+            "Pilots should know that Federal Aviation Administration notice A0064/26 restricts many U.S. flights over part of eastern Cuba. A NOTAM is a notice that alerts pilots to rules or hazards in the airspace. This one is scheduled to end at 2 p.m. Eastern time (noon in Arizona) today, Jan. 1."
+          ]
+        },
+        {
+          "heading": "President Trump leaves U.S. options open",
+          "paragraphs": [
+            "President Trump did not name any family members, give a destination or set a timeline, Newsweek reported. When asked about using ground troops to free Cuba, President Trump said, \"All options are open.\"",
+            "The AFP news agency wrote that the remark appeared consistent with White House messaging that the United States would be satisfied only by a full change of government. Cuba's presidency passed from the Castro family to President Miguel Díaz-Canel in 2018.",
+            "Cuban officials had previously said the country's leaders would remain. On Monday, after the strike, Foreign Minister Bruno Rodríguez said former President Raúl Castro and President Miguel Díaz-Canel were staying in Cuba, according to Newsweek."
+          ]
+        },
+        {
+          "heading": "Former President Raúl Castro appeals for unity",
+          "paragraphs": [
+            "Former President Raúl Castro, 95, issued his first public statement since the strike in a New Year message carried by Cuban state media. He said that he had the \"conviction that a better 2027 is possible,\" Euronews and Khaleej Times reported.",
+            "Former President Raúl Castro added that, \"united by duty and principles, we will move forward and overcome all obstacles.\" His message made no reference to the U.S. attack, according to AFP.",
+            "Former President Raúl Castro left the presidency in 2018 and gave up the leadership of the Communist Party in 2021, but he remains influential.",
+            "President Miguel Díaz-Canel posted his own anniversary message on X on Friday morning. Writing in Spanish, President Miguel Díaz-Canel said the Cuban revolution reaches another anniversary amid the gravest threats and risks, but that it would never give up joy or its right to celebrate."
+          ]
+        },
+        {
+          "heading": "Havana residents celebrate alongside military patrols",
+          "paragraphs": [
+            "AFP reporters saw an armored vehicle and anti-aircraft guns on Revolution Square on Thursday, and other armored cars elsewhere in Havana. Yamirys Valle, a farmer, told AFP that she and those around her were more uneasy than at any time in their lives, but that they were not afraid."
+          ]
+        },
+        {
+          "heading": "Talks remain uncertain after the Dec. 28 strike",
+          "paragraphs": [
+            "Cuba cut diplomatic ties with the United States after the strike and deployed troops in Havana. President Trump said the targeted site held weapons that threatened the United States, a claim Cuba rejected. On Dec. 30, CNN reported that a CIA assessment found Cuban-made drones could not reach the continental United States.",
+            "President Miguel Díaz-Canel said Thursday that the two countries could address their differences through \"respectful, serious and responsible dialogue.\" That same day, President Trump also [directed a review](/news/2027-01-01-trump-communist-control-act-cuba-memo.html) of whether the Communist Control Act could be used against people and groups involved with Cuba's government."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "The next scheduled moment is the afternoon expiration of the FAA flight notice over eastern Cuba. Beyond that, watch whether the FAA extends it and whether Cuban officials respond directly to President Trump's prediction about the Castro family.",
+            "The new Congress meets on Sunday, Jan. 3. President Trump had earlier raised the possibility of additional U.S. military steps if discussions with Havana break down, according to AFP."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Newsweek",
+          "title": "Trump Thinks Castros Will Leave Cuba. Fidel’s Daughter Wants to Return",
+          "url": "https://www.newsweek.com/trump-says-castros-will-leave-cuba-fidels-daughter-wants-to-return-12908084"
+        },
+        {
+          "name": "Euronews",
+          "title": "Raúl Castro says Cuba can 'overcome all obstacles' in first remarks since US attack",
+          "url": "https://www.euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack"
+        },
+        {
+          "name": "Khaleej Times",
+          "title": "'Better 2027 is possible': Castro urges Cubans to unite in first message since US strike",
+          "url": "https://www.khaleejtimes.com/world/americas/raul-castro-first-message-us-strike-cuba"
+        },
+        {
+          "name": "EL PAÍS English",
+          "title": "Cuba marks 68 years of the Revolution under heavy security, with Trump’s threat looming and uncertainty running high",
+          "url": "https://english.elpais.com/international/2027-01-01/cuba-marks-68-years-of-the-revolution-under-heavy-security-with-trumps-threat-looming-and-uncertainty-running-high.html"
+        },
+        {
+          "name": "President Miguel Díaz-Canel on X",
+          "title": "Anniversary message posted Jan. 1, 2027",
+          "url": "https://x.com/DiazCanelB/status/2138965569030500529"
+        },
+        {
+          "name": "CNN",
+          "title": "Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes",
+          "url": "https://www.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump"
+        },
+        {
+          "name": "Federal Aviation Administration",
+          "title": "KICZ NOTAM A0064/26: Prohibition against certain flights in portions of the territory and airspace of Cuba",
+          "url": "https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0064_26_CUBA.pdf"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-01-rotor-act-ads-b-in-law-potomac-collision",
       "beat": "defense-aviation",
       "headline": "New federal law will require most aircraft to show pilots nearby traffic by 2031",
