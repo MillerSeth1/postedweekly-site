@@ -190,10 +190,11 @@
       "date": "2027-01-01",
       "file": "news/2027-01-01.html",
       "data": "news/data/2027-01-01.json",
-      "article_count": 4,
+      "article_count": 5,
       "brief_count": 4,
-      "headline_count": 8,
+      "headline_count": 9,
       "articles": [
+        "news/2027-01-01-faa-extends-cuba-flight-ban-airlines-resume.html",
         "news/2027-01-01-cuba-castro-new-year-message-trump.html",
         "news/2027-01-01-rotor-act-ads-b-in-law-potomac-collision.html",
         "news/2027-01-01-trump-communist-control-act-cuba-memo.html",

@@ -2,6 +2,84 @@
   "date": "2027-01-01",
   "articles": [
     {
+      "slug": "2027-01-01-faa-extends-cuba-flight-ban-airlines-resume",
+      "beat": "defense-aviation",
+      "headline": "FAA extends eastern Cuba flight ban to Jan. 3 as some U.S. airlines plan returns",
+      "deck": "Delta plans to restart its Miami–Havana service Saturday, while American Airlines and Southwest are waiting longer. Havana remains outside the restricted area.",
+      "summary": "The Federal Aviation Administration has extended its flight ban over parts of eastern Cuba until 2 p.m. Eastern time on Sunday, Jan. 3, USA TODAY reported. Delta Air Lines plans to resume its Havana flights Saturday, Jan. 2, while American Airlines says it will not restart before Sunday.",
+      "date": "2027-01-01",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Passengers booked between the United States and Cuba will see airlines return on different schedules this weekend. Delta Air Lines plans to resume its Miami–Havana round trip on Saturday, Jan. 2, even as a U.S. flight ban over parts of the island lasts another two days.",
+            "The Federal Aviation Administration again extended that temporary ban, which now runs until 2 p.m. Eastern time (noon in Arizona) on Sunday, Jan. 3, USA TODAY reported Friday. The FAA said it was acting because of \"safety-of-flight risks associated with ongoing military activity.\""
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "An operating airport does not guarantee that a particular flight will depart. The U.S. Embassy in Havana says several airports across Cuba are operating, including José Martí International Airport, according to USA TODAY. Havana is outside the FAA ban, but some flights there are still canceled.",
+            "Travelers should confirm their flight directly with their airline. If an airline cancels a flight and the passenger decides not to travel, Department of Transportation rules require the airline to provide a refund, regardless of why the flight was canceled.",
+            "Americans already in Cuba who want to leave have been advised to look at every available commercial route. In a Dec. 31 security alert, the U.S. Embassy in Havana included itineraries connecting through a safe third country among the options for people with valid travel documents."
+          ]
+        },
+        {
+          "heading": "Restriction began over all of Cuba after Dec. 28 strikes",
+          "paragraphs": [
+            "The previous FAA notice, A0064/26, was due to expire at 2 p.m. Eastern time today. FAA notices, known as NOTAMs, tell pilots about restrictions and hazards. That notice barred covered U.S. airlines, commercial operators, pilots and aircraft from a defined part of eastern Cuba at every altitude, with exceptions for specially authorized flights and emergencies.",
+            "Restrictions started on Dec. 28 after U.S. military strikes in Cuba, initially covering all Cuban-controlled airspace, VisaVerge reported. The FAA narrowed their scope on Dec. 29."
+          ]
+        },
+        {
+          "heading": "American starts with Santa Clara, and Southwest waits longer",
+          "paragraphs": [
+            "American Airlines has paused its flights to and from Cuba through Saturday. The airline told USA TODAY it expects to restart with flights to Santa Clara no sooner than Sunday, Jan. 3, and then add more service over the following days.",
+            "American has a travel waiver for customers flying to, from or through Camagüey, Havana, Holguín, Santa Clara, Santiago de Cuba or Varadero through Jan. 6.",
+            "Delta canceled its Miami–Havana round trip through today. Delta is offering flexibility on Havana itineraries, including connecting flights, up to Jan. 8. Those customers can switch flights at no charge, or cancel and receive a refund or credit.",
+            "Southwest Airlines has suspended all of its Havana flights through at least Monday, Jan. 4. Southwest told USA TODAY it would return only after its own assessments and guidance from authorities gave it confidence that flying is safe. Affected Southwest passengers can rebook without a fee or request a refund."
+          ]
+        },
+        {
+          "heading": "European regulator urges airlines to avoid all Cuban airspace",
+          "paragraphs": [
+            "Some flights to other Caribbean or Latin American destinations may also take longer or arrive late, USA TODAY reported.",
+            "Europe's aviation safety regulator, the European Union Aviation Safety Agency, recommends that the airlines under its guidance avoid all of Cuba-controlled airspace, called the Havana flight information region, because of risks from weapons and air defenses. Its bulletin stays valid until Jan. 4 unless reviewed earlier.",
+            "VisaVerge reported on Dec. 30 that Air Europa had canceled its Madrid–Havana flights through Jan. 4 and that Iberia had suspended Cuba service until at least July 2027."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "The first test comes Saturday, when Delta plans to fly between Miami and Havana again. Sunday is the earliest day American expects to return and the day the extended FAA ban is set to expire.",
+            "On Monday, Jan. 4, the European advisory reaches its current end date. Southwest's suspension lasts at least through that day."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "USA TODAY",
+          "title": "US airlines prepare to resume Cuba flights",
+          "url": "https://www.usatoday.com/story/travel/2027/01/01/us-flights-cuba-faa-airspace-restrictions/93446731007/"
+        },
+        {
+          "name": "Federal Aviation Administration",
+          "title": "KICZ NOTAM A0064/26: Prohibition against certain flights in portions of the territory and airspace of Cuba",
+          "url": "https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0064_26_CUBA.pdf"
+        },
+        {
+          "name": "European Union Aviation Safety Agency",
+          "title": "Conflict Zones Information Bulletin: Airspace of Cuba",
+          "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-10"
+        },
+        {
+          "name": "VisaVerge",
+          "title": "FAA Restriction Over Eastern Cuba: Current End Time and Airline Cancellations",
+          "url": "https://www.visaverge.com/airlines/faa-restricts-covered-u-s-flights-over-havana-12-hours/"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-01-cuba-castro-new-year-message-trump",
       "beat": "defense-aviation",
       "headline": "Cubans begin 2027 under heavy security as President Trump predicts Castro family exit",
