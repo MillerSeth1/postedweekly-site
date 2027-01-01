@@ -5,7 +5,16 @@
     <link>https://postedweekly.com/bible/discovery/</link>
     <description>A weekly topic study from Posted Weekly for personal reflection or a group, using Connect, Discover, Multiply, in the King James Version.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://postedweekly.com/bible/discovery/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Prayer: Matthew 6:5–15 (KJV)</title>
+      <link>https://postedweekly.com/bible/discovery/prayer-matthew-06-05-15.html</link>
+      <guid isPermaLink="true">https://postedweekly.com/bible/discovery/prayer-matthew-06-05-15.html</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 -0700</pubDate>
+      <description>Discover the Bible study on prayer from Matthew 6:5–15 in the King James Version, with Connect, Discover, and Multiply questions.</description>
+      <category>Discover the Bible</category>
+      <dc:creator>Posted Weekly</dc:creator>
+    </item>
   </channel>
 </rss>

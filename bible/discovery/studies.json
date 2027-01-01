@@ -1,7 +1,20 @@
 {
   "series": "Discover the Bible",
-  "cadence": "Weekly, Friday",
+  "cadence": "Mondays and Fridays",
   "separate_from": "Through the Bible",
-  "latest": null,
-  "studies": []
+  "latest": "prayer-matthew-06-05-15",
+  "studies": [
+    {
+      "slug": "prayer-matthew-06-05-15",
+      "number": 1,
+      "topic": "Prayer",
+      "passage": "Matthew 6:5–15",
+      "title": "Prayer: Matthew 6:5–15 (KJV)",
+      "description": "Discover the Bible study on prayer from Matthew 6:5–15 in the King James Version, with Connect, Discover, and Multiply questions.",
+      "date": "2027-01-01",
+      "file": "bible/discovery/prayer-matthew-06-05-15.html",
+      "guide": "bible/discovery/prayer-matthew-06-05-15-guide.html",
+      "data": "bible/discovery/data/prayer-matthew-06-05-15.json"
+    }
+  ]
 }

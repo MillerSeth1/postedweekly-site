@@ -268,8 +268,10 @@ h1{font-family:'Newsreader',Georgia,serif;font-weight:600;font-size:24px;line-he
   .toolbar{display:none!important}
   .sheet{margin:0;border:0;padding:0;max-width:none}
   a{color:inherit;text-decoration:none}
+  .boxes{grid-template-columns:1fr 1fr 1fr}
+  .box{min-height:0}
 }
-@media (max-width:800px){
+@media screen and (max-width:800px){
   .boxes{grid-template-columns:1fr}
   .box{min-height:0}
   .sheet{margin:0;border:0;padding:18px 14px}
@@ -387,7 +389,7 @@ def render_index(studies):
 <div class="wrap">
   <header class="bible-land-head">
     <h1>Discover the Bible</h1>
-    <p>A weekly topic study using Connect · Discover · Multiply. New studies Fridays.</p>
+    <p>A weekly topic study using Connect · Discover · Multiply. New studies come out Mondays and Fridays.</p>
   </header>
 {signup_bar(uid="dbs-bar", default="bible")}
   <section class="bible-land" aria-label="Discover the Bible studies">
@@ -410,7 +412,7 @@ def render_index(studies):
 def write_index_json(studies):
     index = {
         "series": "Discover the Bible",
-        "cadence": "Weekly, Friday",
+        "cadence": "Mondays and Fridays",
         "separate_from": "Through the Bible",
         "latest": studies[-1]["slug"] if studies else None,
         "studies": [{

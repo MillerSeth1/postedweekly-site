@@ -1041,7 +1041,7 @@ def render_index(studies):
   </header>
 {signup_bar(uid="bible-bar", default="bible")}
 {verse}
-{archive_html()}  <p class="bible-land-also"><a href="/bible/discovery/">Also: Discover the Bible, Fridays &rarr;</a></p>
+{archive_html()}  <p class="bible-land-also"><a href="/bible/discovery/">Also: Discover the Bible, Mondays and Fridays &rarr;</a></p>
 {question_box("bible-index", "bible")}
 </div>
 </main>
