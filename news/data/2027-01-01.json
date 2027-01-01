@@ -2,6 +2,92 @@
   "date": "2027-01-01",
   "articles": [
     {
+      "slug": "2027-01-01-us-israel-iran-strikes",
+      "beat": "defense-aviation",
+      "headline": "U.S. and Israel strike Iran again, and Israel detects Iranian missiles",
+      "deck": "President Trump and Israel's military confirmed the joint attack, the first major strikes in more than three months of a war that began in February. Israel has halted civilian flights and limited public activity nationwide.",
+      "summary": "The United States and Israel launched new joint strikes on Iran on Friday, President Trump and the Israeli military said. Israel said it then detected missiles fired from Iran toward its territory and suspended civilian flights.",
+      "date": "2027-01-01",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Explosions rang out across Iran early Saturday, local time, as the United States and Israel opened a new round of attacks in a war that is about 10 months old.",
+            "President Trump announced the strikes Friday in a post on Truth Social, describing a missile, aerial and drone attack. Israel's military later said the operation was a joint U.S.-Israeli effort."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Fuel prices are the most direct concern for most Americans. NBC News reported that a weekend indicator for U.S. crude pointed to a jump of nearly 10% when regular oil trading resumes Sunday night. Before the war, the Strait of Hormuz carried more than a fifth of the world's energy supply, The Associated Press reported.",
+            "Travelers headed to Israel face immediate disruption. The Israel Airports Authority suspended civilian flights at every airport until further notice, CBS News reported. Iran closed its own airspace until 8 a.m. local time, CNN reported, citing the Iranian Students' News Agency.",
+            "Americans in Israel were told to take cover. U.S. Ambassador to Israel Mike Huckabee said embassy staff were ordered to shelter in place after being told the two countries had begun \"major combat operations,\" The Associated Press reported. U.S. troops in the region could also face danger: Iranian state broadcaster IRIB said Iran launched missiles at American and Israeli targets in the region, CNN reported."
+          ]
+        },
+        {
+          "heading": "Washington and Jerusalem confirm the joint attack",
+          "paragraphs": [
+            "Early reports of the strikes relied on unnamed sources. President Trump then confirmed them himself, and a U.S. official confirmed the joint strikes to NBC News.",
+            "President Trump cited what he called Iran's \"increasingly brazen conduct,\" including what he described as plots against U.S. leaders, chemical weapons development and attacks on shipping, CNN reported. He said he had declassified intelligence supporting the decision.",
+            "The Israel Defense Forces said its first wave went after Iranian military leaders, missile launchers and air defenses in the center and west of the country, and that the goal was to set back Iran's nuclear program. NBC News reported that Israel calls the campaign Operation True Alliance. The Pentagon declined to comment, The Associated Press reported."
+          ]
+        },
+        {
+          "heading": "Blasts reported in Tehran, Mashhad and other cities",
+          "paragraphs": [
+            "Iranian state media reported explosions in Tehran and Mashhad and sounds of blasts in several other cities, CNN reported. A reporter for Iran's semi-official Fars News Agency said rescuers were pulling people from collapsed homes in Mashhad. In the opening hours, authorities had not released an official count of dead or wounded, The Defense Post reported.",
+            "CBS News, citing two U.S. officials, one from the military and one from intelligence, reported that the strikes were aimed in part at Iran's top leader, Supreme Leader Mojtaba Khamenei, and his condition was unknown. The Israeli military's statement did not mention him."
+          ]
+        },
+        {
+          "heading": "Iran fires back as Israel closes its skies",
+          "paragraphs": [
+            "Iran's state broadcaster said the country fired \"the first wave\" of missiles toward Israel, The Associated Press reported. The Israeli military said it identified missiles launched from Iran and that its defenses were working to intercept them. One explosion was heard in Jerusalem, but it was not clear whether it was an impact or an interceptor.",
+            "The Israeli military also barred schools, gatherings and nonessential workplaces nationwide until 8 p.m. local time Sunday, Jan. 3."
+          ]
+        },
+        {
+          "heading": "Congress learns of the strikes as power is about to shift",
+          "paragraphs": [
+            "Secretary of State Marco Rubio spoke by phone with Senator Chris Coons of Delaware, a Democrat in line to lead the Senate Foreign Relations Committee, and with House Democratic Leader Hakeem Jeffries, NBC News reported. The strikes came two days before a new Congress, with Democrats controlling both chambers, is sworn in Sunday. House Democratic Leader Hakeem Jeffries said Democrats would bring up binding legislation early next week aimed at ending the war."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Oil markets reopen Sunday night. Iran's retaliation could widen to U.S. bases and Gulf states, as it did earlier in the war. Israel's airports remain closed until further notice, and its limits on public activity run through Sunday evening."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Associated Press via KOB 4",
+          "title": "President Trump says US and Israel have launched joint campaign against Iran",
+          "url": "https://www.kob.com/news/top-news/president-trump-says-us-and-israel-have-launched-joint-campaign-against-iran/"
+        },
+        {
+          "name": "CNN",
+          "title": "US and Israel launch renewed airstrikes against Iran: Live updates",
+          "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+        },
+        {
+          "name": "CBS News",
+          "title": "U.S. launches renewed airstrikes on Iran, President Trump confirms as explosions heard in Tehran, Mashhad",
+          "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+        },
+        {
+          "name": "NBC News",
+          "title": "Live updates: U.S. and Israel launch major new attack on Iran",
+          "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414"
+        },
+        {
+          "name": "The Defense Post",
+          "title": "US, Israel Resume Major Strikes on Iran in Joint Operation 'True Alliance'",
+          "url": "https://thedefensepost.com/?p=151592"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-01-cuba-intelligence-letter-congress-drones",
       "beat": "defense-aviation",
       "headline": "U.S. intelligence cites no imminent Cuban attack amid reports of possible new strikes",
