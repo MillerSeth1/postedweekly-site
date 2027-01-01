@@ -169,10 +169,11 @@
       "date": "2026-12-31",
       "file": "news/2026-12-31.html",
       "data": "news/data/2026-12-31.json",
-      "article_count": 4,
+      "article_count": 5,
       "brief_count": 5,
-      "headline_count": 9,
+      "headline_count": 10,
       "articles": [
+        "news/2026-12-31-cuba-signals-dialogue-us-after-strikes.html",
         "news/2026-12-31-cuba-deploys-troops-havana-new-year-warning.html",
         "news/2026-12-31-us-embassy-americans-consider-leaving-cuba.html",
         "news/2026-12-31-arizona-colorado-river-cuts-2027.html",

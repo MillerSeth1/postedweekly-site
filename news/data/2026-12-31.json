@@ -2,6 +2,78 @@
   "date": "2026-12-31",
   "articles": [
     {
+      "slug": "2026-12-31-cuba-signals-dialogue-us-after-strikes",
+      "beat": "defense-aviation",
+      "headline": "Cuba says structured dialogue with the U.S. is possible, a day after denying negotiations",
+      "deck": "Carlos Fernández de Cossío, Cuba's deputy foreign minister, set a condition: Washington must respect Cuba and international law. Americans waiting to leave the island still face flight limits through Jan. 1.",
+      "summary": "Carlos Fernández de Cossío, Cuba's deputy foreign minister, told The Associated Press on Thursday that a structured, serious dialogue with the United States is possible if Washington respects Cuba and international law. One day earlier, he had said no negotiation process existed between the two governments.",
+      "date": "2026-12-31",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Three days after a U.S. strike on a naval shipyard in Havana, Cuba's government is sounding a different note. Carlos Fernández de Cossío, Cuba's deputy foreign minister, told The Associated Press in an exclusive interview on Thursday that “there’s the possibility of a structured, serious and responsible dialogue” with the United States.",
+            "He attached a condition. In his view, Washington has to be willing to engage with Havana and to respect both Cuba and international law. The comment marks a shift from Wednesday, when the same official wrote online that no formal negotiation was underway."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "For Americans still in Cuba, and for relatives waiting on them, the softer tone does not yet change travel. How U.S. Embassy staff will leave remains unclear, and Deputy Foreign Minister Fernández de Cossío said he knew of no U.S. plan to send a military aircraft to collect them.",
+            "Flight limits also remain. The current FAA order keeps U.S. airlines and FAA-certificated pilots out of eastern Cuba's airspace until 2 p.m. Eastern time (noon in Arizona) on Friday, Jan. 1. American Airlines said earlier this week that it expects to restart Cuba service on Jan. 2 if the FAA lifts its restrictions."
+          ]
+        },
+        {
+          "heading": "Two governments still describe the contacts differently",
+          "paragraphs": [
+            "On Tuesday, President Trump said Secretary of State Marco Rubio was “having very good talks” with Cuban officials and had been sent to deliver Washington's “terms.” CNN, citing sources, reported that Secretary Rubio told lawmakers there are parts of Cuba's leadership the administration believes it can deal with.",
+            "Havana's account on Wednesday was narrower. Deputy Foreign Minister Fernández de Cossío acknowledged that the two sides communicate, as they always have, but said there was “no negotiation or structured dialogue process” at that point. Thursday's remarks leave that gap open while signaling Cuba would consider a more formal channel."
+          ]
+        },
+        {
+          "heading": "Havana wants the strikes condemned first in world opinion",
+          "paragraphs": [
+            "The deputy minister called Monday's strikes a “brutal act of aggression” and urged governments, religious groups and ordinary people around the world to reject them.",
+            "President Trump has said the strikes targeted a missile and drone program that posed a “direct threat” to the U.S. homeland. Cuba denies having any offensive weapons that threaten the United States. The AP reported that one person was injured, and Cuba has since cut its remaining diplomatic ties and ordered U.S. diplomats to leave.",
+            "Secretary Rubio said Tuesday that the administration's goal is elections in Cuba, and he stressed that Washington is not seeking to take control of the island."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "The eastern Cuba flight order expires at 2 p.m. Eastern on Friday unless the FAA extends it again, and American's Jan. 2 restart depends on that decision. The new Congress convenes at noon Sunday, Jan. 3. Representative Gregory Meeks, the incoming House Foreign Affairs chairman, said a war powers resolution on Cuba could reach the House floor Jan. 5, and Senator Chris Coons has invited Secretary Rubio to testify on Jan. 27. A sign of real movement would be either government naming negotiators or setting a meeting."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Associated Press via The Philadelphia Inquirer",
+          "title": "Cuba signals potential for dialogue after US strikes as Havana sees increased military presence",
+          "url": "https://www.inquirer.com/wires/ap/cuba-signals-potential-dialogue-after-us-strikes-havana-sees-increased-military-presence-20261231.html"
+        },
+        {
+          "name": "CNN",
+          "title": "Live updates: US-Cuba strikes fallout",
+          "url": "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout"
+        },
+        {
+          "name": "Federal Aviation Administration",
+          "title": "KICZ NOTAM A0064/26: Prohibition against certain flights in portions of the territory and airspace of Cuba",
+          "url": "https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0064_26_CUBA.pdf"
+        },
+        {
+          "name": "Aviacionline",
+          "title": "American Airlines assesses the risks of flying to Cuba and expects to resume operations on January 2",
+          "url": "https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/central-america-and-caribbean/caribbean/american-airlines-assesses-the-risks-of-flying-to-cuba-and-expects-to-resume-operations-on-january-2_a6b33d42f5854ea63b18c7b5c"
+        },
+        {
+          "name": "Stars and Stripes (CQ-Roll Call)",
+          "title": "Cuba strike adds to crowded agenda for new Congress",
+          "url": "https://www.stripes.com/theaters/us/2026-12-31/cuba-strike-new-congress-23912320.html"
+        }
+      ]
+    },
+    {
       "slug": "2026-12-31-cuba-deploys-troops-havana-new-year-warning",
       "beat": "defense-aviation",
       "headline": "Cuban troops and armored vehicles appear across Havana before New Year's Day",
