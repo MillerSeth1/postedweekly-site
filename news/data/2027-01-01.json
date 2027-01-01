@@ -2,6 +2,83 @@
   "date": "2027-01-01",
   "articles": [
     {
+      "slug": "2027-01-01-cuba-intelligence-letter-congress-drones",
+      "beat": "defense-aviation",
+      "headline": "U.S. intelligence cites no imminent Cuban attack amid reports of possible new strikes",
+      "deck": "A letter given to Congress describes a Cuban drone program that grew with foreign help. The letter has not resolved a dispute between Democrats and Republicans over the Dec. 28 strike in Havana.",
+      "summary": "U.S. intelligence leaders told Congress on Friday that Cuba has pressed ahead with drones, but they offered no evidence of an imminent attack. The Wall Street Journal separately reported preparations for a possible second round of U.S. strikes.",
+      "date": "2027-01-01",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Four days after U.S. warplanes bombed a naval shipyard in Havana, lawmakers still disagree about whether Cuba posed a threat urgent enough to warrant military action.",
+            "On Friday, Jan. 1, Congress received a declassified letter, signed by CIA Director John Ratcliffe, Director of National Intelligence Jay Clayton and other agency leaders. The letter says Cuba stepped up its drone work over the past year because it feared U.S. military action, but it contains no evidence that Cuba was about to attack, according to The Associated Press and Reuters."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "What happens next could affect Cubans, U.S. service members and others in the region. The Wall Street Journal reported Friday that the U.S. military is moving offensive equipment into position for another round of strikes if President Trump orders one.",
+            "Cuba has said U.S. bombs hit buildings where it made drones, Reuters reported. Cuban officials maintain those drones were meant only for defense."
+          ]
+        },
+        {
+          "heading": "Intelligence ties expanded drone work to fears of U.S. action",
+          "paragraphs": [
+            "The letter traces Cuba's drone efforts back to 2019 or earlier and says domestic manufacturing had begun by 2022. It describes more urgent Cuban requests for foreign drones early in 2026, a shift that officials said could partly reflect Cuba's reaction after American forces captured Venezuelan President Nicolás Maduro.",
+            "Drones, also called uncrewed or unmanned systems, operate without a person on board. The assessment covers machines that fly as well as vessels that travel on or below the water, Reuters reported.",
+            "The agencies also warned that Cuba could endanger Americans and U.S. interests in several ways if its leaders believed their hold on power was threatened. Fox News reported that the letter leaves out how many drones Cuba has and how far they can travel."
+          ]
+        },
+        {
+          "heading": "Cuba relies on foreign parts, training and support",
+          "paragraphs": [
+            "China is a major supplier because Cuba cannot make many of the advanced components its drones need, according to the intelligence assessment. Reuters reported that Russia and other partners also provide specialized parts, training and technical help to Cuba and Nicaragua.",
+            "The Associated Press reported that the letter describes closer security ties between Cuba and Nicaragua, including on unmanned systems. Reuters wrote that the assessment did not establish that the two countries were working together on drone programs.",
+            "Liu Chang, a spokesperson for China's Embassy in Washington, told Reuters that cooperation between China and Cuba follows the law of both countries and threatens no one."
+          ]
+        },
+        {
+          "heading": "Lawmakers and Cuba differ over the Dec. 28 strike",
+          "paragraphs": [
+            "Senator Tom Cotton, an Arkansas Republican who chairs the Senate Select Committee on Intelligence, supported the administration. He said Cuba was developing weapons that could have threatened U.S. bases, shipping routes and citizens.",
+            "Representative Jim Himes of Connecticut said advances in drone technology deserve attention but do not, by themselves, show that Cuba threatens the United States. Senator Mark Warner of Virginia said most of the released material was already public and that he saw no intelligence showing Cuba intended to use these systems against the United States. Both are Democrats who are set to take over as chairs of their chambers' intelligence committees.",
+            "According to The Associated Press, President Miguel Díaz-Canel described the strike as an \"international crime.\" Cuba denies having any weapons that pose a threat."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Representative Jim Himes said he looks forward to a briefing on the topic next week, according to The Associated Press.",
+            "The Wall Street Journal also reported that President Trump has not made a final decision on further strikes and wants to leave room for diplomacy, citing U.S. officials. His administration has sent broad demands to Cuban leaders since Dec. 28, the Journal reported."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Associated Press via The Philadelphia Inquirer",
+          "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
+          "url": "https://www.inquirer.com/wires/ap/us-intel-agencies-brief-congress-provide-no-evidence-cuba-was-planning-an-imminent-drone-attack-20270101.html"
+        },
+        {
+          "name": "Reuters via Yahoo News",
+          "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+          "url": "https://uk.news.yahoo.com/cuba-nicaragua-depending-china-drone-154902918.html"
+        },
+        {
+          "name": "Fox News",
+          "title": "Cuba relies on Chinese tech for drone program, declassified intel says",
+          "url": "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes"
+        },
+        {
+          "name": "la Repubblica",
+          "title": "Cuba – US: today’s news",
+          "url": "https://www.repubblica.it/en/world/2027/01/01/diretta/raul_castro_breaks_his_silence_cuba_will_overcome_every_obstacle-425839134/"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-01-faa-extends-cuba-flight-ban-airlines-resume",
       "beat": "defense-aviation",
       "headline": "FAA extends eastern Cuba flight ban to Jan. 3 as some U.S. airlines plan returns",
