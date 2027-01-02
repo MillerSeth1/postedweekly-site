@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://postedweekly.com/news/2027-01-02-iran-toll-161-doha-school-hit.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Posted Weekly</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T07:47:58-07:00</news:publication_date>
+      <news:title>Iran reports 161 killed and 765 injured as Qatar condemns drone attack on Doha school</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://postedweekly.com/news/2027-01-02-trump-news-conference-iran-strikes-dwarfed.html</loc>
     <news:news>
       <news:publication>

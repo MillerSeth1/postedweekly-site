@@ -2,6 +2,114 @@
   "date": "2027-01-02",
   "articles": [
     {
+      "slug": "2027-01-02-iran-toll-161-doha-school-hit",
+      "beat": "defense-aviation",
+      "headline": "Iran reports 161 killed and 765 injured as Qatar condemns drone attack on Doha school",
+      "deck": "Two Iranian agencies have released different casualty counts since the U.S. and Israeli strikes resumed. In Qatar, a specialized school was among the civilian sites hit.",
+      "summary": "Iran's National Emergency Organization chief reported 161 deaths and 765 injuries from the renewed U.S. and Israeli strikes, figures that cannot be independently verified. Qatar condemned an Iranian drone attack on Awsaj Academy, a Doha school for students with learning difficulties.",
+      "date": "2027-01-02",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "The renewed U.S. and Israeli strikes have affected 28 of Iran's 31 provinces and left 161 people dead and 765 injured, according to Jafar Miadfar, chief of Iran's National Emergency Organization. BBC News cited the Iranian Students' News Agency.",
+            "Earlier Saturday, Iran's Health Ministry said at least 97 people had died and 389 were wounded, CNN reported. Both counts are Iranian official figures, and neither can be independently verified."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "The U.S. Embassy in Doha told Americans to stay sheltered until it or local authorities say otherwise, and it canceled routine consular services until further notice. The State Department advises against all travel to Qatar, and CNN reported the same advice for Saudi Arabia, Jordan, Bahrain, Kuwait and the United Arab Emirates.",
+            "For help from the State Department, call +1-202-501-4444 from overseas or +1-888-407-4747 from the U.S. or Canada. Saudia, Saudi Arabia's national airline, canceled all flights to and from Doha, Kuwait, Abu Dhabi, Dubai and Bahrain until Sunday morning, Al Jazeera reported. The U.S. Embassy in Doha advised travelers whose flights are affected to work directly with their airlines."
+          ]
+        },
+        {
+          "heading": "Qatar demands that Iran stop attacking its neighbors",
+          "paragraphs": [
+            "Qatar's Ministry of Foreign Affairs condemned \"in the strongest terms\" what it called an Iranian drone attack Saturday on Awsaj Academy, according to the ministry's statement. The Qatar Foundation school, in Doha's Education City, teaches students with learning difficulties.",
+            "Qatar's Interior Ministry said a drone damaged an Education City building, with no injuries reported, CNN and Al Jazeera reported. CNN said the campus was probably nearly empty because schools were on winter break.",
+            "Qatar's Interior Ministry said another drone attack damaged a Doha logistics facility without causing casualties, Euronews reported. The ministry also said a drone strike damaged the U.S. Embassy in Doha, with no casualties.",
+            "Qatar said it is not a party to the conflict but would protect its sovereignty and residents. It called on Iran to end its military operations against neighboring countries and return to diplomacy."
+          ]
+        },
+        {
+          "heading": "Deaths reported in at least five countries",
+          "paragraphs": [
+            "Alongside Iran, authorities in Iraq, Saudi Arabia, Kuwait and the United Arab Emirates have reported deaths since the strikes resumed.",
+            "Kuwait's Defense Ministry attributed three deaths, all of Egyptian citizens, and three injuries to Iranian attacks, Al Jazeera reported. In Dubai, falling debris from an interception killed one Indian national and wounded 12, the Dubai Media Office said, according to Al Jazeera.",
+            "Saudi Civil Defense and Iraqi authorities had earlier reported 12 deaths in the Riyadh area and 28 in Iraq, respectively."
+          ]
+        },
+        {
+          "heading": "Israel describes planning as France calls for an end to strikes",
+          "paragraphs": [
+            "According to BBC News, Israeli government spokesman Daniel Hagari said the United States and Israel coordinated the strikes after a meeting at Mar-a-Lago and said Prime Minister Gadi Eisenkot and Israel's Defense Ministry chose when to resume the campaign.",
+            "French President Emmanuel Macron said the U.S. and Israeli strikes on Iran \"must swiftly cease,\" the newspaper Punch reported. French President Emmanuel Macron also called on Iran to begin negotiations immediately over its nuclear program."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "CNN reported that Qatari students were due back from winter break Sunday and Monday. French President Emmanuel Macron plans to chair a meeting of French defense and security officials on Sunday. Updated casualty figures from Iran will also bear watching."
+          ]
+        }
+      ],
+      "embeds": [
+        {
+          "url": "https://x.com/AJEnglish/status/2139357291405074623",
+          "credit": "Video: Al Jazeera English (@AJEnglish) on X",
+          "caption": "An emergency alert interrupts a live Al Jazeera broadcast in Doha as Iranian missiles are intercepted."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "US-Israel strikes on Iran live: Trump giving update after US-Israeli strikes",
+          "url": "https://www.bbc.com/news/live/cm9wwgg2vnk9t"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Iran war live: Trump’s US, Israel launch attacks on Iran; IRGC hits back",
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran"
+        },
+        {
+          "name": "Qatar Ministry of Foreign Affairs on X",
+          "title": "Statement | Qatar Condemns in the Strongest Terms Iranian Attack on Awsaj Academy",
+          "url": "https://x.com/MofaQatar_EN/status/2139355712165642410"
+        },
+        {
+          "name": "Euronews",
+          "title": "Iran attacks school for students with disabilities, other civilian sites and US embassy in Doha",
+          "url": "https://www.euronews.com/2027/01/02/iran-attacks-school-for-students-with-disabilities-in-doha"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+          "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks"
+        },
+        {
+          "name": "CNN",
+          "title": "Live updates: Iran retaliates across Middle East after US and Israeli strikes",
+          "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+        },
+        {
+          "name": "U.S. Embassy in Qatar",
+          "title": "Security Alert: U.S. Embassy Doha – January 02, 2027",
+          "url": "https://qa.usembassy.gov/security-alert-u-s-embassy-doha-january-02-2027/"
+        },
+        {
+          "name": "Punch",
+          "title": "US-Israeli strikes on Iran must swiftly cease, says Macron",
+          "url": "https://punchng.com/us-israeli-strikes-on-iran-must-swiftly-cease-says-macron/"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-02-trump-news-conference-iran-strikes-dwarfed",
       "beat": "defense-aviation",
       "headline": "President Trump says new Iran strikes dwarfed earlier ones as oil and travel risks grow",
