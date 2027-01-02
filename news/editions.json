@@ -190,10 +190,11 @@
       "date": "2027-01-01",
       "file": "news/2027-01-01.html",
       "data": "news/data/2027-01-01.json",
-      "article_count": 7,
+      "article_count": 8,
       "brief_count": 4,
-      "headline_count": 11,
+      "headline_count": 12,
       "articles": [
+        "news/2027-01-01-iran-strikes-gulf-travel-warnings-congress.html",
         "news/2027-01-01-us-israel-iran-strikes.html",
         "news/2027-01-01-cuba-intelligence-letter-congress-drones.html",
         "news/2027-01-01-faa-extends-cuba-flight-ban-airlines-resume.html",

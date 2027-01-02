@@ -2,6 +2,70 @@
   "date": "2027-01-01",
   "articles": [
     {
+      "slug": "2027-01-01-iran-strikes-gulf-travel-warnings-congress",
+      "beat": "defense-aviation",
+      "headline": "Americans told not to travel to Saudi Arabia, Qatar, UAE as Iran strikes may last days",
+      "deck": "The State Department raised three Gulf nations to its highest warning level Friday night. A U.S. official told CNN the strikes on Iran are expected to go on for days.",
+      "summary": "The State Department now tells Americans to stay out of Saudi Arabia, the UAE and Qatar following the renewed U.S.-Israeli strikes on Iran, CNN reported. A U.S. official said the campaign is aimed at chemical, nuclear, missile and drone sites and is expected to last days.",
+      "date": "2027-01-01",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Saudi Arabia, the UAE and Qatar moved to the State Department's top warning tier, Level 4: Do Not Travel, on Friday, only hours after the United States and Israel resumed strikes on Iran, CNN reported.",
+            "The change came as a U.S. official told CNN that the operation is planned to run for days rather than hours, and that its target list reaches far beyond air defenses and missile launchers."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Americans with trips booked to any of the three countries are now being told plainly not to go. For Saudi Arabia, the department pointed to the danger of Iranian and Houthi drones and missiles aimed at American interests, plus armed conflict, terrorism, exit bans and local rules on social media posts, according to CNN. The Qatar notice cites armed conflict, and the UAE notice cites terrorism and armed conflict.",
+            "Flights to Israel remain halted. The Israel Airports Authority suspended civil air travel at its airports and asked passengers to stay away from terminals and check with their airlines, NBC News reported. Inside Israel, CNN reported that Clalit Health Services, the country's largest health organization, began moving patients, staff and equipment at its 14 hospitals into underground and protected areas."
+          ]
+        },
+        {
+          "heading": "Chemical, nuclear, missile and drone sites on the target list",
+          "paragraphs": [
+            "The U.S. strikes are hitting nuclear sites and facilities suspected of making chemical weapons, as well as launch facilities and storage areas tied to Iran's missile and drone programs, a U.S. official told CNN. Sources also told the network that Israeli forces are going after senior Iranian leaders.",
+            "President Trump has tied the attack to what he called Iran's \"brazen conduct\" and an intention to use chemical weapons, CNN reported. White House Chief of Staff Stephen Miller wrote on X that President Trump had declassified intelligence showing what Mr. Miller called a \"vast effort to assassinate US public officials\" by Iran, NBC News reported.",
+            "Inside Iran, the monitoring group NetBlocks reported a near-total internet blackout, according to CNN. Iran's Prosecutor General's Office warned that filming strike damage or missile launch sites, or using Starlink, could lead to criminal charges."
+          ]
+        },
+        {
+          "heading": "Incoming Democratic leaders promise a vote to end the war",
+          "paragraphs": [
+            "Democrats take control of both chambers when the new Congress is sworn in Sunday. Incoming House Speaker Hakeem Jeffries said on X that House Democrats would \"advance binding legislation to end the reckless and costly war of choice in Iran,\" and NBC News reported that he expects the vote early next week.",
+            "Senate Democrats will \"use every constitutional tool at our disposal\" to restrain President Trump, incoming Senate Majority Leader Chuck Schumer said, adding that he had told Secretary of State Marco Rubio so on Friday night, CNN reported. Senator Kirsten Gillibrand of New York noted in a statement that Congress has never authorized the war, NBC News reported."
+          ]
+        },
+        {
+          "heading": "Gulf and British leaders urge restraint",
+          "paragraphs": [
+            "Saudi Arabia's Foreign Ministry called for an end to the escalation and a return to diplomacy mediated by Qatar and Pakistan, CNN reported. Separately, Saudi civil defense officials issued an early warning for Al Kharj Governorate, southwest of Riyadh, without naming the threat.",
+            "British Prime Minister Andy Burnham spoke with President Trump shortly before the strikes began and pressed him to weigh every alternative to military action, according to a Downing Street statement cited by NBC News."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "The new Congress is sworn in Sunday, and a House vote on ending the war could follow early next week. Oil trading reopens Sunday night. Also watch for further State Department advisory changes across the region and for any Iranian fire aimed at U.S. bases or Gulf states."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNN",
+          "title": "US and Israel launch airstrikes against Iran in major, multi-day operation: Live updates",
+          "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+        },
+        {
+          "name": "NBC News",
+          "title": "Live updates: U.S. and Israel launch major new attack on Iran",
+          "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-01-us-israel-iran-strikes",
       "beat": "defense-aviation",
       "headline": "U.S. and Israel strike Iran again, and Israel detects Iranian missiles",
