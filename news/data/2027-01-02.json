@@ -2,6 +2,77 @@
   "date": "2027-01-02",
   "articles": [
     {
+      "slug": "2027-01-02-trump-says-mojtaba-khamenei-dead",
+      "beat": "defense-aviation",
+      "headline": "President Trump says Iran's Supreme Leader Mojtaba Khamenei is dead, along with several senior generals",
+      "deck": "The White House posted President Trump's statement Saturday morning, about 16 hours after an Israeli strike on a compound in Mashhad. Iran has not confirmed the death, and Iranian officials said earlier Saturday that he survived.",
+      "summary": "President Trump said Saturday that Iran's Supreme Leader Mojtaba Khamenei has been killed, along with several of Iran's top generals, calling it the most important moment of the war. Iranian officials had earlier insisted he was alive, and Tehran had not confirmed his death when this story was published.",
+      "date": "2027-01-02",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "President Trump announced Saturday that Iran's Supreme Leader Mojtaba Khamenei has been killed, a day after Israel struck a compound in the northeastern Iranian city of Mashhad where U.S. and Israeli officials believed he was sheltering.",
+            "\"The Ayatollah, Mojtaba Khamenei, is dead, along with numerous of his highest ranking Generals,\" President Trump said in a statement the White House shared on X at 10:32 a.m. Arizona time. President Trump called the death \"a colossal Military Victory\" and \"by far, the Biggest, and Most Important, Moment of the War.\" The statement did not name the generals or describe how the death was confirmed.",
+            "Fox News reported that the Supreme Leader died in a targeted Israeli strike. Iran had not confirmed his death at the time of publication."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Iranian forces and allied groups have answered each round of strikes with missile and drone attacks across the region, so Americans in the Middle East should expect heightened risk in the hours ahead. Anyone in or traveling to the region should follow U.S. State Department alerts and enroll in the department's Smart Traveler Enrollment Program. Oil markets reopen Monday, and traders are likely to weigh the news along with the attacks on Gulf energy sites."
+          ]
+        },
+        {
+          "heading": "Iran had said he survived",
+          "paragraphs": [
+            "Earlier Saturday, Iranian officials disputed reports of his death. Revolutionary Guard commander Maj. Gen. Ahmad Vahidi, who had been reported to be with the Supreme Leader in Mashhad, told Iranian state television by phone that the reports were false, according to Iran International. Iranian Foreign Minister Abbas Araghchi told regional governments the Supreme Leader was alive, as Posted Weekly [previously reported](/news/2027-01-02-iran-araghchi-says-khamenei-alive-israeli-reports-killed.html).",
+            "The Israel Defense Forces said the Mashhad strike was aimed at the Supreme Leader. Before Saturday's statement, officials told Axios that Israel had informed Washington of strong signs he was inside the building, which was flattened. On Friday night, President Trump put the odds that he had been killed at 50-50 or 70-30."
+          ]
+        },
+        {
+          "heading": "A second Supreme Leader killed in under a year",
+          "paragraphs": [
+            "Mojtaba Khamenei succeeded his father, Supreme Leader Ali Khamenei, who was killed on Feb. 28, 2026, the first day of the earlier U.S. and Israeli campaign against Iran. The younger Khamenei had not appeared in public since then, Fox News reported. Under Iran's constitution, the Assembly of Experts chooses the Supreme Leader."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Watch for confirmation or denial from Iranian state media and the Supreme Leader's office, any word on which generals were killed, and whether Iran's Assembly of Experts moves to name a successor. Iran's response could also shape the regional foreign ministers' meeting planned in Tehran on Sunday."
+          ]
+        }
+      ],
+      "embeds": [],
+      "sources": [
+        {
+          "name": "The White House",
+          "title": "Statement from President Donald J. Trump on the death of Mojtaba Khamenei",
+          "url": "https://x.com/WhiteHouse/status/2139414610893578569"
+        },
+        {
+          "name": "Fox News",
+          "title": "US, Israel strike Mashhad targeting Iran's supreme leader Khamenei",
+          "url": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials"
+        },
+        {
+          "name": "Iran International",
+          "title": "IRGC chief denies reports of Khamenei's death in call to state TV",
+          "url": "https://www.iranintl.com/en/202701028523"
+        },
+        {
+          "name": "Axios",
+          "title": "Israel targets Mojtaba Khamenei in assassination attempt",
+          "url": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel"
+        },
+        {
+          "name": "New York Post",
+          "title": "Trump says there's a 50-50, maybe 70-30 chance Khamenei is dead",
+          "url": "https://nypost.com/2027/01/01/world-news/trump-says-theres-a-50-50-maybe-70-30-chance-khamenei-is-dead/"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-02-iraq-42-killed-strikes-10-provinces-uae-intercepts",
       "beat": "defense-aviation",
       "headline": "Iraq says 42 killed in strikes across 10 provinces as UAE reports 102 Iranian missiles and drones",

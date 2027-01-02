@@ -224,10 +224,11 @@
       "date": "2027-01-02",
       "file": "news/2027-01-02.html",
       "data": "news/data/2027-01-02.json",
-      "article_count": 20,
+      "article_count": 21,
       "brief_count": 5,
-      "headline_count": 25,
+      "headline_count": 26,
       "articles": [
+        "news/2027-01-02-trump-says-mojtaba-khamenei-dead.html",
         "news/2027-01-02-iraq-42-killed-strikes-10-provinces-uae-intercepts.html",
         "news/2027-01-02-saudi-confirms-ras-tanura-attack-iran-gulf-oil-terminals.html",
         "news/2027-01-02-uk-burnham-does-not-support-iran-strikes.html",

@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://postedweekly.com/news/2027-01-02-trump-says-mojtaba-khamenei-dead.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Posted Weekly</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T10:38:50-07:00</news:publication_date>
+      <news:title>President Trump says Iran&#x27;s Supreme Leader Mojtaba Khamenei is dead, along with several senior generals</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://postedweekly.com/news/2027-01-02-iraq-42-killed-strikes-10-provinces-uae-intercepts.html</loc>
     <news:news>
       <news:publication>
