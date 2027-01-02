@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://postedweekly.com/news/2027-01-02-iraq-42-killed-strikes-10-provinces-uae-intercepts.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Posted Weekly</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T10:21:48-07:00</news:publication_date>
+      <news:title>Iraq says 42 killed in strikes across 10 provinces as UAE reports 102 Iranian missiles and drones</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://postedweekly.com/news/2027-01-02-saudi-confirms-ras-tanura-attack-iran-gulf-oil-terminals.html</loc>
     <news:news>
       <news:publication>

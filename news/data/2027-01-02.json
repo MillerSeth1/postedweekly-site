@@ -2,6 +2,80 @@
   "date": "2027-01-02",
   "articles": [
     {
+      "slug": "2027-01-02-iraq-42-killed-strikes-10-provinces-uae-intercepts",
+      "beat": "defense-aviation",
+      "headline": "Iraq says 42 killed in strikes across 10 provinces as UAE reports 102 Iranian missiles and drones",
+      "deck": "Iraqi military officials raised the toll from Saturday's attacks and opened investigations without naming who carried them out. In the UAE, the Defense Ministry said one person was killed by Iranian fire.",
+      "summary": "Iraqi authorities said Saturday that attacks on 25 sites in 10 provinces killed 42 people and wounded 165, and Iraqi Prime Minister Ali al-Zaidi condemned them. The UAE Defense Ministry said its air defenses took on 102 missiles and drones fired from Iran, including 21 ballistic missiles, and that an Indian national was killed.",
+      "date": "2027-01-02",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "The fighting set off by renewed U.S. and Israeli strikes on Iran spread further across the region Saturday, with Iraq reporting dozens of deaths at home and the United Arab Emirates reporting more than 100 incoming Iranian missiles and drones.",
+            "The Security Media Office of Iraq's commander-in-chief of the armed forces said 42 people were killed and 165 were wounded, citing updated Health Ministry figures, according to Shafaq News. The office had earlier put the toll at 28 dead and 120 wounded, 964media reported. Members of the security forces and civilians were among the casualties.",
+            "The office listed 25 targeted sites spread over 10 provinces, among them Baghdad, Karbala, Anbar, Kirkuk and Nineveh. It did not name those responsible and said investigations had begun, according to 964media."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Americans in Iraq or the UAE, and anyone with relatives there, should follow U.S. State Department alerts and register with the department's Smart Traveler Enrollment Program to receive updates. Travelers connecting through Gulf hubs should confirm their flight status directly with their airline before leaving home."
+          ]
+        },
+        {
+          "heading": "Who was hit in Iraq",
+          "paragraphs": [
+            "The Popular Mobilization Forces, a state-sanctioned umbrella of armed groups, said overnight strikes on its positions killed 10 fighters and wounded 10, Rudaw reported. The group counted four deaths at its Baghdad headquarters in the Green Zone, three at a Shiite religious gathering place in Karbala province and three more in the west of Anbar province.",
+            "Iraq's Defense Ministry said three airstrikes on an army company's headquarters in the Rutba district of Anbar killed three soldiers and wounded 14, according to 964media. The outlet also said Mohammed Majid, a camera operator for Al-Forat TV, died in a later strike in Karbala, and six of his co-workers were hurt.",
+            "Iraqi Prime Minister Ali al-Zaidi condemned the attacks, ordered an investigation and visited the wounded. \"Iraq will not be an arena for settling scores or a launching pad for aggression against any country,\" Iraqi Prime Minister Ali al-Zaidi said, according to Rudaw."
+          ]
+        },
+        {
+          "heading": "UAE reports one killed",
+          "paragraphs": [
+            "The UAE Ministry of Defence said Iran fired 75 drones, 21 ballistic missiles and six cruise missiles at the country on Saturday and that its air defenses engaged them, Gulf News reported. One Indian national was killed, and 14 people from Nepal, India and Pakistan were injured.",
+            "The UAE Ministry of Foreign Affairs condemned the attacks as a violation of the country's sovereignty and said the UAE holds Iran responsible, reserving its right to respond under international law, according to Gulf News."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Watch for the findings of Iraq's investigations and any claim of responsibility, whether Iraqi casualty figures rise again, and whether the UAE follows its warning with action. Regional foreign ministers are still scheduled to meet in Tehran on Sunday."
+          ]
+        }
+      ],
+      "embeds": [
+        {
+          "url": "https://x.com/AJEnglish/status/2139402716371906770",
+          "credit": "Video: Al Jazeera English (@AJEnglish) on X",
+          "caption": "Al Jazeera English reports on strikes that hit sites in 10 Iraqi provinces and the Iraqi prime minister's condemnation."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Shafaq News",
+          "title": "Iraq airstrike toll: 42 dead, 165 wounded",
+          "url": "https://shafaq.com/en/Security/Iraq-airstrike-toll-42-dead-165-wounded"
+        },
+        {
+          "name": "964media",
+          "title": "At least 42 killed, 165 wounded as strikes hit across Iraq",
+          "url": "https://en.964media.com/58093/"
+        },
+        {
+          "name": "Rudaw",
+          "title": "Iraq's PMF says 10 fighters killed, 10 wounded in overnight strikes",
+          "url": "https://www.rudaw.net/english/categories/iraq/1080877"
+        },
+        {
+          "name": "Gulf News",
+          "title": "UAE intercepts 21 ballistic missiles, 75 drones from Iran; one dead, 14 injured",
+          "url": "https://gulfnews.com/uae/uae-intercepts-21-ballistic-missiles-75-drones-from-iran-one-dead-14-injured-1.500803766"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-02-saudi-confirms-ras-tanura-attack-iran-gulf-oil-terminals",
       "beat": "defense-aviation",
       "headline": "Saudi Arabia confirms attack on Ras Tanura refinery as Iran threatens Gulf oil terminals",
