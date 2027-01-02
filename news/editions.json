@@ -224,10 +224,11 @@
       "date": "2027-01-02",
       "file": "news/2027-01-02.html",
       "data": "news/data/2027-01-02.json",
-      "article_count": 4,
+      "article_count": 5,
       "brief_count": 0,
-      "headline_count": 4,
+      "headline_count": 5,
       "articles": [
+        "news/2027-01-02-iran-health-ministry-97-killed-iraq-28-killed.html",
         "news/2027-01-02-iran-araghchi-says-khamenei-alive-israeli-reports-killed.html",
         "news/2027-01-02-us-embassy-riyadh-hit-hormuz-shipping-support-suspended.html",
         "news/2027-01-02-israel-strikes-natanz-iran-confirms-fordow-hit.html",

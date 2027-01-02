@@ -2,6 +2,65 @@
   "date": "2027-01-02",
   "articles": [
     {
+      "slug": "2027-01-02-iran-health-ministry-97-killed-iraq-28-killed",
+      "beat": "defense-aviation",
+      "headline": "Iran says at least 97 people were killed in the new U.S. and Israeli strikes, and Iraq reports 28 dead",
+      "deck": "Iran's Health Ministry says 389 people were wounded, including 25 minors, and an 18-month-old child is among the dead. Iraq's military says attacks on 25 sites in 10 provinces killed 28 people. Neither toll has been independently verified.",
+      "summary": "Iran's Health Ministry put the toll Saturday at 97 dead and 389 injured from the renewed U.S. and Israeli airstrikes, The Associated Press reported. In neighboring Iraq, the military said attacks on 25 sites in 10 provinces killed 28 people and wounded 120.",
+      "date": "2027-01-02",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "The first official death toll from the renewed air campaign is in, and it comes from Tehran. Hossein Kermanpour, the spokesman for Iran's Health Ministry, said Saturday that at least 97 people had been killed and 389 wounded by U.S. and Israeli strikes across the country, according to The Associated Press and Iran's state news agency IRNA.",
+            "Mr. Kermanpour said 215 people remained in the hospital. Of the wounded, 91 were women and 25 were under 18, he said, and the youngest person killed was an 18-month-old child from Hormozgan Province on the Gulf coast. The ministry did not say how many of the dead were military personnel or civilians, and the figures could not be independently confirmed. The U.S. and Israeli militaries have not released casualty estimates."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Rising casualty counts on both sides of the Gulf tend to harden positions and can make a quick pause less likely. Americans in Iraq and the Gulf should expect more attacks on U.S. sites and should follow embassy alerts. U.S. citizens abroad who need help can call 1-888-407-4747 from the U.S. or Canada, or +1-202-501-4444 from overseas."
+          ]
+        },
+        {
+          "heading": "Deadly day in Iraq",
+          "paragraphs": [
+            "Iraq's Security Media Cell, which speaks for the commander-in-chief of the armed forces, said attacks between midnight and 1 p.m. local time hit 25 sites spread over 10 provinces, from Nineveh and Kirkuk in the north to Muthanna in the south, including Baghdad and Karbala. Citing Health Ministry figures, it said 28 people were killed and 120 wounded, among them members of the security forces and civilians.",
+            "The statement did not say who carried out the attacks. Iraq's ruling Coordination Framework alliance blamed the United States and Israel, the AP reported. The National, based in Abu Dhabi, reported that the U.S. Embassy in Baghdad and the airport in Erbil were also attacked. The Popular Mobilization Forces, a state-affiliated umbrella group that includes Iran-aligned factions, said at least 10 of its members were killed."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "President Trump holds a news conference on Iran at 9 a.m. Eastern time, 7 a.m. in Arizona. Watch for any U.S. or Israeli account of civilian harm, updated tolls from Tehran and Baghdad, and whether Iraq's government formally blames any country for the attacks."
+          ]
+        }
+      ],
+      "embeds": [],
+      "sources": [
+        {
+          "name": "The Associated Press (via The Philadelphia Inquirer)",
+          "title": "Nearly 100 people killed in US and Israeli strikes in Iran Saturday, health ministry says",
+          "url": "https://www.inquirer.com/wires/ap/us-embassy-doha-damaged-drone-attack-without-casualties-qatars-interior-ministry-says-20270102.html"
+        },
+        {
+          "name": "Report.az",
+          "title": "US-Israeli strikes on Iran kill 97, leave nearly 390 injured",
+          "url": "https://report.az/en/region/us-israeli-strikes-on-iran-kill-97-leave-nearly-390-injured"
+        },
+        {
+          "name": "The National",
+          "title": "At least 28 killed in wave of deadly attacks on Iraq",
+          "url": "https://www.thenationalnews.com/news/mena/2027/01/02/iraq-hit-by-wave-of-deadly-attacks-as-iran-war-resumes/"
+        },
+        {
+          "name": "Shafaq News",
+          "title": "Attacks on 25 sites across Iraq kill 28 and wound 120",
+          "url": "https://shafaq.com/en/Security/Attacks-on-25-sites-across-Iraq-kill-28-and-wound-120"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-02-iran-araghchi-says-khamenei-alive-israeli-reports-killed",
       "beat": "defense-aviation",
       "headline": "Iran's foreign minister says Supreme Leader Mojtaba Khamenei is alive, disputing Israeli reports that he was killed",
