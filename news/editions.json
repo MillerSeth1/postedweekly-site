@@ -1,5 +1,5 @@
 {
-  "latest": "2027-01-01",
+  "latest": "2027-01-02",
   "editions": [
     {
       "date": "2026-12-23",
@@ -219,6 +219,17 @@
         "news/2027-01-01-arizona-deed-fraud-alerts-county-assessors.html"
       ],
       "brief_article_count": 4
+    },
+    {
+      "date": "2027-01-02",
+      "file": "news/2027-01-02.html",
+      "data": "news/data/2027-01-02.json",
+      "article_count": 1,
+      "brief_count": 0,
+      "headline_count": 1,
+      "articles": [
+        "news/2027-01-02-idf-confirms-strike-khamenei-mashhad.html"
+      ]
     }
   ]
 }
