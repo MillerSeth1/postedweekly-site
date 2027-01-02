@@ -2,6 +2,123 @@
   "date": "2027-01-02",
   "articles": [
     {
+      "slug": "2027-01-02-uk-burnham-does-not-support-iran-strikes",
+      "beat": "defense-aviation",
+      "headline": "Britain says it does not support the U.S.-Israeli strikes on Iran as allies push for talks",
+      "deck": "British Prime Minister Andy Burnham said his country favored further economic pressure on Iran, while Turkey offered to help bring back negotiations.",
+      "summary": "British Prime Minister Andy Burnham said Saturday that the U.K. took no part in the new U.S. and Israeli strikes on Iran and does not support them. Turkey has offered to help revive negotiations aimed at ending the war.",
+      "date": "2027-01-02",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "The United States and Israel launched renewed strikes on Iran without the backing of Britain, one of Washington's closest allies. British Prime Minister Andy Burnham issued a statement Saturday after leading a meeting of the British government's emergency committee, BBC News reported.",
+            "\"The UK was not involved in these strikes and we do not support them,\" British Prime Minister Andy Burnham said, according to the full statement published by Manchester Evening News."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "British Prime Minister Andy Burnham warned that the strikes could further raise the cost of fuel, groceries and household bills, BBC News reported. British Prime Minister Andy Burnham told BBC News that using military force would likely add to living-cost pressures.",
+            "The conflict has also endangered civilians well beyond Iran. Al Jazeera reported Saturday that falling debris from the attacks has killed at least 16 people across the region."
+          ]
+        },
+        {
+          "heading": "British government wanted economic pressure instead",
+          "paragraphs": [
+            "\"We share the deep frustration with Iran and its failure to enter into meaningful negotiations,\" British Prime Minister Andy Burnham said in the statement. \"However, more conflict in the Middle East is not the answer,\" British Prime Minister Andy Burnham added.",
+            "Before the strikes, British Prime Minister Andy Burnham had urged President Trump to consider alternatives to military action, as [Posted Weekly reported Friday](/news/2027-01-01-iran-strikes-gulf-travel-warnings-congress.html). British Prime Minister Andy Burnham said he proposed a new round of economic pressure during that Friday call, POLITICO reported.",
+            "British Prime Minister Andy Burnham also condemned Iran's attacks on British territory and on allies, which he called unjustified, and said Iran must not be allowed to build a nuclear weapon, BBC News reported. British Prime Minister Andy Burnham said Britain would work with European Union and Gulf partners toward a diplomatic settlement while remaining ready to defend its people and allies."
+          ]
+        },
+        {
+          "heading": "Turkey and France seek an end to the fighting",
+          "paragraphs": [
+            "Turkish Foreign Minister Hakan Fidan told Iranian Foreign Minister Abbas Araghchi by phone Saturday that Turkey was prepared to help restart diplomacy, Al Jazeera reported, citing sources in Turkey's Foreign Ministry. Turkey has also offered to help mediate, Al Jazeera reported.",
+            "French President Emmanuel Macron called on Saturday for the U.S. and Israeli strikes to end, saying they \"must swiftly cease,\" according to the newspaper Punch."
+          ]
+        },
+        {
+          "heading": "Washington blames Iran for rejecting diplomacy",
+          "paragraphs": [
+            "Secretary of State Marco Rubio said Saturday that Iran chose to \"reject peace\" despite having \"multiple chances to talk,\" CNN wrote on X.",
+            "Asked by CBS News why Vice President JD Vance missed Saturday's news conference on the strikes, White House press secretary Mike Waltz cited \"operational security,\" CBS News wrote on X. White House press secretary Mike Waltz added that the two leaders remained in constant communication."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "On Sunday, Jan. 3, foreign ministers from Pakistan, Saudi Arabia, Turkey, Egypt and Qatar are scheduled to meet Iranian leaders in Tehran, Pakistan's Dawn newspaper reported. French President Emmanuel Macron is also due to lead a meeting of French defense and security officials on Sunday, Punch reported.",
+            "Democrats take control of the new Congress on Sunday, and BBC News reported that they are promising legislation to end the war. President Trump could veto any such measure, BBC News reported."
+          ]
+        }
+      ],
+      "embeds": [
+        {
+          "url": "https://x.com/CENTCOM/status/2139393309311164618",
+          "credit": "Video: U.S. Central Command (@CENTCOM) on X",
+          "caption": "U.S. Central Command says sailors on the aircraft carrier USS Theodore Roosevelt are preparing and launching Navy fighter jets for operations against Iran."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "Military action not the answer when dealing with Iran, Burnham tells BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo"
+        },
+        {
+          "name": "Manchester Evening News",
+          "title": "Andy Burnham issues statement on Middle East conflict after phone call with Trump and emergency Cobra meeting",
+          "url": "https://www.manchestereveningnews.co.uk/news/uk-news/andy-burnham-issues-statement-middle-35128666"
+        },
+        {
+          "name": "POLITICO",
+          "title": "UK does not support US-Israeli strikes on Iran, Burnham says",
+          "url": "https://www.politico.eu/article/uk-does-not-support-us-israeli-strikes-on-iran-andy-burnham-says/"
+        },
+        {
+          "name": "ABC News on X",
+          "title": "British Prime Minister Andy Burnham says the U.K. does not support the strikes",
+          "url": "https://x.com/ABC/status/2139393601800929572"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes",
+          "url": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes"
+        },
+        {
+          "name": "Al Jazeera English on X",
+          "title": "Al Jazeera reports deaths from falling debris across the region",
+          "url": "https://x.com/AJEnglish/status/2139393836900307355"
+        },
+        {
+          "name": "Punch",
+          "title": "US-Israeli strikes on Iran must swiftly cease, says Macron",
+          "url": "https://punchng.com/us-israeli-strikes-on-iran-must-swiftly-cease-says-macron/"
+        },
+        {
+          "name": "CNN on X",
+          "title": "Secretary of State Marco Rubio says Iran chose to reject peace",
+          "url": "https://x.com/CNN/status/2139391506033066080"
+        },
+        {
+          "name": "CBS News on X",
+          "title": "White House press secretary Mike Waltz explains Vice President JD Vance's absence",
+          "url": "https://x.com/CBSNews/status/2139393679668166950"
+        },
+        {
+          "name": "Dawn",
+          "title": "Regional foreign ministers to meet Iranian leaders tomorrow",
+          "url": "https://www.dawn.com/news/2055357"
+        },
+        {
+          "name": "BBC News",
+          "title": "US-Israel strikes on Iran live: Trump giving update after US-Israeli strikes",
+          "url": "https://www.bbc.com/news/live/cm9wwgg2vnk9t"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-02-caine-1000-targets-iran-hegseth-negotiations-closed",
       "beat": "defense-aviation",
       "headline": "Gen. Caine says U.S. struck over 1,000 Iran targets; Secretary Hegseth rules out talks",
