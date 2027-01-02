@@ -2,6 +2,85 @@
   "date": "2027-01-02",
   "articles": [
     {
+      "slug": "2027-01-02-saudi-confirms-ras-tanura-attack-iran-gulf-oil-terminals",
+      "beat": "defense-aviation",
+      "headline": "Saudi Arabia confirms attack on Ras Tanura refinery as Iran threatens Gulf oil terminals",
+      "deck": "The Saudi Defense Ministry said Saturday that an attack on the country's largest refinery came from Iran. Saudi officials have not disclosed damage or casualties.",
+      "summary": "Saudi Arabia confirmed on Saturday that its Ras Tanura refinery came under an attack that originated in Iran, without giving details of damage or casualties. Ports in Qatar, Oman and Iraq have halted operations or told ships to leave amid further Iranian threats against Gulf oil infrastructure.",
+      "date": "2027-01-02",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Saudi Arabia confirmed Saturday that its largest refinery, Ras Tanura, came under attack from Iran, as ports around the Gulf sent ships away amid Iranian threats.",
+            "Saudi Defense Ministry spokesperson Major General Turki Al-Malki said the attack originated in Iran, according to a statement from the state-run Saudi Press Agency. Earlier Saturday, Iran's Islamic Revolutionary Guard Corps said its aerospace force had targeted Ras Tanura, petrochemical facilities in the Saudi city of Jubail and the UAE's Ruwais refinery, [as Posted Weekly previously reported](/news/2027-01-02-irgc-claims-strikes-ras-tanura-jubail-ruwais.html). The guard called its actions retaliation for attacks on Iran's energy facilities that it attributed to the United States and Israel, The Jerusalem Post reported.",
+            "The Saudi statement gave no information about casualties or about whether the refinery, on the kingdom's eastern coast, remains in service. Reuters reported that Saudi officials also did not immediately describe any damage."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Oil markets are closed for the weekend, so drivers and investors will get a clearer picture of any price reaction when trading reopens Monday. Prolonged disruption to Gulf exports could raise the cost of crude oil and, later, gasoline at U.S. pumps.",
+            "Americans with plans to visit Saudi Arabia, or with relatives living there, should check U.S. State Department guidance. The department has moved Saudi Arabia to Level 4 and advised Americans against traveling there, Rudaw reported. Six other countries in the region received that same, most severe advisory: Bahrain, Kuwait, Qatar, Oman, Jordan and the UAE, according to Rudaw."
+          ]
+        },
+        {
+          "heading": "Iran threatens terminals that receive tankers",
+          "paragraphs": [
+            "Iran's Revolutionary Guard said that, beginning at 6:30 a.m. Arizona time Saturday, oil tankers could not dock at terminals in the Persian Gulf or the Gulf of Oman, and warned that any terminal ignoring the order would be treated as a military target, according to Rudaw.",
+            "If strikes against Iran continue, Iranian forces will also go after ports, oil terminals and undersea internet equipment and increase attacks on ships, a senior Iranian official said, according to Reuters.",
+            "Several countries' ports have already responded. QatarEnergy, Qatar's state energy company, stopped port operations and told all vessels to leave its Ras Laffan and Mesaieed ports, Reuters reported. Sources told Reuters that Iraq had halted exports from its southern oil terminals and that Oman's Sohar port had directed ships to move into international waters."
+          ]
+        },
+        {
+          "heading": "Israeli Prime Minister Gadi Eisenkot leaves room for a wider campaign",
+          "paragraphs": [
+            "Israeli Prime Minister Gadi Eisenkot opened an emergency cabinet meeting Saturday by describing the joint U.S.-Israeli military effort against Iran as \"a highly focused campaign, limited in scope, but it may evolve,\" according to an AFP report published by The Hindu. Israeli Prime Minister Gadi Eisenkot described the first 12 to 14 hours as successful in both defense and attack, The Hindu reported.",
+            "In Europe, British Prime Minister Andy Burnham told BBC News that Britain, France and Germany were aligned as Britain works toward a diplomatic end to the conflict."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "An update from Saudi officials on the condition of Ras Tanura would clarify how much refining capacity, if any, has been lost. It also remains to be seen when Qatar and Iraq will resume port operations and exports. Oil traders will weigh those developments, along with any decision by the United States and Israel to widen their campaign, when markets reopen."
+          ]
+        }
+      ],
+      "embeds": [],
+      "sources": [
+        {
+          "name": "Saudi Press Agency",
+          "title": "Defense Ministry Spokesperson: Brutal Attack on Ras Tanura Refinery Originated in Iran",
+          "url": "https://www.spa.gov.sa/en/N2770525"
+        },
+        {
+          "name": "Reuters, via Al-Monitor",
+          "title": "Iran threatens Gulf oil terminal attacks, Saudi Arabia says largest refinery hit",
+          "url": "https://www.al-monitor.com/originals/2027/01/iran-threatens-gulf-oil-terminal-attacks-saudi-arabia-says-largest-refinery-hit"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "title": "IRGC says it struck Saudi, UAE oil sites in 'initial response' to attack on Iran's Shazand refinery",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-920115"
+        },
+        {
+          "name": "Rudaw",
+          "title": "Iran threatens to strike Gulf oil terminals as US-Israeli attacks intensify",
+          "url": "https://www.rudaw.net/english/categories/iran/1080876/iran-threatens-to-strike-gulf-oil-terminals-as-us-israeli-attacks-intensify"
+        },
+        {
+          "name": "AFP, via The Hindu",
+          "title": "Israel’s campaign against Iran 'limited' in scope but could evolve: PM Eisenkot",
+          "url": "https://www.thehindu.com/news/international/israels-campaign-against-iran-limited-in-scope-but-could-evolve-pm-eisenkot/article71884131.ece"
+        },
+        {
+          "name": "BBC News",
+          "title": "Military action not the answer when dealing with Iran, Burnham tells BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-02-uk-burnham-does-not-support-iran-strikes",
       "beat": "defense-aviation",
       "headline": "Britain says it does not support the U.S.-Israeli strikes on Iran as allies push for talks",
