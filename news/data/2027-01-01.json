@@ -2,6 +2,77 @@
   "date": "2027-01-01",
   "articles": [
     {
+      "slug": "2027-01-01-cuba-acknowledges-drones-bombed-havana-site",
+      "beat": "defense-aviation",
+      "headline": "Cuba confirms drone work at Havana site hit by U.S. as threat dispute continues",
+      "deck": "Cuban military officials say the aerial and naval drones were defensive. President Trump has described the site's drones as advanced weapons capable of reaching the United States.",
+      "summary": "Cuba's military acknowledged Friday that it was developing drones at the Havana complex bombed by U.S. forces on Dec. 28, but said they were only for defense. The two governments still disagree over whether those drones threatened the United States.",
+      "date": "2027-01-01",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Dozens of drones built for use in the air and at sea were in development at a Havana military complex when U.S. warplanes bombed it on Monday, Dec. 28, Cuba's military acknowledged Friday, Jan. 1.",
+            "Captain Lázaro Hernández Gómez, who directs the Granma Military Industrial Enterprise, told reporters that the complex housed roughly 50 sea-going drones, plus between 20 and 30 aerial ones. Captain Hernández Gómez led the Cuban government's tour in Havana's Casablanca neighborhood. It marked the first visit to the complex by the foreign press after the bombing."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "For Americans, the central question is whether Cuba's drones could reach people in the United States. President Trump has said the bombed site held sophisticated drones capable of striking the country. Cuba rejects that description, and analysts have questioned it.",
+            "Flight restrictions remain in effect for travelers to Cuba. The Federal Aviation Administration ban covering part of eastern Cuba lasts until Jan. 3, [as Posted Weekly reported earlier today](/news/2027-01-01-faa-extends-cuba-flight-ban-airlines-resume.html)."
+          ]
+        },
+        {
+          "heading": "Cuba calls the drones defensive and says the work was open",
+          "paragraphs": [
+            "According to Captain Hernández Gómez, the aerial drones used small electric motors and could travel roughly 10 kilometers, or about 6 miles. The Cuban officer said the technology was \"purely defensive\" and could never serve an offensive purpose.",
+            "During the tour, Captain Hernández Gómez confirmed that photographs of drones released by the United States were real, but denied that the program was secret. The officer said the complex receives many visitors and has no underground buildings.",
+            "The Cuban military had described the facility as a place that produced and repaired household goods. The Defense Post reported that Cuban officials had also listed cutlery and metal doors among its products."
+          ]
+        },
+        {
+          "heading": "Reporters see damaged workshops and household goods",
+          "paragraphs": [
+            "AFP reported that the warehouses shown to reporters were punctured with holes and contained rubble and twisted metal. One burned warehouse held the remains of household appliances and industrial machinery.",
+            "The strike involved four F-35 fighter jets dropping small-diameter bombs, according to General Dan Caine, the Joint Chiefs chairman."
+          ]
+        },
+        {
+          "heading": "U.S. and Cuba remain divided over the risk",
+          "paragraphs": [
+            "CNN and CBS reported that the CIA recently assessed Cuba's drones as lacking the range to get to U.S. territory. [In a separate story today](/news/2027-01-01-cuba-intelligence-letter-congress-drones.html), Posted Weekly covered the letter in which U.S. intelligence officials told Congress that Cuba had accelerated its drone work without providing evidence of an imminent attack.",
+            "President Miguel Díaz-Canel had previously rejected the U.S. justification for the bombing as false.",
+            "On Friday, the Wall Street Journal reported that Washington was moving offensive military equipment in case President Trump orders another round of strikes on Cuba, according to unnamed U.S. officials cited by the Journal. Those officials said President Trump had not reached a final decision and wanted to give diplomacy time. Asked about that report, the Pentagon offered no comment."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "The next developments to watch are whether talks between the two countries progress and whether the FAA lets its eastern Cuba restriction expire on Sunday, Jan. 3. President Trump has said the governments are talking and has warned that the United States could act again if those talks fail.",
+            "On Thursday, President Miguel Díaz-Canel said the two countries could address their differences through dialogue, provided there was no interference in Cuba's internal affairs and no preconditions."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "AFP via Breitbart",
+          "title": "In wreckage of site bombed by US, Cuba says drones were 'defensive'",
+          "url": "https://www.breitbart.com/news/in-wreckage-of-site-bombed-by-us-cuba-says-drones-were-defensive/"
+        },
+        {
+          "name": "AFP via Le Temps",
+          "title": "Live, Cuba – Cuban military official acknowledges drone production at base bombed by the United States",
+          "url": "https://www.letemps.ch/en/world/americas/live-cuba-cuban-military-official-acknowledges-drone-production-at-base-bombed-by-the-united-states"
+        },
+        {
+          "name": "The Defense Post",
+          "title": "Cuba Acknowledges Drone Production at US-Bombed Plant, Says It Was Defensive",
+          "url": "https://thedefensepost.com/2027/01/01/cuba-acknowledges-drone-production-at-us-bombed-plant-says-it-was-defensive/"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-01-iran-moab-bomb-jordan-bahrain-travel-warnings",
       "beat": "defense-aviation",
       "headline": "U.S. drops its largest non-nuclear bomb on Iran as travel warnings expand to Jordan, Bahrain",
