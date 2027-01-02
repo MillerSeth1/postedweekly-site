@@ -2,6 +2,65 @@
   "date": "2027-01-02",
   "articles": [
     {
+      "slug": "2027-01-02-irgc-claims-strikes-ras-tanura-jubail-ruwais",
+      "beat": "defense-aviation",
+      "headline": "Iran's Revolutionary Guard says it struck Saudi and UAE oil sites, including Ras Tanura; neither country has confirmed damage",
+      "deck": "The Islamic Revolutionary Guard Corps said it targeted Saudi Arabia's Ras Tanura refinery and Jubail petrochemical complex and the UAE's Ruwais refinery in response to strikes on Iran's own energy facilities. Saudi Arabia and the UAE have not confirmed any hits.",
+      "summary": "Iran's Revolutionary Guard said Saturday that it struck three major Gulf energy sites: Saudi Arabia's Ras Tanura refinery and Jubail petrochemical facilities, and the UAE's Ruwais refinery. The claim has not been confirmed by Saudi or Emirati authorities. President Trump has warned that an Iranian attack on regional energy facilities would lead the U.S. to destroy Iran's energy infrastructure.",
+      "date": "2027-01-02",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Iran says it has taken the war to the Gulf's oil industry. In a statement carried by Iranian media shortly before 7 a.m. Arizona time Saturday, the Islamic Revolutionary Guard Corps said it had targeted the Ras Tanura oil refinery and the Jubail petrochemical facilities in Saudi Arabia, and the Ruwais oil refinery in the United Arab Emirates, as BBC Persian journalist Parham Ghobadi reported.",
+            "The Revolutionary Guard called the strikes retaliation for U.S. and Israeli attacks on Iran's refineries and other infrastructure, and warned of a far greater response if Iran's industrial and oil sites are hit again. As of publication, neither Saudi Arabia, the UAE, Saudi Aramco nor the Abu Dhabi National Oil Company had confirmed any strike or damage, and the claim could not be independently verified."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Ras Tanura is Saudi Arabia's main crude export terminal and one of the largest refineries in the region, and Ruwais is the UAE's largest refinery. Confirmed damage at either would likely push oil and gasoline prices higher. With U.S. escort support in the Strait of Hormuz suspended and Gulf ports clearing ships, fuel prices are worth watching this week."
+          ]
+        },
+        {
+          "heading": "A line President Trump drew",
+          "paragraphs": [
+            "When he announced the joint strikes, President Trump said an Iranian attack on its neighbors' energy sites would lead the United States to wipe out Iran's own energy sector and more of its economy, according to The Jerusalem Post. Israeli military officials have also said Iran's energy sector could come under attack.",
+            "Earlier Saturday, Maj. Gen. Ahmad Vahidi, the Revolutionary Guard commander, told state television that Tehran never meant to go after infrastructure, but that attacks on Iranian refineries were a big mistake that would bring a firm response."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "President Trump holds a news conference on Iran at 9 a.m. Eastern time, 7 a.m. in Arizona. Watch for statements from Saudi Arabia, the UAE, Saudi Aramco and the Abu Dhabi National Oil Company, any U.S. response aimed at Iran's energy sector, and oil prices when trading resumes."
+          ]
+        }
+      ],
+      "embeds": [],
+      "sources": [
+        {
+          "name": "Parham Ghobadi, BBC Persian, on X",
+          "title": "Iran's Revolutionary Guards say they have targeted three energy facilities",
+          "url": "https://x.com/BBCParham/status/2139355513594990962"
+        },
+        {
+          "name": "Clash Report on X",
+          "title": "IRGC claims it struck Jubail, Ras Tanura and Ruwais",
+          "url": "https://x.com/clashreport/status/2139351879633281515"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "title": "IDF targets Iran's chemical weapons program, weighs strikes on energy sites",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-920070"
+        },
+        {
+          "name": "Clash Report",
+          "title": "Ahmad Vahidi speaks on Iranian TV and rejects reports of his death",
+          "url": "https://clashreport.com/world/articles/ahmad-vahidi-speaks-on-iranian-tv-and-rejects-reports-of-his-death-lyapjevnrva"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-02-tanker-struck-gulf-of-oman-white-house-shipping-warning",
       "beat": "defense-aviation",
       "headline": "Tanker struck in the Gulf of Oman as the White House warns Iran against using shipping routes for intimidation",
