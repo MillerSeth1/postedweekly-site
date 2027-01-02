@@ -2,6 +2,72 @@
   "date": "2027-01-02",
   "articles": [
     {
+      "slug": "2027-01-02-israel-strikes-natanz-iran-confirms-fordow-hit",
+      "beat": "defense-aviation",
+      "headline": "Israel strikes Iran's largest uranium enrichment site at Natanz as Iran confirms Fordow was hit",
+      "deck": "The Israel Defense Forces said Saturday it is carrying out an extensive strike on the Natanz enrichment facility. Iran's nuclear regulator separately told the U.N. nuclear watchdog that its Fordow site came under aerial and missile attack, with no rise in off-site radiation reported.",
+      "summary": "Israel's military announced Saturday that it is striking Iran's largest uranium enrichment facility, near Natanz, saying Tehran had been secretly rebuilding it. Iran told the International Atomic Energy Agency that its Fordow enrichment site was also attacked, and Iranian state media reported a strike on the Shazand petrochemical complex in Markazi Province.",
+      "date": "2027-01-02",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "The new round of U.S. and Israeli strikes has moved squarely onto Iran's nuclear program. The Israel Defense Forces said on X at about 4:12 a.m. Arizona time Saturday that it is now conducting an extensive strike on the largest uranium enrichment facility in Iran, in the Natanz area, and that further details would follow.",
+            "The Israeli military said the facility was severely damaged during Operation Roaring Lion, its June 2025 campaign, and that Iran had since been secretly rebuilding it and working to restore its enrichment capability. That claim comes from the Israeli military and has not been independently verified. Iran has not yet commented publicly on the Natanz strike."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Strikes on nuclear and industrial sites raise the risk of wider Iranian retaliation and more disruption to travel and energy markets. Reuters reported that renewed attacks are putting fresh upward pressure on oil prices, and Air France has halted its Middle East flights. Americans in the region can reach the State Department at 1-888-407-4747 from the U.S. or Canada, or +1-202-501-4444 from overseas."
+          ]
+        },
+        {
+          "heading": "Iran tells U.N. watchdog Fordow was attacked",
+          "paragraphs": [
+            "Iran's Nuclear Regulatory Authority officially notified the International Atomic Energy Agency that the Fordow enrichment facility, which Iran calls the Shahid Alimohammadi site, came under aerial and missile attack early Saturday. The agency said no increase in off-site radiation levels had been reported.",
+            "The IAEA said it has requested safety and security details from Tehran and is still waiting for an answer. It has not given its own assessment of damage at Fordow, which is built deep inside a mountain near the city of Qom."
+          ]
+        },
+        {
+          "heading": "Petrochemical plant hit in central Iran",
+          "paragraphs": [
+            "Iran's state news agency IRNA reported that the Shazand petrochemical complex in Markazi Province was hit by fighter jets. Hassan Gamari, the province's deputy governor for political, security and social affairs, said there was no precise information yet on casualties, according to Report.az.",
+            "Israeli military officials told The Jerusalem Post earlier Saturday that the campaign is targeting parts of Iran's chemical weapons program and the industries that supply its nuclear program, and that it could expand to energy infrastructure. President Trump has warned that if Iran attacks energy facilities elsewhere in the region, the United States would destroy Iran's energy infrastructure."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "President Trump holds a news conference on Iran at 9 a.m. Eastern time, 7 a.m. in Arizona. Watch for the Israeli military's promised details on Natanz, any IAEA update on radiation and damage at Fordow and Natanz, Iran's response, and whether Supreme Leader Mojtaba Khamenei's status is confirmed."
+          ]
+        }
+      ],
+      "embeds": [],
+      "sources": [
+        {
+          "name": "Israel Defense Forces on X",
+          "title": "IDF statement on the strike at Natanz",
+          "url": "https://x.com/IDF/status/2139319394593321351"
+        },
+        {
+          "name": "Business Upturn",
+          "title": "IAEA confirms report of attack on Iran's Fordow nuclear facility, says no rise in off-site radiation",
+          "url": "https://businessupturn.com/asia/middle-east-asia/iran/iaea-confirms-report-of-attack-on-irans-fordow-nuclear-facility-says-no-rise-in-off-site-radiation/"
+        },
+        {
+          "name": "Report.az",
+          "title": "Shazand petrochemical complex in Iran hit in airstrike",
+          "url": "https://report.az/en/region/shazand-petrochemical-complex-in-iran-hit-in-airstrike"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "title": "IDF targets Iran's chemical weapons program, weighs strikes on energy sites",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-920070"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-02-idf-confirms-strike-khamenei-mashhad",
       "beat": "defense-aviation",
       "headline": "Israel's military confirms it targeted Supreme Leader Mojtaba Khamenei; his fate is unknown",
