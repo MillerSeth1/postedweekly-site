@@ -2,6 +2,71 @@
   "date": "2027-01-02",
   "articles": [
     {
+      "slug": "2027-01-02-tanker-struck-gulf-of-oman-white-house-shipping-warning",
+      "beat": "defense-aviation",
+      "headline": "Tanker struck in the Gulf of Oman as the White House warns Iran against using shipping routes for intimidation",
+      "deck": "The U.K. Maritime Trade Operations center says a tanker was hit by two projectiles off Oman on Saturday, the first attack on a merchant ship since the new U.S. and Israeli strikes began. The White House said the U.S. military will not let vital shipping routes be used to intimidate.",
+      "summary": "A tanker was hit by two unidentified projectiles in the Gulf of Oman on Saturday, the U.K. Maritime Trade Operations center said, with all crew safe. The White House said the U.S. military will not allow global shipping routes to become instruments of intimidation, as Iran's Revolutionary Guard deadline for Gulf oil terminals arrived.",
+      "date": "2027-01-02",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "The war has reached commercial shipping again. A tanker crossing the Gulf of Oman was struck by two unidentified projectiles at 10:00 GMT on Saturday, 3 a.m. in Arizona, about 44 nautical miles northwest of Mina Al Fahal, Oman, the U.K. Maritime Trade Operations center said, according to Xinhua. The ship's captain reported smoke in the crew quarters. Everyone aboard was reported safe, and damage and any environmental impact were still being assessed.",
+            "It is the first attack on a merchant vessel reported by the British maritime security office since the United States and Israel resumed strikes on Iran. The center warned that the escalation marks a significant change in the security picture, with possible further military action in and around the Strait of Hormuz and strikes on port and energy infrastructure. No one has claimed the attack."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Attacks on tankers, halted port loadings and the suspension of U.S. escort support in Hormuz can push up oil prices, which usually shows up at the gas pump within days to weeks. Travelers and shippers with business in the Gulf should expect delays and check with carriers."
+          ]
+        },
+        {
+          "heading": "White House responds",
+          "paragraphs": [
+            "\"The U.S. military will not allow vital global shipping routes to become instruments of intimidation by terrorists,\" the White House posted on X on Saturday morning. The statement did not say what steps the military would take. Earlier Saturday, Bloomberg News reported that the U.S. military had told shipowners it was suspending security support for vessels crossing the Strait of Hormuz and could not guarantee their safety.",
+            "Iran's Revolutionary Guard has threatened to strike Gulf and Gulf of Oman oil terminals that load tankers after 5 p.m. Tehran time Saturday, which is 6:30 a.m. in Arizona. QatarEnergy and other port operators have ordered ships to leave, according to Reuters."
+          ]
+        },
+        {
+          "heading": "Iranian security chief vows response",
+          "paragraphs": [
+            "Mohsen Rezaei, Iran's top security official, appeared on Iranian state television and vowed an unprecedented military response to the U.S. and Israeli strikes, Reuters reported."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "President Trump holds a news conference on Iran at 9 a.m. Eastern time, 7 a.m. in Arizona. Watch for any U.S. naval escort plan, further tanker or terminal attacks after the Revolutionary Guard deadline, and oil prices when markets reopen."
+          ]
+        }
+      ],
+      "embeds": [],
+      "sources": [
+        {
+          "name": "Xinhua",
+          "title": "Tanker hit in Gulf of Oman after renewed U.S.-Israeli strikes on Iran",
+          "url": "https://english.news.cn/20270102/38c5b42ed3a940e780c00e7a4853c739/c.html"
+        },
+        {
+          "name": "The White House on X",
+          "title": "Statement on global shipping routes",
+          "url": "https://x.com/WhiteHouse/status/2139349594236715058"
+        },
+        {
+          "name": "LB.ua",
+          "title": "Bloomberg: US suspends security support for ships in Strait of Hormuz",
+          "url": "https://en.lb.ua/news/2027/01/02/57264_bloomberg_us_suspends_security.html"
+        },
+        {
+          "name": "Reuters on X",
+          "title": "Iran's top security official Mohsen Rezaei appears on state TV",
+          "url": "https://x.com/Reuters/status/2139349741469384948"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-02-irgc-vahidi-state-tv-call-denies-death-reports",
       "beat": "defense-aviation",
       "headline": "Iran's Revolutionary Guard commander Maj. Gen. Ahmad Vahidi speaks on state TV, rejecting Israeli reports that he was killed",
