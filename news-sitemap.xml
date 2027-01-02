@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://postedweekly.com/news/2027-01-02-trump-says-iran-plotted-assassinations-strikes-continue.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Posted Weekly</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T08:02:59-07:00</news:publication_date>
+      <news:title>President Trump says Iran plotted to kill him and other officials as strikes continue</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://postedweekly.com/news/2027-01-02-iran-toll-161-doha-school-hit.html</loc>
     <news:news>
       <news:publication>

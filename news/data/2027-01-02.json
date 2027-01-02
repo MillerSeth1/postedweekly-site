@@ -2,6 +2,117 @@
   "date": "2027-01-02",
   "articles": [
     {
+      "slug": "2027-01-02-trump-says-iran-plotted-assassinations-strikes-continue",
+      "beat": "defense-aviation",
+      "headline": "President Trump says Iran plotted to kill him and other officials as strikes continue",
+      "deck": "President Trump said U.S. strikes would continue until the military meets all of its objectives, defining victory as preventing Iran from ever obtaining a nuclear weapon.",
+      "summary": "President Trump alleged at a Saturday news conference that Iran planned to kill President Trump and Vice President JD Vance, along with lawmakers and other Americans. President Trump said U.S. military action would last until every objective had been achieved.",
+      "date": "2027-01-02",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Iran plotted to assassinate the president, the vice president, members of Congress, military personnel and others, President Trump claimed Saturday, citing U.S. intelligence. President Trump made the allegation at Mar-a-Lago in Florida, according to CBS News.",
+            "\"They've had me targeted,\" President Trump said, CBS News reported. The news conference was continuing as of this report."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "President Trump's remarks point to further fighting, which matters to military families and to Americans traveling in the Middle East. A Defense Department official told CBS News that Iran had carried out retaliatory strikes on U.S. air bases in the United Arab Emirates, Qatar, Kuwait and Saudi Arabia. CNN reported that the conflict had disrupted air travel, ports and oil pipelines."
+          ]
+        },
+        {
+          "heading": "Redacted documents describe alleged plots",
+          "paragraphs": [
+            "The White House released intelligence documents on Friday and more on Saturday, CBS News reported. The Saturday documents were heavily redacted, and CBS News said it was unclear how advanced the alleged plots were. President Trump said the intelligence described plans involving drones, bombs, hired killers and shootings, according to BBC News.",
+            "Earlier Saturday, CIA Director John Ratcliffe joined Director of National Intelligence Jay Clayton in a written statement about Iranian efforts against U.S. officials, their families and military personnel, CBS News reported. The two officials said Iran had put substantial resources into such efforts for two years, but CBS News noted that neither gave further details or evidence."
+          ]
+        },
+        {
+          "heading": "President Trump sets conditions for ending the strikes",
+          "paragraphs": [
+            "President Trump said U.S. military action would continue \"until all military objectives are completed,\" CBS News reported. President Trump defined victory as ensuring that \"Iran will never have a nuclear weapon,\" according to CBS News. ABC News reported that President Trump expected the campaign to end soon but did not give a date.",
+            "Iran has repeatedly denied seeking a nuclear bomb, NBC News reported. Earlier Saturday, President Trump described the renewed strikes as much larger than those at the start of the war."
+          ]
+        },
+        {
+          "heading": "Secretary of State Marco Rubio explains the timing",
+          "paragraphs": [
+            "Secretary of State Marco Rubio explained the timing by saying Tehran was the link connecting the Houthis, Hezbollah, Hamas and the militias attacking Americans in Iraq, reporter Caitlin Doornbos wrote on X. The Jerusalem Post also reported Secretary of State Marco Rubio's remarks holding Iran responsible for actions by those groups.",
+            "Secretary of State Marco Rubio praised Iranians and their ancient culture, separating them from their government, reporter Caitlin Doornbos wrote. According to The Jerusalem Post, Secretary of State Marco Rubio described Iran's leaders as \"perhaps the most dangerous people in the world.\""
+          ]
+        },
+        {
+          "heading": "President Trump and Democrats differ over the war",
+          "paragraphs": [
+            "President Trump criticized Democrats for opposing the strikes. \"If we were unified with the Democrats, this war would be over in a week,\" President Trump said, according to CBS News.",
+            "Democrats take control of Congress on Sunday. Incoming House Speaker Hakeem Jeffries said House Democrats would then move a binding resolution to restrict President Trump's ability to keep attacking Iran, NBC News reported."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "President Trump said the White House would release additional declassified documents, BBC News reported. Sunday's change in congressional leadership will show whether Democrats advance their proposed limits on the war."
+          ]
+        }
+      ],
+      "embeds": [
+        {
+          "url": "https://x.com/CBSNews/status/2139375702315053514",
+          "credit": "Video: CBS News (@CBSNews) on X",
+          "caption": "President Trump discusses alleged Iranian assassination plots during his Mar-a-Lago news conference."
+        }
+      ],
+      "sources": [
+        {
+          "name": "CBS News",
+          "title": "Watch Live: Trump gives update as U.S. and Israel resume strikes on Iran",
+          "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+        },
+        {
+          "name": "CBS News on X",
+          "title": "President Trump said intelligence shows Iran had plotted to assassinate him, Vice President JD Vance, members of Congress, the military and others.",
+          "url": "https://x.com/CBSNews/status/2139375702315053514"
+        },
+        {
+          "name": "ABC News",
+          "title": "Iran live updates: Trump vows 'total victory'",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+        },
+        {
+          "name": "BBC News",
+          "title": "US-Israel strikes on Iran live: Trump giving update after US-Israeli strikes",
+          "url": "https://www.bbc.com/news/live/cm9wwgg2vnk9t"
+        },
+        {
+          "name": "NBC News",
+          "title": "Live updates: Iran launches retaliatory strikes after major new attack by U.S. and Israel",
+          "url": "https://www.nbcnews.com/world/iran/live-blog/live-updates-iran-retaliatory-strikes-attack-us-israel-middle-east-rcna617424"
+        },
+        {
+          "name": "CNN",
+          "title": "Live updates: Trump touts US-Israeli strikes as Iran retaliates across region",
+          "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "title": "Donald Trump news conference on Iran strikes: Watch live from Mar-a-Lago",
+          "url": "https://www.jpost.com/american-politics/article-920116"
+        },
+        {
+          "name": "Caitlin Doornbos on X",
+          "title": "Why now? Rubio argues it's because Tehran is the common thread behind the Houthis, Hezbollah, Hamas strike in region and the militias attacking Americans in Iraq.",
+          "url": "https://x.com/CaitlinDoornbos/status/2139374629521092791"
+        },
+        {
+          "name": "Caitlin Doornbos on X",
+          "title": "Rubio praises the Iranian people and contrasts them with their government",
+          "url": "https://x.com/CaitlinDoornbos/status/2139373972898603086"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-02-iran-toll-161-doha-school-hit",
       "beat": "defense-aviation",
       "headline": "Iran reports 161 killed and 765 injured as Qatar condemns drone attack on Doha school",
