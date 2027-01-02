@@ -2,6 +2,70 @@
   "date": "2027-01-01",
   "articles": [
     {
+      "slug": "2027-01-01-iran-dubai-interception-debris-death-israel-missile-waves",
+      "beat": "defense-aviation",
+      "headline": "Falling air-defense debris kills a man in Dubai as Iran fires new missile waves at Israel",
+      "deck": "Dubai officials say an Indian national died after debris from an intercepted threat hit a building. Israel has halted school, gatherings and non-essential work nationwide through Sunday night.",
+      "summary": "The Dubai Media Office said one person was killed and two were hurt when pieces of an intercepted threat struck a building in Dubai's Nad Al Sheba neighborhood. The Israel Defense Forces reported more Iranian missile launches at central and northern Israel early Saturday.",
+      "date": "2027-01-01",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Iran's retaliation for the renewed U.S.-Israeli strikes has now caused a reported death in the United Arab Emirates. The Dubai Media Office said pieces of debris struck a building in Dubai's Nad Al Sheba neighborhood after air defense systems knocked down an incoming threat early Saturday, local time. One Indian national died and two other people were treated for injuries, according to the office's statement, which Emirates 24|7 published at about 10 p.m. Friday, Arizona time.",
+            "Dubai officials did not name the victim or say what kind of weapon had been intercepted. Earlier Saturday, the UAE Ministry of Interior sent phones in both Dubai and Abu Dhabi an emergency warning urging residents to take shelter, Moneycontrol reported, citing Gulf News."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Even successful intercepts can be dangerous, because pieces can land in populated areas. Americans in the Gulf or Israel should follow local shelter alerts and remain indoors until officials give the all-clear. Travelers with flights through Dubai or Israel should check with their airline before going to the airport, since Israeli airspace is closed and Dubai has reported delays and cancellations."
+          ]
+        },
+        {
+          "heading": "New launches toward central and northern Israel",
+          "paragraphs": [
+            "The IDF said it spotted another launch from Iran at 6:24 a.m. Saturday, Israel time, which was 9:24 p.m. Friday in Arizona, Israel.com reported. Sirens went off in the Jordan Valley and then across the Tel Aviv region. Medics had no reports of injuries from that salvo, but about 80 people had suffered light injuries in earlier attacks, according to Israel.com.",
+            "Israel's Home Front Command moved the entire country to an \"Essential Activity\" footing. Schools, public gatherings and workplaces outside essential sectors are closed until 8 p.m. Sunday, Jan. 3, Israel time, which is 11 a.m. Sunday in Arizona, the IDF said."
+          ]
+        },
+        {
+          "heading": "Attacks reach several Gulf states",
+          "paragraphs": [
+            "Saudi Arabia's Defense Ministry said it shot down five ballistic missiles fired from Iran toward the Al-Kharj area, Moneycontrol reported. Iran's Revolutionary Guard has said it is aiming at American and Israeli targets across the region."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Watch for more Iranian launches overnight, updated shelter guidance in the Gulf, and word on whether Dubai flights return to normal. President Trump is scheduled to hold a news conference Saturday at 9 a.m. Eastern (7 a.m. in Arizona)."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Emirates 24|7",
+          "title": "Dubai: One Indian national killed, two injured as intercepted debris falls on building in Nad Al Sheba",
+          "url": "https://www.emirates247.com/uae/dubai-one-indian-national-killed-two-injured-as-intercepted-debris-falls-on-building-in-nad-al-sheba/9494"
+        },
+        {
+          "name": "Moneycontrol",
+          "title": "Indian killed, 2 injured as debris from air defence interception hits Dubai building amid Iran strikes",
+          "url": "https://www.moneycontrol.com/world/indian-killed-2-injured-as-debris-from-air-defence-interception-hits-dubai-building-amid-iran-strikes-article-14115245.html"
+        },
+        {
+          "name": "Israel.com",
+          "title": "Iran fires more missiles at central and northern Israel, IDF says",
+          "url": "https://www.israel.com/news/iran-fires-missiles-at-israel-after-joint-strikes-idf-says"
+        },
+        {
+          "name": "Israel.com",
+          "title": "Israel shuts schools and non-essential workplaces until Sunday night, IDF says",
+          "url": "https://www.israel.com/news/israel-shuts-schools-and-most-workplaces-until-sunday-night-idf-says"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-01-iran-bagheri-kani-reported-killed-white-house-threat-report",
       "beat": "defense-aviation",
       "headline": "Iranian media say top security official Ali Bagheri Kani was killed as White House releases Iran threat report",

@@ -190,10 +190,11 @@
       "date": "2027-01-01",
       "file": "news/2027-01-01.html",
       "data": "news/data/2027-01-01.json",
-      "article_count": 15,
+      "article_count": 16,
       "brief_count": 4,
-      "headline_count": 19,
+      "headline_count": 20,
       "articles": [
+        "news/2027-01-01-iran-dubai-interception-debris-death-israel-missile-waves.html",
         "news/2027-01-01-iran-bagheri-kani-reported-killed-white-house-threat-report.html",
         "news/2027-01-01-iran-supreme-leader-mojtaba-khamenei-mashhad-status.html",
         "news/2027-01-01-iran-trump-no-time-limit-fordow-emirates-dubai.html",
