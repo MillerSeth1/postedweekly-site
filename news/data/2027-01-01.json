@@ -2,6 +2,74 @@
   "date": "2027-01-01",
   "articles": [
     {
+      "slug": "2027-01-01-iran-bagheri-kani-reported-killed-white-house-threat-report",
+      "beat": "defense-aviation",
+      "headline": "Iranian media say top security official Ali Bagheri Kani was killed as White House releases Iran threat report",
+      "deck": "Iran's government has not officially confirmed the death of its former chief nuclear negotiator. The White House also made public a declassified analysis it says shows Iran widening plots against U.S. officials.",
+      "summary": "Iran's semi-official Tasnim news agency reported that Ali Bagheri Kani, the No. 2 official on Iran's Supreme National Security Council, died in the renewed U.S.-Israeli strikes. The White House released a declassified counterterrorism analysis alleging expanded Iranian plotting against U.S. officials.",
+      "date": "2027-01-01",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Iran may have lost one of its most experienced diplomats in the renewed U.S.-Israeli strikes. Tasnim, a semi-official Iranian news agency, reported early Saturday, Iran time, that Ali Bagheri Kani, the No. 2 official on Iran's Supreme National Security Council, was killed, Gulf News reported. Mehr News Agency and the hardline outlet Raja News carried similar reports.",
+            "As of 8:30 a.m. Gulf time Saturday (9:30 p.m. Friday in Arizona), no Iranian authority had officially confirmed the death, according to Gulf News. The Israeli site Ynet said in an alert that Iran had confirmed it, but did not say who in Iran did so, Israel.com reported."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Mr. Bagheri Kani led Iran's nuclear talks with world powers and helped broker the September 2023 prisoner exchange that freed five Americans. His reported death, together with unconfirmed reports that former nuclear negotiator Saeed Jalili also died, would leave Tehran with fewer veteran negotiators if talks ever resume. Travel warnings for Americans across the region remain in effect, and the State Department has not changed its guidance because of these reports."
+          ]
+        },
+        {
+          "heading": "Who Ali Bagheri Kani is",
+          "paragraphs": [
+            "Mr. Bagheri Kani has worked as an Iranian diplomat since 1990. In 2024 he temporarily led the Foreign Ministry after the previous foreign minister died in a helicopter crash, and he ran Mr. Jalili's 2013 campaign for president, according to Gulf News.",
+            "The New York Times reported that the strikes also aimed at First Vice President Mohammad Reza Aref and at Mohammad Bagher Ghalibaf, the speaker of Iran's parliament, Gulf News said. The conditions of those officials, and of Supreme Leader Mojtaba Khamenei, have not been confirmed."
+          ]
+        },
+        {
+          "heading": "White House releases declassified Iran analysis",
+          "paragraphs": [
+            "Late Friday, the White House made public a Dec. 1, 2026, analysis written by the National Counterterrorism Center. It says Iran has \"increased the scale and scope of its plotting\" against U.S. officials, military sites and allied interests over the past two years, CBS News reported. A White House official called it the first group of documents President Trump has declassified.",
+            "According to CBS News, the analysis does not describe any specific upcoming plot against the United States and says it relies mainly on public reporting about disrupted operations. A separate, heavily redacted one-page assessment says Iran is refining chemical and biological weapons options. Iran has denied developing such weapons.",
+            "In an interview with Fox News correspondent Jacqui Heinrich, President Trump called the intelligence \"really bad stuff,\" CBS News reported."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Watch for an official Iranian statement on Mr. Bagheri Kani, Mr. Jalili and Supreme Leader Mojtaba Khamenei. President Trump is scheduled to hold a news conference Saturday at 9 a.m. Eastern (7 a.m. in Arizona), and regional foreign ministers plan to meet in Tehran on Sunday, Jan. 3."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Gulf News",
+          "title": "Iran's deputy secretary of the Supreme National Security Council, Ali Bagheri Kani, killed in US-Israeli attacks: report",
+          "url": "https://gulfnews.com/world/mena/irans-deputy-secretary-of-the-supreme-national-security-council-ali-bagheri-kani-killed-in-us-israeli-attacks-1.500803049"
+        },
+        {
+          "name": "CBS News",
+          "title": "Amid new Iran strikes, White House declassifies report alleging Iran \"expanding its efforts to target US officials\"",
+          "url": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/"
+        },
+        {
+          "name": "Israel.com",
+          "title": "Iranian media say senior official Ali Bagheri Kani killed in strikes",
+          "url": "https://www.israel.com/news/iranian-media-say-senior-official-ali-bagheri-kani-killed-in-strikes"
+        }
+      ],
+      "embeds": [
+        {
+          "url": "https://x.com/CNNnews18/status/2139220453340205284",
+          "credit": "Video: CNN-News18 (@CNNnews18) on X",
+          "caption": "CNN-News18 reports on Iranian media accounts that Ali Bagheri Kani was killed and on the Revolutionary Guard's claimed strikes."
+        }
+      ]
+    },
+    {
       "slug": "2027-01-01-iran-supreme-leader-mojtaba-khamenei-mashhad-status",
       "beat": "defense-aviation",
       "headline": "Iran's leadership uncertain after U.S. and Israel target Supreme Leader Mojtaba Khamenei",
