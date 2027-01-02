@@ -2,6 +2,87 @@
   "date": "2027-01-02",
   "articles": [
     {
+      "slug": "2027-01-02-iran-confirms-saeed-jalili-killed-strikes",
+      "beat": "defense-aviation",
+      "headline": "Iran loses former nuclear negotiator Saeed Jalili as state media confirm death in strikes",
+      "deck": "Iranian state media say former Supreme National Security Council Secretary Saeed Jalili, a longtime critic of nuclear agreements, died in the renewed U.S. and Israeli attacks.",
+      "summary": "Iranian state media confirmed that former Supreme National Security Council Secretary Saeed Jalili was killed in the new U.S.-Israeli strikes on Iran. Iranian media also reported that Deputy Supreme National Security Council Secretary Ali Bagheri Kani, a former acting foreign minister, died in the attacks.",
+      "date": "2027-01-02",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "A conservative politician who represented Iran in six years of nuclear negotiations has died in the renewed war. Iranian state television reported that former Supreme National Security Council Secretary Saeed Jalili, 61, was killed in the joint U.S. and Israeli attacks, according to the BBC.",
+            "Former Secretary Saeed Jalili had also served as Supreme Leader Mojtaba Khamenei's representative on the council, Iran's top security body. Al Jazeera, citing Iranian state broadcaster Press TV, reported that he died during Friday night's strikes.",
+            "According to Raja News, an Iranian conservative outlet cited by Al Jazeera, the attack also killed Fatemeh Sajjadi and Sajjad Jalili, who were former Secretary Saeed Jalili's wife and son."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "The deaths come as shipping in the Gulf, a major source of the world's oil and natural gas, faces new restrictions. Reuters reported that the latest threats could worsen disruptions to oil and gas supplies, which can affect fuel prices in the United States. The Strait of Hormuz carried roughly one-fifth of the world's oil and liquefied natural gas, or LNG, until the war started in late February, Reuters reported."
+          ]
+        },
+        {
+          "heading": "Second senior official also reported killed",
+          "paragraphs": [
+            "Separately, Iranian state television reported that Deputy Supreme National Security Council Secretary Ali Bagheri Kani was killed in the U.S. and Israeli attacks, Reuters reported.",
+            "Deputy Secretary Ali Bagheri Kani previously led Iran's nuclear talks and was appointed acting foreign minister, Reuters reported."
+          ]
+        },
+        {
+          "heading": "A long record of opposition to nuclear concessions",
+          "paragraphs": [
+            "Former Secretary Saeed Jalili led the Supreme National Security Council and Iran's nuclear talks from 2007 to 2013. He opposed the 2015 agreement between Iran and world powers, which placed limits on Iran's nuclear program in exchange for sanctions relief. The United States withdrew from that agreement in 2018, during President Trump's first term.",
+            "According to Al Jazeera, former Secretary Saeed Jalili reportedly cast the council's only dissenting vote on the ceasefire memorandum that the United States and Iran reached in June 2026. That memorandum ended within weeks, largely because the two sides disagreed over control of shipping through the Strait of Hormuz.",
+            "Former Secretary Saeed Jalili ran for president three times and most recently lost the 2024 runoff to President Masoud Pezeshkian."
+          ]
+        },
+        {
+          "heading": "Gulf ports send vessels away after Iranian threats",
+          "paragraphs": [
+            "Major Middle Eastern ports have told vessels to leave because of Iranian threats against tankers and energy facilities, Reuters reported. Qatar's state energy company, QatarEnergy, halted operations at two of its ports and told ships there to leave immediately. Oman's port of Sohar also directed ships to move into international waters, two sources told Reuters.",
+            "Iran's Islamic Revolutionary Guard Corps announced a ban, effective 6:30 a.m. Arizona time Saturday, on oil tankers docking at energy terminals throughout the Gulf and Gulf of Oman, Iranian state television reported, according to Reuters."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "President Trump's news conference at Mar-a-Lago is under way, with Secretary of War Pete Hegseth, Gen. Dan Caine, CIA Director John Ratcliffe and the director of national intelligence.",
+            "Watch for further Iranian statements on Deputy Secretary Ali Bagheri Kani and on who will take over former Secretary Saeed Jalili's role, as well as updates on when Gulf ports will resume normal operations."
+          ]
+        }
+      ],
+      "embeds": [],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "title": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+          "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes"
+        },
+        {
+          "name": "BBC",
+          "title": "US-Israel strikes on Iran live: Trump giving update after US-Israeli strikes",
+          "url": "https://www.bbc.com/news/live/cm9wwgg2vnk9t"
+        },
+        {
+          "name": "Reuters via Moneycontrol",
+          "title": "Gulf ports order vessels to leave after Iran threatens to attack tankers",
+          "url": "https://www.moneycontrol.com/news/business/gulf-ports-order-vessels-to-leave-after-iran-threatens-to-attack-tankers-14115426.html"
+        },
+        {
+          "name": "Reuters on X",
+          "title": "Iranian state television reports death of Ali Bagheri Kani",
+          "url": "https://x.com/Reuters/status/2139357514009284625"
+        },
+        {
+          "name": "Moneycontrol",
+          "title": "Iran’s former nuclear negotiator Saeed Jalili killed in US-Israel strikes, state media says",
+          "url": "https://www.moneycontrol.com/world/iran-s-former-nuclear-negotiator-saeed-jalili-killed-in-us-israel-strikes-state-media-says-article-14115242.html"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-02-irgc-claims-strikes-ras-tanura-jubail-ruwais",
       "beat": "defense-aviation",
       "headline": "Iran's Revolutionary Guard says it targeted Saudi and UAE oil sites, including Ras Tanura; neither country has confirmed damage",

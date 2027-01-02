@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://postedweekly.com/news/2027-01-02-iran-confirms-saeed-jalili-killed-strikes.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Posted Weekly</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T07:23:33-07:00</news:publication_date>
+      <news:title>Iran loses former nuclear negotiator Saeed Jalili as state media confirm death in strikes</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://postedweekly.com/news/2027-01-02-irgc-claims-strikes-ras-tanura-jubail-ruwais.html</loc>
     <news:news>
       <news:publication>

@@ -224,10 +224,11 @@
       "date": "2027-01-02",
       "file": "news/2027-01-02.html",
       "data": "news/data/2027-01-02.json",
-      "article_count": 12,
+      "article_count": 13,
       "brief_count": 5,
-      "headline_count": 17,
+      "headline_count": 18,
       "articles": [
+        "news/2027-01-02-iran-confirms-saeed-jalili-killed-strikes.html",
         "news/2027-01-02-irgc-claims-strikes-ras-tanura-jubail-ruwais.html",
         "news/2027-01-02-tanker-struck-gulf-of-oman-white-house-shipping-warning.html",
         "news/2027-01-02-irgc-vahidi-state-tv-call-denies-death-reports.html",
