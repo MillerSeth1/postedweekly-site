@@ -2,6 +2,63 @@
   "date": "2027-01-01",
   "articles": [
     {
+      "slug": "2027-01-01-iran-us-diplomats-shelter-seven-countries-level-4",
+      "beat": "defense-aviation",
+      "headline": "U.S. diplomats across the Middle East told to shelter in place as Iran strikes continue",
+      "deck": "Embassy staff in six countries were ordered to stay put, and seven Arab nations are now at Level 4: Do Not Travel. Iranian media report civilian deaths in Bandar Abbas.",
+      "summary": "The State Department ordered U.S. diplomats in Israel and five Arab countries to shelter in place and raised Kuwait and Oman to its top travel warning, CNN reported. Iranian media said four civilians were killed in a strike on Bandar Abbas.",
+      "date": "2027-01-01",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "American diplomats in Israel, the United Arab Emirates, Bahrain, Kuwait, Qatar and Jordan were ordered Friday to shelter in place, according to State Department security alerts reported by CNN.",
+            "At the same time, the department raised Kuwait and Oman to Level 4: Do Not Travel. That puts seven regional countries under its highest warning, joining Saudi Arabia, the UAE, Qatar, Bahrain and Jordan."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Americans in Bahrain and Qatar are being advised to shelter as well \"until further notice,\" CNN reported, and the UAE alert tells people who are away from home to get back quickly and stay there. A worldwide caution from the State Department urges Americans across the Middle East to stay alert, citing renewed fighting, the threat from the Iran-backed Houthis and Iranian efforts to go after U.S. officials and facilities.",
+            "Anyone with travel plans in the region should expect canceled flights and closed airspace. If you have family or coworkers there, the department's Smart Traveler Enrollment Program is how it sends alerts directly to U.S. citizens."
+          ]
+        },
+        {
+          "heading": "Civilian deaths reported in southern Iran",
+          "paragraphs": [
+            "Iran's semi-official Mehr news agency, citing officials, said a U.S.-Israeli strike on the port city of Bandar Abbas killed four civilians, among them two children and two women, CNN reported. Earlier, Iranian media reported at least two dead in Mashhad, and the state-affiliated Tasnim agency said senior figure Saeed Jalili was killed, NBC News reported. None of these figures has been independently confirmed.",
+            "The Israel Defense Forces told people living close to Iran's nuclear and military industry sites to leave right away and stay away until further notice, warning on X that being near those facilities \"puts your lives at risk.\" CNN also geolocated video showing a large fire near the airport in Kermanshah, in western Iran."
+          ]
+        },
+        {
+          "heading": "Pentagon details its biggest bomb, and the intelligence behind the strikes",
+          "paragraphs": [
+            "U.S. Central Command said on X that, in the first hour of the renewed operation, U.S. forces used the GBU-43, the Massive Ordnance Air Blast bomb, on an Iranian island the Revolutionary Guard has used to threaten neighbors and ships moving through the Strait of Hormuz. CENTCOM calls the campaign Operation Epic Fury.",
+            "Director of National Intelligence Jay Clayton declassified a report the administration has cited to justify the attack. It says Iran is \"continuing to refine\" chemical and biological weapons options and could have enough material for one missile within weeks, CNN reported. The report does not say Iran plans an imminent attack or has armed a missile with those agents.",
+            "CNN also noted that earlier fighting drained U.S. missile defense stocks, including nearly 80% of THAAD interceptors, a concern if Iran keeps firing at U.S. partners."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Two U.S. officials told NBC News the operation should last at least two to three days. Next up: President Trump's news conference at 9 a.m. Eastern Saturday (7 a.m. in Arizona), any change in embassy status, and whether Iranian missiles cause damage at U.S. facilities."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNN",
+          "title": "US-Israeli attacks targeted Iran's top leaders as well as suspected chemical weapons sites: Live updates",
+          "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+        },
+        {
+          "name": "NBC News",
+          "title": "Live updates: U.S. and Israel launch major new attack on Iran",
+          "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-01-iran-missiles-gulf-states-jalili-killed",
       "beat": "defense-aviation",
       "headline": "Iran fires missiles at Gulf states as Iranian media report hardliner Saeed Jalili killed",

@@ -508,5 +508,10 @@
     "published": "2027-01-01T19:32:30-07:00",
     "modified": "2027-01-01T19:32:30-07:00",
     "content_sha1": "4cbcce1b2397964763cc20c1f2a4e0411237b78c"
+  },
+  "2027-01-01-iran-us-diplomats-shelter-seven-countries-level-4": {
+    "published": "2027-01-01T20:00:00-07:00",
+    "modified": "2027-01-01T20:00:00-07:00",
+    "content_sha1": "0d32eb20435cf391692e419e67a8a2a9df1ee4bf"
   }
 }
