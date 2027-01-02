@@ -2,6 +2,73 @@
   "date": "2027-01-02",
   "articles": [
     {
+      "slug": "2027-01-02-israel-pm-office-says-khamenei-killed-opening-strike",
+      "beat": "defense-aviation",
+      "headline": "Israel's prime minister's office says Supreme Leader Mojtaba Khamenei was killed in the opening strike; Iran has denied his death",
+      "deck": "Israeli Prime Minister Gadi Eisenkot told President Trump in a phone call that the Supreme Leader died at the start of the campaign, his office said. It is Israel's first official statement that he was killed.",
+      "summary": "The office of Israeli Prime Minister Gadi Eisenkot said Saturday that he informed President Trump that Iran's Supreme Leader Mojtaba Khamenei was killed in the first strike of the joint campaign. The statement came minutes after President Trump announced the death. Iran has denied that the Supreme Leader is dead, the Associated Press reported.",
+      "date": "2027-01-02",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Israel officially declared Saturday that Supreme Leader Mojtaba Khamenei of Iran had been killed, matching an announcement President Trump made minutes earlier.",
+            "Israeli Prime Minister Gadi Eisenkot spoke with President Trump and told him the Supreme Leader \"was eliminated as part of the opening strike of Operation True Alliance,\" the Israeli Prime Minister's Office said in a statement posted on X at 10:53 a.m. Arizona time. The statement said Israeli Prime Minister Gadi Eisenkot thanked President Trump for the decision to launch the operation and for his commitment to keeping Iran from obtaining nuclear weapons.",
+            "Until Saturday evening in Israel, the Israel Defense Forces had said only that the Mashhad strike targeted the Supreme Leader, and reports of his death relied mostly on unnamed officials, Israel.com reported."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "With Washington and Jerusalem both saying the Supreme Leader is dead, Iran's response is the main risk to watch. Americans in Israel and across the Gulf should keep following U.S. State Department alerts and local shelter instructions. Israel's Home Front Command restrictions remain in place until 8 p.m. Sunday, Israel time, according to Israel.com."
+          ]
+        },
+        {
+          "heading": "Iran's position",
+          "paragraphs": [
+            "Iran has denied the Supreme Leader's death, the Associated Press reported. Earlier Saturday, Revolutionary Guard commander Maj. Gen. Ahmad Vahidi told state television by phone that the reports were false, according to Iran International, and Iranian Foreign Minister Abbas Araghchi said he was confident the Supreme Leader was fine, though he had not spoken with him.",
+            "Iranian military officials also said Saturday that the Supreme Leader told the armed forces to continue their attacks nonstop, according to Tasnim, a news agency in Iran, as cited by Israel.com. No photo, video or recording of the Supreme Leader has surfaced since the strike, according to Israel.com."
+          ]
+        },
+        {
+          "heading": "How the story developed",
+          "paragraphs": [
+            "President Trump said in a statement shared by the White House at 10:32 a.m. Arizona time that the Supreme Leader was dead along with \"numerous of his highest ranking Generals,\" as [Posted Weekly reported](/news/2027-01-02-trump-says-mojtaba-khamenei-dead.html). He did not name the generals.",
+            "Mojtaba Khamenei became Supreme Leader after his father, Supreme Leader Ali Khamenei, was killed by an Israeli strike when the war began in late February 2026. The younger Khamenei was wounded in that attack, the Associated Press reported."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Israeli Prime Minister Gadi Eisenkot and Israeli Defense Minister Avigdor Lieberman were scheduled to address the public at 8:30 p.m. Israel time, which is 11:30 a.m. Arizona time, Channel 12 reported, according to Israel.com. Watch for any statement from the Supreme Leader's office or Iranian state media, and for any move by Iran's Assembly of Experts, which chooses the Supreme Leader."
+          ]
+        }
+      ],
+      "embeds": [],
+      "sources": [
+        {
+          "name": "Prime Minister of Israel (@IsraeliPM)",
+          "title": "Statement on Prime Minister Eisenkot's call with President Trump",
+          "url": "https://x.com/IsraeliPM/status/2139419792582803473"
+        },
+        {
+          "name": "Israel.com",
+          "title": "Trump and Eisenkot say Iran's Supreme Leader Mojtaba Khamenei was killed",
+          "url": "https://www.israel.com/news/trump-eisenkot-say-iran-supreme-leader-mojtaba-khamenei-was-killed"
+        },
+        {
+          "name": "Associated Press",
+          "title": "Trump says Iran Supreme Leader Ayatollah Mojtaba Khamenei was killed in new round of strikes",
+          "url": "https://apnews.com/article/iran-us-israel-trump-khamenei-d9b59bdb470d0c2389b49999b4b51876"
+        },
+        {
+          "name": "Iran International",
+          "title": "IRGC chief denies reports of Khamenei's death in call to state TV",
+          "url": "https://www.iranintl.com/en/202701028523"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-02-trump-says-mojtaba-khamenei-dead",
       "beat": "defense-aviation",
       "headline": "President Trump says Iran's Supreme Leader Mojtaba Khamenei is dead, along with several senior generals",
