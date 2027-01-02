@@ -2,6 +2,85 @@
   "date": "2027-01-02",
   "articles": [
     {
+      "slug": "2027-01-02-trump-news-conference-iran-strikes-dwarfed",
+      "beat": "defense-aviation",
+      "headline": "President Trump says new Iran strikes dwarfed earlier ones as oil and travel risks grow",
+      "deck": "President Trump defended the renewed U.S. attacks during a Saturday news conference at Mar-a-Lago, one day before Democratic leaders take over both chambers of Congress.",
+      "summary": "President Trump said at a Mar-a-Lago news conference that Friday night's attack on Iran \"dwarfed\" the opening strikes of last year's Operation Epic Fury. He spoke as Iranian retaliation continued across the Middle East and the fate of Supreme Leader Mojtaba Khamenei remained disputed.",
+      "date": "2027-01-02",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "President Trump said Saturday that the latest U.S. attack on Iran \"dwarfed\" the opening strikes of Operation Epic Fury, the American campaign that began in February 2026, according to BBC News and NBC News.",
+            "Speaking at Mar-a-Lago in Florida, President Trump said the weapons used included aircraft, missiles and drones, along with space and naval assets, NBC News reported. He said the damage from the earlier campaign had made this operation much easier. The news conference was continuing as of 7:32 AM MST."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Americans could face higher energy costs if the fighting continues to disrupt shipments. NBC News reported that weekend market indicators pointed to a rise of almost 15% in U.S. crude oil prices. Iranian Foreign Minister Abbas Araghchi told CNN earlier Saturday that the Strait of Hormuz, a major route for the world's oil, is now closed.",
+            "U.S. embassies in the region have urged Americans there to shelter in place, CNN reported. It also reported a State Department advisory telling Americans to avoid all travel to the United Arab Emirates, Jordan, Qatar, Bahrain, Kuwait and Saudi Arabia."
+          ]
+        },
+        {
+          "heading": "President Trump compares the operation with Venezuela",
+          "paragraphs": [
+            "President Trump said he had \"an absolute duty to act,\" NPR reported. The same report said President Trump blamed the renewed war on Iran's \"increasingly brazen conduct in recent months,\" including an alleged campaign to assassinate him, other U.S. officials and military personnel.",
+            "President Trump called Iran the world's leading state sponsor of terrorism, BBC News reported. He said the United States was fighting to win, comparing the conflict with U.S. actions in Venezuela."
+          ]
+        },
+        {
+          "heading": "Iran disputes reports about its leaders as embassies come under attack",
+          "paragraphs": [
+            "The BBC reported that the U.S. and Israel confirmed Supreme Leader Mojtaba Khamenei was targeted, and that he was reportedly meeting Maj. Gen. Ahmad Vahidi, head of Iran's Revolutionary Guard, and other senior officials. Before the news conference, Foreign Minister Abbas Araghchi told CNN he was confident Supreme Leader Mojtaba Khamenei was \"fine,\" while acknowledging he had not personally contacted him. An Israeli spokesperson had said it was too early to comment, the BBC reported.",
+            "Iraq's commander in chief said drones attacked the U.S. Embassy compound in Baghdad twice on Saturday, five in the first attack and two later, CNN reported. CNN also reported attacks on the U.S. embassies in Doha and Riyadh, with no casualties reported at either."
+          ]
+        },
+        {
+          "heading": "Democrats prepare to challenge the war in Congress",
+          "paragraphs": [
+            "Before the news conference, NBC News cited a U.S. official who anticipated that the joint U.S. and Israeli campaign would continue for a minimum of two to three days. Incoming House Speaker Hakeem Jeffries said House Democrats would advance a binding resolution limiting President Trump's ability to continue the attacks, according to NBC News. Incoming Senate Majority Leader Chuck Schumer also condemned the strikes, NPR reported."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Watch for further statements from the administration on Iran's leadership, U.S. personnel and how long operations will continue. The new Congress convenes Sunday, Jan. 3, at noon Eastern time, NPR reported, and Representative Ro Khanna said Democratic lawmakers plan to file impeachment articles against President Trump that day, NBC News reported. Oil prices when regular trading resumes will show how markets respond."
+          ]
+        }
+      ],
+      "embeds": [
+        {
+          "url": "https://x.com/WhiteHouse/status/2139359881597436395",
+          "credit": "Video: The White House (@WhiteHouse) on X",
+          "caption": "The White House's live broadcast of President Trump's Jan. 2, 2027, news conference on Iran."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "US-Israel strikes on Iran live: Trump giving update after US-Israeli strikes",
+          "url": "https://www.bbc.com/news/live/cm9wwgg2vnk9t"
+        },
+        {
+          "name": "NBC News",
+          "title": "Live updates: Iran launches retaliatory strikes after major new attack by U.S. and Israel",
+          "url": "https://www.nbcnews.com/world/iran/live-blog/live-updates-iran-retaliatory-strikes-attack-us-israel-middle-east-rcna617424"
+        },
+        {
+          "name": "NPR",
+          "title": "Trump holds news conference on Iran attacks",
+          "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference"
+        },
+        {
+          "name": "CNN",
+          "title": "Live updates: Iran retaliates across Middle East after US and Israeli strikes",
+          "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-02-iran-confirms-saeed-jalili-killed-strikes",
       "beat": "defense-aviation",
       "headline": "Iran loses former nuclear negotiator Saeed Jalili as state media confirm death in strikes",
