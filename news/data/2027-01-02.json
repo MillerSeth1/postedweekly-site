@@ -2,6 +2,77 @@
   "date": "2027-01-02",
   "articles": [
     {
+      "slug": "2027-01-02-iran-araghchi-says-khamenei-alive-israeli-reports-killed",
+      "beat": "defense-aviation",
+      "headline": "Iran's foreign minister says Supreme Leader Mojtaba Khamenei is alive, disputing Israeli reports that he was killed",
+      "deck": "Foreign Minister Abbas Araghchi told regional leaders that Iran's top leader survived the strike in Mashhad, The Guardian reported. Israeli television, citing Israeli sources, says he was killed. Neither account has been independently confirmed.",
+      "summary": "Iran's top diplomat, Foreign Minister Abbas Araghchi, has assured neighboring governments that the Supreme Leader survived, The Guardian reported, contradicting Israeli media reports that he died in a strike in Mashhad. Iran's Supreme National Security Council also said arrangements to keep the government running are in place and were endorsed by the Supreme Leader.",
+      "date": "2027-01-02",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Tehran is pushing back on reports that its top leader is dead. Foreign Minister Abbas Araghchi has assured leaders in the region that Supreme Leader Mojtaba Khamenei survived, Guardian diplomatic editor Patrick Wintour reported on Saturday. The report did not say which leaders heard this or when, and it offered no independent evidence of the Supreme Leader's condition.",
+            "Iran's official readouts of Foreign Minister Araghchi's Saturday calls with his counterparts in Pakistan, Oman and Iraq did not mention Supreme Leader Khamenei, Türkiye Today noted. No public statement or appearance by the Supreme Leader himself has been reported since the strike."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Who is running Iran matters for how long this fighting lasts and how hard Tehran hits back, including at U.S. bases and embassies in the Gulf. Until one side offers proof, expect conflicting claims, and treat any single report of the Supreme Leader's fate with caution."
+          ]
+        },
+        {
+          "heading": "Israeli media report the opposite",
+          "paragraphs": [
+            "Israel's Channel 12, citing Israeli sources, reported that Supreme Leader Khamenei was killed in the Mashhad strike and that Revolutionary Guard commander Maj. Gen. Ahmad Vahidi very likely died with him, Kurdistan24 reported. Israel's public broadcaster separately cited a security source saying intelligence assessments pointed to his death.",
+            "The Israel Defense Forces has confirmed only that it targeted the Supreme Leader in Mashhad and said it is still tracking the outcome. President Trump has put the odds that he was killed at \"50-50, maybe 70-30.\""
+          ]
+        },
+        {
+          "heading": "Iran says government will keep running",
+          "paragraphs": [
+            "In a statement carried by state media, the office that runs Iran's top security body, the Supreme National Security Council, said that plans for running the country had been approved by the council and endorsed by Supreme Leader Khamenei, and that services would not be disrupted. The council also said Iranian forces would carry the fight beyond Iran's borders.",
+            "Foreign Minister Araghchi told Omani Foreign Minister Badr Albusaidi that Iran would use all its strength in self-defense under Article 51 of the U.N. Charter and urged neighboring countries not to help any attack on Iran."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "President Trump holds a news conference at 9 a.m. Eastern time, 7 a.m. in Arizona. Watch for video or audio of the Supreme Leader, an Israeli military update on the Mashhad strike, and word on Maj. Gen. Vahidi."
+          ]
+        }
+      ],
+      "embeds": [],
+      "sources": [
+        {
+          "name": "Türkiye Today",
+          "title": "Khamenei alive, Iran's Araghchi tells regional leaders after US-Israeli strikes: Report",
+          "url": "https://www.turkiyetoday.com/region/khamenei-alive-irans-araghchi-tells-regional-leaders-after-us-israeli-strikes-report-3235748"
+        },
+        {
+          "name": "Egyptian Gazette",
+          "title": "Iran FM tells regional leaders Khamenei still alive",
+          "url": "https://egyptian-gazette.com/world/iran-fm-tells-regional-leaders-khamenei-still-alive/"
+        },
+        {
+          "name": "Kurdistan24",
+          "title": "Israeli TV reports Mojtaba Khamenei, Ahmad Vahidi killed in Mashhad; Iran silent",
+          "url": "https://www.kurdistan24.net/en/story/964509"
+        },
+        {
+          "name": "Report.az",
+          "title": "Araghchi denies reports of Mojtaba Khamenei's death",
+          "url": "https://report.az/en/other-countries/araghchi-denies-reports-of-mojtaba-khamenei-s-death"
+        },
+        {
+          "name": "ABNA (citing Press TV)",
+          "title": "Iran's security council: Armed forces will continue confronting enemies beyond borders",
+          "url": "https://en.abna24.com/news/1908477/Iran-s-security-council-Armed-forces-will-continue-confronting"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-02-us-embassy-riyadh-hit-hormuz-shipping-support-suspended",
       "beat": "defense-aviation",
       "headline": "U.S. Embassy in Riyadh hit as Iran retaliates, and the U.S. military suspends Strait of Hormuz shipping support",
