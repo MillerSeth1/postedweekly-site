@@ -578,5 +578,45 @@
     "published": "2027-01-02T05:20:24-07:00",
     "modified": "2027-01-02T05:20:24-07:00",
     "content_sha1": "76193d66d23db142d3dfb18d4982b8ecef937da1"
+  },
+  "2027-01-02-canada-auto-tariffs-35-percent": {
+    "published": "2027-01-02T05:31:12-07:00",
+    "modified": "2027-01-02T05:31:12-07:00",
+    "content_sha1": "e3b40bb9d5f07a5d6365a9f9097cfd92915e5084"
+  },
+  "2027-01-02-arizona-budget-1-billion-child-care-state-workers": {
+    "published": "2027-01-02T05:31:12-07:00",
+    "modified": "2027-01-02T05:31:12-07:00",
+    "content_sha1": "c28e7db0f0add2749f72bcdf7c09b5b6c84af02e"
+  },
+  "2027-01-02-national-parks-public-lands-repair-funding": {
+    "published": "2027-01-02T05:31:12-07:00",
+    "modified": "2027-01-02T05:31:12-07:00",
+    "content_sha1": "93027de49e8b474cc76c30bb1a15ecfe070065fa"
+  },
+  "2027-01-02-dea-telemedicine-controlled-prescriptions": {
+    "published": "2027-01-02T05:31:12-07:00",
+    "modified": "2027-01-02T05:31:12-07:00",
+    "content_sha1": "c1e9bcb291cce8a765efbd098ee402b49e89f31c"
+  },
+  "2027-01-02-state-route-24-loop-202-mesa-queen-creek": {
+    "published": "2027-01-02T05:31:12-07:00",
+    "modified": "2027-01-02T05:31:12-07:00",
+    "content_sha1": "4c5628d51a80813e8b3c21c536eb024d01c971ee"
+  },
+  "2027-01-02-faa-air-space-intelligence-ai-stake": {
+    "published": "2027-01-02T05:31:12-07:00",
+    "modified": "2027-01-02T05:31:12-07:00",
+    "content_sha1": "ac2e159d21b58be0f7b87dc7194b82c34e4c529c"
+  },
+  "2027-01-02-phoenix-2026-hottest-year-heat-deaths": {
+    "published": "2027-01-02T05:31:12-07:00",
+    "modified": "2027-01-02T05:31:12-07:00",
+    "content_sha1": "b170ff6e874a4885ca8510d609ee2207ef650772"
+  },
+  "2027-01-02-cuba-drones-china-russia-declassified-intelligence": {
+    "published": "2027-01-02T05:31:12-07:00",
+    "modified": "2027-01-02T05:31:12-07:00",
+    "content_sha1": "fd2b0da30596d5baf4617e83922125a5ffc6ccd2"
   }
 }

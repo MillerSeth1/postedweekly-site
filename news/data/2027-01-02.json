@@ -2,6 +2,205 @@
   "date": "2027-01-02",
   "articles": [
     {
+      "slug": "2027-01-02-canada-auto-tariffs-35-percent",
+      "beat": "economy",
+      "headline": "Canadian cars and auto parts face 35% U.S. tariff as new vehicles top $51,000",
+      "deck": "President Trump raised the rate from 25% on New Year's Eve, and Canadian officials say they are weighing a response.",
+      "summary": "President Trump signed a proclamation on Dec. 31 raising import duties on automobiles made in Canada and on their components from 25% to 35%. Analysts told NPR the change could reduce the supply of vehicles in the U.S. and push car prices higher.",
+      "date": "2027-01-02",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "American buyers recently paid a record average of just over $51,000 for a new vehicle, according to NPR. President Trump has now increased, from 25% to 35%, the tariff charged when Canadian-made cars and their components enter the country.",
+            "The president issued the proclamation on Dec. 31. That is less than the 50% rate he threatened in August, after trade negotiations between the two countries broke down."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Importers pay tariffs to U.S. Customs and Border Protection, CBS News reported. Businesses often pass some of those costs along to customers, although the effect of this increase on any individual car is not yet known.",
+            "For vehicles and parts that qualify under the 2020 U.S.-Mexico-Canada Agreement, the higher rate applies only to the value of content that did not come from the United States, CBS News reported.",
+            "The NPR and CBS News accounts differ slightly on timing. NPR reported that the proclamation itself gave no start date, while CBS News reported that the duties are due to begin within a week after the measure is published in the Federal Register."
+          ]
+        },
+        {
+          "heading": "Parts cross the border before a car is finished",
+          "paragraphs": [
+            "The increase could reach cars assembled in the United States because components routinely move between the U.S., Canada and Mexico during production. NPR noted that a single part can face more than one tariff as it travels through that supply chain.",
+            "Paul McCarthy, chief executive of the Motor & Equipment Manufacturers Association, told NPR that suppliers need years to rearrange where they get parts. He said recent surveys by his group found that nearly half of respondents had paused capital spending, and about a third had paused research and development."
+          ]
+        },
+        {
+          "heading": "Analysts warn of fewer cars at dealerships",
+          "paragraphs": [
+            "In comments to NPR, Mobility Global analyst Stephanie Brinley said that U.S. dealers may order fewer of the vehicles covered by the tariff. That could eventually mean fewer cars available to American buyers and higher prices, she said.",
+            "Some other costs are also rising for automakers, including copper and memory chips, which are in demand for data centers."
+          ]
+        },
+        {
+          "heading": "Washington and Ottawa give opposing accounts",
+          "paragraphs": [
+            "The administration is using Section 232 of the Trade Expansion Act, a provision that allows tariffs on national security grounds. The White House said the action protects national security and responds to Canadian tariffs aimed at U.S. automakers.",
+            "Prime Minister Mark Carney said Canada had repeatedly proposed a new trade agreement and would consider measures to protect its workers and businesses if the U.S. tariffs take effect. Ontario Premier Doug Ford said the dispute would raise costs for Americans and threaten U.S. auto jobs.",
+            "Senator Ron Wyden, a Democrat from Oregon, called the tariffs unjustified and said they would make cars more expensive. Supporters of tariffs, including President Trump, argue that they protect domestic jobs and manufacturing, CBS News reported."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Publication in the Federal Register will help establish when the 35% rate begins, and the administration could still announce exceptions or other details. Canada's decision on whether to add tariffs of its own, and any further talks toward a trade deal, will also shape what American car buyers and auto workers face in the coming weeks."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "CBS News",
+          "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+          "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
+        },
+        {
+          "name": "NPR",
+          "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
+        }
+      ]
+    },
+    {
+      "slug": "2027-01-02-arizona-budget-1-billion-child-care-state-workers",
+      "beat": "arizona-southwest",
+      "headline": "Arizona warns of child care and state worker cuts without $1 billion",
+      "deck": "Governor Hobbs starts a second term Monday, a week before lawmakers return to debate how deep the state's budget problem goes.",
+      "summary": "A memo from the administration of Governor Katie Hobbs says Arizona needs more than $1 billion in additional budget capacity to avoid possible cuts to child care, schools, wildfire response and state employees' health coverage. Legislative budget staff have projected a positive cash balance, showing a difference in how the two offices see the state's finances.",
+      "date": "2027-01-02",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "State subsidies that cover part of Arizona families' child care bills could drop by 40% if the state does not find more than $1 billion in extra funding, according to a memo released this week by the office of Governor Katie Hobbs.",
+            "Budget Director Ben Henderson, who runs Arizona's state budget office for Governor Hobbs, is the author. The memo lists possible reductions rather than approved cuts.",
+            "The memo was released Tuesday, the Arizona Capitol Times reported."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "AZFamily reported that the warning covers families using subsidized child care, state workers and their health insurance, school construction, wildfire fighting and water protection. The memo also named congregate care and first responder services, according to the Arizona Capitol Times.",
+            "An average state trooper could take home $13,000 less under the scenarios in the memo, AZFamily reported.",
+            "Employees of the state could also pay much more toward health care under those circumstances, AZFamily reported.",
+            "Budget Director Henderson argued that costs previously labeled temporary have not gone away. As examples, Budget Director Henderson cited parents' need for child care, school roof repairs, cooling classrooms during the summer and health coverage for public employees.",
+            "Budget Director Henderson wrote that the state could have to cut programs and services if it cannot create the additional budget capacity."
+          ]
+        },
+        {
+          "heading": "Legislative staff see a different picture",
+          "paragraphs": [
+            "The Joint Legislative Budget Committee, which analyzes finances for lawmakers, projects that Arizona will end each of the next four fiscal years with cash remaining, the Arizona Capitol Times reported.",
+            "That committee nevertheless noted in October that the state had $600 million in so-called one-time expenses that lawmakers had funded repeatedly for three to six years. Funding those expenses again would create a shortfall, the committee said.",
+            "The two forecasts therefore leave lawmakers with competing starting points as they decide whether to maintain programs that were initially paid for with one-time money."
+          ]
+        },
+        {
+          "heading": "Voucher changes would cover only part of the gap",
+          "paragraphs": [
+            "Governor Hobbs has repeatedly criticized Arizona's school voucher program, which helps families pay for private education and costs about $1 billion a year. She has identified it as a possible source of savings.",
+            "Her office's memo says that even large changes to the voucher program would not be enough to balance the general fund, AZFamily reported.",
+            "AZFamily also quoted Marcus Dell'Artino, who has spent decades studying legislation at Arizona's Capitol. Dell'Artino described the threatened programs as core government services. “Hold on, it’s going to be a bumpy ride,” Dell'Artino said."
+          ]
+        },
+        {
+          "heading": "Democrats will hold the governor's office and both chambers",
+          "paragraphs": [
+            "Governor Hobbs is scheduled to be sworn in for her second term on Monday, Jan. 4. Democrats will control both chambers of the Arizona Legislature and the governor's office when the new session begins.",
+            "During the campaign that ended with Governor Hobbs' reelection last month, she pledged to bring down household costs across Arizona, AZFamily reported."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "The Legislature convenes Jan. 11, 2027. Lawmakers will then take up the budget, where the difference between the governor's estimate and the legislative committee's forecast will be part of the debate, along with any proposal to change vouchers or the programs listed in the memo."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "AZFamily",
+          "title": "Arizona faces possible cuts without extra $1 billion, Hobbs warns",
+          "url": "https://www.azfamily.com/2027/01/01/arizona-faces-possible-cuts-without-extra-1-billion-hobbs-warns/"
+        },
+        {
+          "name": "Arizona Capitol Times via Rose Law Group Reporter",
+          "title": "Hobbs’ office anticipates needing more than $1 billion to cover costs",
+          "url": "https://roselawgroupreporter.com/2026/12/hobbs-office-anticipates-needing-more-than-1-billion-to-cover-costs/"
+        }
+      ]
+    },
+    {
+      "slug": "2027-01-02-national-parks-public-lands-repair-funding",
+      "beat": "national",
+      "headline": "Grand Canyon and other federal lands get $3.6 billion for overdue repairs",
+      "deck": "President Trump signed the America the Beautiful Act, restoring a fund that lapsed in 2025, with about 1,500 national park projects still unfinished.",
+      "summary": "President Trump signed a law providing $3.6 billion over two years to repair national parks, forests and other federal lands, including the Grand Canyon. The fund draws on energy revenue and fees related to park visits, and conservation advocates say it covers only part of the repair backlog.",
+      "date": "2027-01-02",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Roads, trails and water systems at Yellowstone, Yosemite and the Grand Canyon are among roughly 1,500 unfinished projects in the national parks, according to a Congressional Research Service report cited by The Associated Press.",
+            "Those sites are now in line for new repair money. On Friday, Jan. 1, the White House made public that President Trump had signed the America the Beautiful Act on Dec. 26."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "The law provides $1.8 billion a year for two years, for a total of $3.6 billion. It also authorizes further funding through 2036, but Congress would have to approve those later amounts.",
+            "Visitors from outside the United States will help pay for the work. According to The Pew Charitable Trusts, four sources supply the fund: revenue from energy production, charges tied to intellectual property, sales of a newly created lifetime park pass, and an extra fee paid by visitors from abroad. Pew described the funding as coming from sources other than taxpayers."
+          ]
+        },
+        {
+          "heading": "Five federal programs share the repair fund",
+          "paragraphs": [
+            "Congress established the Legacy Restoration Fund in 2020 through the Great American Outdoors Act. It provided $9.5 billion over five years before that funding lapsed in 2025.",
+            "Along with the National Park Service, the fund covers the U.S. Forest Service, the Bureau of Land Management, the U.S. Fish and Wildlife Service and schools run by the Bureau of Indian Education.",
+            "According to Pew, 1,600 projects received money during those years, spread across all 50 states plus five U.S. territories. The group estimated that each year of funding supported an average of 17,000 jobs."
+          ]
+        },
+        {
+          "heading": "Two years of money against a much larger backlog",
+          "paragraphs": [
+            "The Associated Press put the maintenance backlog at the national parks alone at $24 billion. Pew cited a figure of $46.2 billion for repair needs across all public lands.",
+            "A longer proposal would have renewed the fund for five years. Pew said that version had 267 House cosponsors and 70 Senate cosponsors from both parties but did not pass.",
+            "Congress approved the two-year bill with broad support. The House voted 408-15 on Dec. 16, and the Senate passed it by unanimous consent the next day."
+          ]
+        },
+        {
+          "heading": "Officials and conservation groups welcome the signing",
+          "paragraphs": [
+            "Interior Secretary Doug Burgum welcomed the signing and described the measure as a “historic victory” for the country, The Associated Press reported. Senator Steve Daines, a Montana Republican who helped write the 2020 law and pushed to renew the fund, said parks would benefit for years.",
+            "Senator Angus King of Maine, an independent who caucuses with Democrats, said delayed repairs create safety risks and reduce the quality of visits. Emily Douce of the National Parks Conservation Association described the funding as relief after a difficult year for the parks."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Federal land agencies now have to decide which of the unfinished projects to fund with the first $1.8 billion. Pew has urged Congress to return to the question of longer-term funding, which matters for towns near parks that depend on visitors. Any money beyond the initial two years will require another decision by Congress."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "PBS News (The Associated Press)",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "url": "https://www.pbs.org/newshour/nation/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests"
+        },
+        {
+          "name": "The Pew Charitable Trusts",
+          "title": "Pew Welcomes Two-Year Funding to Repair U.S. National Parks and Public Lands, Says More Is Needed",
+          "url": "https://www.pew.org/en/research-and-analysis/speeches-and-testimony/2026/12/22/pew-welcomes-two-year-funding-to-repair-us-national-parks-and-public-lands-says-more-is-needed"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-02-riyadh-missile-debris-kills-12-saudi-civil-defense",
       "beat": "defense-aviation",
       "headline": "Debris from intercepted Iranian missiles kills 12 people in Riyadh, Saudi Civil Defense says",
@@ -417,5 +616,308 @@
       ]
     }
   ],
-  "briefs": []
+  "briefs": [
+    {
+      "beat": "national",
+      "title": "Online prescriptions for controlled drugs now require video visits under new DEA rules",
+      "slug": "2027-01-02-dea-telemedicine-controlled-prescriptions",
+      "deck": "Patients who have never met a prescriber in person are covered by a transition period that runs through Aug. 15.",
+      "summary": "Temporary federal rules for prescribing controlled medications through telehealth ended Dec. 31 and were replaced Friday by a permanent Drug Enforcement Administration framework. Prescribers can continue remote prescribing during a transition period, but most will need a special registration to continue after Aug. 15, 2027.",
+      "date": "2027-01-02",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26298/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations-correction",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Patients who get controlled medications through a video appointment without first seeing their doctor in person are under new federal prescribing rules that took effect Friday, Jan. 1.",
+            "The Drug Enforcement Administration's final rule replaces temporary flexibilities that began during the COVID-19 pandemic. The last extension of those flexibilities expired Dec. 31, according to law firm DPS Law."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Remote prescribing has not stopped. Until the end of Aug. 15, 2027, DEA-registered practitioners may prescribe Schedule II through Schedule V controlled substances without an in-person exam if they meet the temporary conditions.",
+            "The DEA said the rule adds stricter requirements for prescribing, recordkeeping and reporting."
+          ]
+        },
+        {
+          "heading": "Phone calls no longer suffice under the transition",
+          "paragraphs": [
+            "DPS Law interprets the immediate change as requiring live video between patient and prescriber. The regulation calls for real-time, two-way audio and video communication.",
+            "Health technology company Meditab told providers that each such prescription needs a live video visit and a legitimate medical purpose. The changes described by Meditab concern patients the provider has not seen in person."
+          ]
+        },
+        {
+          "heading": "Two types of registration divide which drugs doctors can prescribe",
+          "paragraphs": [
+            "Under the permanent system, a telemedicine prescribing registration allows qualified practitioners to prescribe Schedule III through V drugs remotely. An advanced registration allows certain specialists, such as psychiatrists and hospice physicians, to prescribe Schedule II through V drugs, according to the Federal Register.",
+            "Practitioners using the special registration must verify a patient's identity before prescribing. At the first visit, the patient shows a federal or state photo ID, and the practitioner keeps a copy.",
+            "The DEA said in the Federal Register that it wants to expand access to these medications through telemedicine while limiting the risk that the drugs are diverted to other uses."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "The DEA expects to open applications for the new registrations on or before June 15, 2027, and said it will announce when the system is available. Practitioners who apply by Aug. 15 can continue under a separate transition provision while their applications are pending."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Federal Register",
+          "title": "Special Registrations for Telemedicine and Limited State Telemedicine Registrations; Correction",
+          "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26298/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations-correction"
+        },
+        {
+          "name": "DPS Law",
+          "title": "DEA Telemedicine Rules From January 1, 2027",
+          "url": "https://dpslaw.com/insights/dea-telemedicine-prescribing-after-dec-31-2026"
+        },
+        {
+          "name": "Meditab",
+          "title": "New DEA Telemedicine Rule: Patient ID Checks in 2027",
+          "url": "https://www.meditab.com/blog/dea-telemedicine-rule-2027"
+        }
+      ]
+    },
+    {
+      "beat": "arizona-southwest",
+      "title": "Loop 202 closures start Jan. 8 for Mesa-to-Queen Creek freeway project",
+      "slug": "2027-01-02-state-route-24-loop-202-mesa-queen-creek",
+      "deck": "The Arizona Department of Transportation will spend up to three and a half years turning the five-mile highway into a freeway with no traffic lights.",
+      "summary": "Construction to convert State Route 24 between Mesa and Queen Creek into a full freeway begins Jan. 8 with closures on eastbound Loop 202. Some on-ramps will later be closed for extended periods, and the work is expected to take about three and a half years.",
+      "date": "2027-01-02",
+      "source": "KJZZ",
+      "url": "https://www.kjzz.org/kjzz-news/2027-01-01/adot-to-began-work-on-expanding-east-valley-highway-into-full-freeway",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Drivers heading east on Loop 202 will encounter a series of closures between Recker Road and Guadalupe Road from Friday, Jan. 8, through Monday, Jan. 11. The work is the start of a larger project on the highway connecting Mesa and Queen Creek.",
+            "The Arizona Department of Transportation plans to turn State Route 24 into a full freeway, KJZZ reported. The five-mile route runs from Loop 202 to Ironwood Road."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Drivers will also face nightly lane restrictions from Jan. 11 through Jan. 15. The initial closures are for removing asphalt, painting lane markings and installing barriers, according to KJZZ.",
+            "Later, crews will use lane restrictions and full closures on State Route 24 and Loop 202, mostly on weeknights and weekends, the Grand Canyon Times reported from the department's project page. Drivers using Loop 202 ramps at Power Road, Elliot Road or Guadalupe Road should expect some of those ramps to remain shut for as long as 60 days."
+          ]
+        },
+        {
+          "heading": "Four bridges will remove traffic signals",
+          "paragraphs": [
+            "State Route 24 currently has a free-flowing connection to Loop 202 and a bridge over Ellsworth Road. At its other cross streets, drivers still stop at red lights.",
+            "New bridges will carry State Route 24 above four cross streets: Williams Field Road, Crismon Road, Signal Butte Road and Meridian Road. It will add lanes in both directions on State Route 24 and widen portions of Loop 202.",
+            "At Ironwood Road, the department will build a diverging diamond interchange, which switches the two directions of traffic to opposite sides through the interchange. KJZZ reported that the design is meant to reduce the points where vehicles can collide."
+          ]
+        },
+        {
+          "heading": "County sales tax pays part of the cost",
+          "paragraphs": [
+            "Part of the funding comes from Proposition 479, the half-cent sales tax that Maricopa County voters approved in 2024. The plans also include some new noise walls, resurfacing, and new signs and lighting.",
+            "When the freeway is finished, its speed limit will rise to 65 mph."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "The first closures begin Jan. 8. The department says the full project should take up to three and a half years, and turning restrictions on Ironwood Drive could last as long as 160 days during construction."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "KJZZ",
+          "title": "ADOT to began work on expanding East Valley highway into full freeway",
+          "url": "https://www.kjzz.org/kjzz-news/2027-01-01/adot-to-began-work-on-expanding-east-valley-highway-into-full-freeway"
+        },
+        {
+          "name": "Grand Canyon Times",
+          "title": "ADOT to begin State Route 24 widening, freeway conversion project in January 2027",
+          "url": "https://grandcanyontimes.com/adot-to-begin-state-route-24-widening-freeway-conversion-project-in-january-2027"
+        }
+      ]
+    },
+    {
+      "beat": "defense-aviation",
+      "title": "FAA can buy up to 10% of the company behind its AI tool for cutting flight delays",
+      "slug": "2027-01-02-faa-air-space-intelligence-ai-stake",
+      "deck": "The agency received the option without an upfront payment, and it does not have to use it.",
+      "summary": "The Federal Aviation Administration signed an agreement giving it the option to acquire up to a 10% stake in Air Space Intelligence, whose artificial intelligence software helps plan flights around congestion. The FAA says air traffic controllers remain in full control of separating aircraft.",
+      "date": "2027-01-02",
+      "source": "Federal Aviation Administration",
+      "url": "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "The federal government could become part owner of an artificial intelligence company that already works on reducing airline delays across the United States.",
+            "The Federal Aviation Administration announced on Dec. 31 that it had signed an agreement with Air Space Intelligence. An FAA spokesperson told CNBC the agency can acquire up to 10% of the company during a set period."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "The FAA said taxpayers paid nothing upfront for the option, known as a warrant, and that the agency is not required to use it. CNBC reported that the value of a 10% stake is unclear.",
+            "The Treasury would receive money generated if the FAA uses its option. With approval from Congress, that money could instead be spent on the country's airspace system.",
+            "Passengers will not see a direct change to their flights because of the ownership option. Under the agreement, the company will give the government priority when providing its technology."
+          ]
+        },
+        {
+          "heading": "Flight recommendations still go through human controllers",
+          "paragraphs": [
+            "The company's SMART system, short for Strategic Management of Airspace, Routes, and Trajectories, is designed to help airlines plan flights around crowded airspace.",
+            "FAA specialists send recommendations from that data to airline dispatchers and the agency's traffic command center. Specialists there review them before passing accepted suggestions to local air traffic controllers.",
+            "The FAA said SMART is not connected to air traffic control equipment and does not replace controllers. FAA Administrator Bryan Bedford said the system is already helping the agency anticipate congestion before it spreads."
+          ]
+        },
+        {
+          "heading": "A separate system is due by the end of 2027",
+          "paragraphs": [
+            "The agreement also covers Flow Management Data and Services, a platform combining flight, weather and airspace information. The FAA awarded Air Space Intelligence a 12-year contract for that platform in June 2026 after a competition among three vendors.",
+            "The FAA said career employees guided that selection. The replacement platform is expected to be operating by the end of 2027."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "The next milestones are the planned completion of the new traffic management platform by the end of 2027 and any decision by the FAA to buy shares during the option period."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Federal Aviation Administration",
+          "title": "Trump's Transportation Department Signs Groundbreaking Deal with Air Space Intelligence as SMART Helps Reduce Flight Delays and Cancellations",
+          "url": "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart"
+        },
+        {
+          "name": "CNBC",
+          "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+          "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html"
+        }
+      ]
+    },
+    {
+      "beat": "arizona-southwest",
+      "title": "Phoenix recorded its hottest year in 2026 as Maricopa County confirmed 594 heat deaths",
+      "slug": "2027-01-02-phoenix-2026-hottest-year-heat-deaths",
+      "deck": "Warm nights accounted for most of the daily heat records the city broke or tied, and 109 more deaths are still being reviewed.",
+      "summary": "Phoenix averaged 79.5 degrees in 2026, about four degrees above normal and the highest annual average in the city's records. Maricopa County has confirmed 594 heat-related deaths from last year, KJZZ reported.",
+      "date": "2027-01-02",
+      "source": "KJZZ",
+      "url": "https://www.kjzz.org/science/2026-12-31/2026-was-phoenixs-hottest-year-on-record",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "On one night last July, the temperature in Phoenix never fell below 97 degrees. That night was part of the hottest year the city has recorded.",
+            "National Weather Service figures cited by KJZZ show a 2026 average of 79.5 degrees Fahrenheit in Phoenix. That exceeds the city's normal average by about four degrees."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "The record covers the whole year, even though El Niño brought cooler and rainier weather to Phoenix during the final months. Speaking with KJZZ, Arizona State University professor Randy Cerveny that residents may remember 2026 as milder than it actually was.",
+            "Phoenix reached 110 degrees or higher on 39 days in 2026. A typical year has 21 such days.",
+            "So far, 594 deaths during 2026 have been confirmed by Maricopa County as heat-related. Investigators are reviewing another 109 deaths to determine whether heat played a role. KJZZ reported that the final total will likely be a record or close to one."
+          ]
+        },
+        {
+          "heading": "Most records fell after dark",
+          "paragraphs": [
+            "The city tied or broke a daily heat record 83 times during the year. Fifty-seven of those records were for overnight lows.",
+            "Cerveny said warm nights are a particularly good indicator of climate change because carbon dioxide traps heat. He and KJZZ also cited the urban heat island effect, in which developed areas retain heat, and natural weather patterns as contributing factors.",
+            "The year began with the hottest winter on record for the Phoenix area and much of the West. Phoenix then reached 100 degrees earlier than ever before, during a March heat wave."
+          ]
+        },
+        {
+          "heading": "Heat deaths rose after two years of decline",
+          "paragraphs": [
+            "Maricopa County recorded 645 heat-related deaths in 2023, its highest yearly total, followed by 608 in 2024 and 430 in 2025, The Watchers reported.",
+            "All five of Phoenix's hottest recorded years have occurred within the past decade, KJZZ reported."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "The outcome of the 109 investigations will determine whether 2026 surpassed 2023 for heat-related deaths in Maricopa County. Local officials said in December that it was too early to know exactly why deaths increased, according to The Watchers."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "KJZZ",
+          "title": "2026 was Phoenix's hottest year on record",
+          "url": "https://www.kjzz.org/science/2026-12-31/2026-was-phoenixs-hottest-year-on-record"
+        },
+        {
+          "name": "The Watchers",
+          "title": "Phoenix has its hottest year on record in 2026",
+          "url": "https://watchers.news/epicenter/phoenix-hottest-year-on-record-2026-warm-nights/"
+        }
+      ]
+    },
+    {
+      "beat": "defense-aviation",
+      "title": "U.S. intelligence says China, and possibly Russia, helped Cuba build up its drone program",
+      "slug": "2027-01-02-cuba-drones-china-russia-declassified-intelligence",
+      "deck": "A declassified letter sent to congressional intelligence leaders says Cuba began developing unmanned systems by 2019, while officials acknowledged limits to what they know.",
+      "summary": "According to declassified U.S. intelligence, China supplies Cuba with much of the equipment, training and expertise behind its drones, and Russia may be involved as well. The letter to lawmakers does not establish that Cuba was preparing an imminent attack on the United States, NBC News reported.",
+      "date": "2027-01-02",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/intelligence-officials-declassify-cuba-drone-program-details-congress/",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "China has been a major supplier of specialized components, training and technical help for Cuba's drone program, and Russia may also have provided support, according to a declassified letter from senior U.S. intelligence officials.",
+            "The letter went to the leaders of the House and Senate intelligence committees. NBC News reported that it also addresses Nicaragua's use of foreign help for unmanned systems."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "The letter does not announce any new military action or change to travel rules. The FAA restriction over part of eastern Cuba remains scheduled to last until 2 p.m. Eastern time on Sunday, Jan. 3, as [Posted Weekly reported Friday](/news/2027-01-01-faa-extends-cuba-flight-ban-airlines-resume.html). Americans with flights to or over Cuba should continue checking with their airlines."
+          ]
+        },
+        {
+          "heading": "Intelligence leaders describe a program dating to 2019",
+          "paragraphs": [
+            "Four intelligence agencies' leaders signed the Dec. 31 letter. They were Director of National Intelligence Jay Clayton and CIA Director John Ratcliffe, along with the directors of the National Security Agency and the Defense Intelligence Agency.",
+            "The officials wrote that Cuba has worked on unmanned systems since at least 2019 and has tested systems that could be modified for one-way attacks, CBS News reported. They said the U.S. operation in Venezuela may have increased Cuban concerns about an American attack.",
+            "According to NBC News, the letter says Beijing probably considers sending drone components to Cuba and Nicaragua a low-risk way to support those countries."
+          ]
+        },
+        {
+          "heading": "Officials acknowledged gaps, and a lawmaker disputed the threat",
+          "paragraphs": [
+            "The intelligence officials cautioned that their ability to assess Cuba's program is limited, CBS News reported. They also wrote that Havana could take steps putting Americans at risk if it believed the government itself was threatened.",
+            "President Trump has described the drones as a “deadly threat” facing the United States, CBS News reported. Representative Jim Himes, a Connecticut Democrat who is set to chair the House Intelligence Committee, wrote that Cuba's progress with drones did not show a military threat or justify the U.S. strikes.",
+            "Cuba's military said Friday that the drones at the Havana site bombed by the United States were defensive."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "The new Congress takes office Sunday, Jan. 3, and House Democrats have planned a vote on Jan. 5 to limit further U.S. strikes on Cuba. Representative Himes said he expects to be briefed on the issue next week."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "CBS News",
+          "title": "U.S. intelligence officials declassify details about Cuba drone program",
+          "url": "https://www.cbsnews.com/news/intelligence-officials-declassify-cuba-drone-program-details-congress/"
+        },
+        {
+          "name": "NBC News",
+          "title": "Trump officials say China, possibly Russia are helping Cuba with drones",
+          "url": "https://www.nbcnews.com/politics/white-house/trump-officials-say-china-possibly-russia-are-helping-cuba-drones-rcna617352"
+        }
+      ]
+    }
+  ]
 }

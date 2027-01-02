@@ -2,6 +2,94 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://postedweekly.com/news/2027-01-02-canada-auto-tariffs-35-percent.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Posted Weekly</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T05:31:12-07:00</news:publication_date>
+      <news:title>Canadian cars and auto parts face 35% U.S. tariff as new vehicles top $51,000</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://postedweekly.com/news/2027-01-02-arizona-budget-1-billion-child-care-state-workers.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Posted Weekly</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T05:31:12-07:00</news:publication_date>
+      <news:title>Arizona warns of child care and state worker cuts without $1 billion</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://postedweekly.com/news/2027-01-02-national-parks-public-lands-repair-funding.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Posted Weekly</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T05:31:12-07:00</news:publication_date>
+      <news:title>Grand Canyon and other federal lands get $3.6 billion for overdue repairs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://postedweekly.com/news/2027-01-02-dea-telemedicine-controlled-prescriptions.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Posted Weekly</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T05:31:12-07:00</news:publication_date>
+      <news:title>Online prescriptions for controlled drugs now require video visits under new DEA rules</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://postedweekly.com/news/2027-01-02-state-route-24-loop-202-mesa-queen-creek.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Posted Weekly</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T05:31:12-07:00</news:publication_date>
+      <news:title>Loop 202 closures start Jan. 8 for Mesa-to-Queen Creek freeway project</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://postedweekly.com/news/2027-01-02-faa-air-space-intelligence-ai-stake.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Posted Weekly</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T05:31:12-07:00</news:publication_date>
+      <news:title>FAA can buy up to 10% of the company behind its AI tool for cutting flight delays</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://postedweekly.com/news/2027-01-02-phoenix-2026-hottest-year-heat-deaths.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Posted Weekly</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T05:31:12-07:00</news:publication_date>
+      <news:title>Phoenix recorded its hottest year in 2026 as Maricopa County confirmed 594 heat deaths</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://postedweekly.com/news/2027-01-02-cuba-drones-china-russia-declassified-intelligence.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Posted Weekly</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T05:31:12-07:00</news:publication_date>
+      <news:title>U.S. intelligence says China, and possibly Russia, helped Cuba build up its drone program</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://postedweekly.com/news/2027-01-02-riyadh-missile-debris-kills-12-saudi-civil-defense.html</loc>
     <news:news>
       <news:publication>
