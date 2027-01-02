@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://postedweekly.com/news/2027-01-01-iran-missiles-gulf-states-jalili-killed.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Posted Weekly</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T19:32:30-07:00</news:publication_date>
+      <news:title>Iran fires missiles at Gulf states as Iranian media report hardliner Saeed Jalili killed</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://postedweekly.com/news/2027-01-01-cuba-acknowledges-drones-bombed-havana-site.html</loc>
     <news:news>
       <news:publication>

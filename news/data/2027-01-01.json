@@ -2,6 +2,63 @@
   "date": "2027-01-01",
   "articles": [
     {
+      "slug": "2027-01-01-iran-missiles-gulf-states-jalili-killed",
+      "beat": "defense-aviation",
+      "headline": "Iran fires missiles at Gulf states as Iranian media report hardliner Saeed Jalili killed",
+      "deck": "Kuwait, Saudi Arabia and the United Arab Emirates said their air defenses were intercepting attacks from Iran. Two U.S. officials told NBC News the U.S.-Israeli operation should run at least two to three days.",
+      "summary": "Kuwait and Saudi Arabia said they were intercepting Iranian missiles early Saturday local time, and the UAE reported air defense activity. Iran's Tasnim news agency said senior hardliner Saeed Jalili was killed in a U.S.-Israeli strike.",
+      "date": "2027-01-01",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Iran's counterattack has now reached three Arab Gulf countries. Saudi Arabia's military said it shot down five ballistic missiles fired from Iran toward Al-Kharj Governorate, southwest of Riyadh, NBC News reported. Kuwait's Ministry of Defence said its air defenses were countering \"hostile missile attacks\" from Iran, and the UAE defense ministry said any sounds heard there came from interceptions, according to CNN.",
+            "No damage or injuries from those attacks had been reported in the sources we reviewed."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Gas prices are the main worry at home. Oil futures trading is closed for the holiday, but energy analysts told CNN they expect a sharp jump when markets reopen Sunday evening. Brent crude had already climbed 7% to $90.33 a barrel on Thursday as talk of new strikes spread. President Trump warned on Truth Social that Iran's own energy facilities would be \"OBLITERATED\" if it goes after energy sites in the region, CNN reported.",
+            "Americans in the region should follow U.S. embassy alerts. The State Department has already raised Saudi Arabia, the UAE, Qatar, Bahrain and Jordan to Level 4: Do Not Travel. President Trump plans a news conference at 9 a.m. Eastern on Saturday, which is 7 a.m. in Arizona."
+          ]
+        },
+        {
+          "heading": "A senior Iranian figure reported dead",
+          "paragraphs": [
+            "Saeed Jalili, a longtime hardliner, was killed in a U.S.-Israeli strike along with his wife and child, Iran's state-affiliated Tasnim news agency reported, according to CNN. CNN described him as the first senior regime figure reported killed in the new campaign. He sits on Iran's Supreme National Security Council, once led it, served as the country's chief nuclear negotiator and ran for president in 2013 and 2024.",
+            "An Israeli military official said toppling the government is not the aim, CNN reported. Sources have told CNN that Supreme Leader Mojtaba Khamenei was among the intended targets; his condition has not been publicly confirmed. In Mashhad, footage from the Iranian Red Crescent showed crews working through wide areas of rubble overnight."
+          ]
+        },
+        {
+          "heading": "Days of strikes ahead, with a nuclear site in view",
+          "paragraphs": [
+            "Two U.S. officials told NBC News the operation should last at least two to three days. A third official said targets so far include the Islamic Revolutionary Guard Corps, military infrastructure and sites connected to attacks on shipping and on American personnel.",
+            "In an interview with Fox News, President Trump said it is \"highly likely we will hit Pickaxe Mountain before it's over,\" CNN reported. The fortified underground site sits about a mile south of Iran's Natanz nuclear complex, and Israel believes it holds part of Iran's enriched uranium stockpile.",
+            "Israel's National Security Council warned that Iran may step up efforts to strike Israeli and Jewish targets around the world and urged Israelis to avoid Armenia, Azerbaijan, Turkmenistan and the UAE, NBC News reported."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "President Trump's Saturday morning news conference, any official Iranian confirmation about Mr. Jalili and Supreme Leader Khamenei, whether Iranian missiles cause damage in the Gulf, and the oil market's reopening Sunday evening, the same day the new Congress is sworn in."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNN",
+          "title": "US-Israeli attacks targeted Iran's top leaders as well as suspected chemical weapons sites: Live updates",
+          "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+        },
+        {
+          "name": "NBC News",
+          "title": "Live updates: U.S. and Israel launch major new attack on Iran",
+          "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-01-cuba-acknowledges-drones-bombed-havana-site",
       "beat": "defense-aviation",
       "headline": "Cuba confirms drone work at Havana site hit by U.S. as threat dispute continues",
