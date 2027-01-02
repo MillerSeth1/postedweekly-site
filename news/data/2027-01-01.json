@@ -2,6 +2,60 @@
   "date": "2027-01-01",
   "articles": [
     {
+      "slug": "2027-01-01-iran-irgc-bans-tankers-gulf-oil-terminals",
+      "beat": "defense-aviation",
+      "headline": "Iran's Revolutionary Guard threatens to strike Gulf oil terminals that load tankers after Saturday afternoon",
+      "deck": "The Guard says tankers may not dock at terminals in the Persian Gulf or the Gulf of Oman starting at 5 p.m. Tehran time, or 6:30 a.m. Saturday in Arizona. The threat puts much of the world's oil supply at risk.",
+      "summary": "Iran's Islamic Revolutionary Guard Corps said any oil terminal in the Persian Gulf or Gulf of Oman that lets tankers dock after 5 p.m. Tehran time Saturday will be treated as a legitimate target. An Iranian official said U.S.-Israeli strikes killed at least 13 people in Fars province.",
+      "date": "2027-01-01",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Iran is now threatening the oil export terminals of its Gulf neighbors. The Islamic Revolutionary Guard Corps said that starting at 5 p.m. Saturday, Tehran time, oil tankers are barred from docking at oil terminals on either the Persian Gulf or the Gulf of Oman, and that any terminal ignoring the order would be \"a legitimate target,\" according to a Guard statement reported by Iranian state television and carried by Reuters through The Times of Israel.",
+            "The deadline falls at 6:30 a.m. Saturday in Arizona, about half an hour before President Trump's scheduled 9 a.m. Eastern news conference. The statement did not list specific terminals, and it was not clear whether Iran would try to enforce the ban at its own ports."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "The Persian Gulf region ships a large share of the world's crude oil, much of it through terminals in Saudi Arabia, the United Arab Emirates, Kuwait, Qatar and Iraq. Even a short pause in tanker loading could lift crude prices, and gasoline prices in the United States usually follow crude higher after a few days. Reuters reported that the renewed attacks were already putting upward pressure on oil prices."
+          ]
+        },
+        {
+          "heading": "Iran says it will answer attacks on infrastructure",
+          "paragraphs": [
+            "In its statement, the Guard accused the United States and Israel of hitting civilian sites, including bridges and electrical substations, and of targeting scientific and political figures, Rudaw reported. It said Iran had the right to strike infrastructure in return if those attacks continue.",
+            "Seyed Ahmad Ahmadizadeh, deputy governor of Fars province in southern Iran, told the state news agency IRNA that the strikes there killed at least 13 people and wounded more than 20, according to Rudaw. He said one of the sites hit was a Shiraz University research center and that no students were hurt. U.S. and Israeli officials have not commented on those figures.",
+            "Internet service inside Iran worsened further Saturday morning as authorities cut some of the last working networks, the monitoring group NetBlocks said, according to Rudaw."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Watch whether tankers keep loading at Gulf terminals after the deadline, how the Pentagon and Gulf governments respond, and how oil prices move when futures trading resumes Sunday evening. President Trump's news conference is set for 9 a.m. Eastern (7 a.m. in Arizona)."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Times of Israel (Reuters)",
+          "title": "IRGC bans oil tankers from docking at Persian Gulf and Gulf of Oman terminals",
+          "url": "https://www.timesofisrael.com/liveblog_entry/irgc-bans-oil-tankers-from-docking-at-persian-gulf-and-gulf-of-oman-terminals/"
+        },
+        {
+          "name": "Rudaw",
+          "title": "Iran threatens to strike Gulf oil terminals as US-Israeli attacks intensify",
+          "url": "https://www.rudaw.net/english/categories/iran/1080876/iran-threatens-to-strike-gulf-oil-terminals-as-us-israeli-attacks-intensify"
+        },
+        {
+          "name": "WANA News Agency",
+          "title": "IRGC Bans Oil Tanker Berthing at Persian Gulf and Gulf of Oman Terminals",
+          "url": "https://wanaen.com/irgc-bans-oil-tanker-berthing-at-persian-gulf-and-gulf-of-oman-terminals/"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-01-iran-fentanyl-weapon-claim-trump-reuters-himes",
       "beat": "defense-aviation",
       "headline": "President Trump says Iran sought to spray fentanyl over U.S. cities as lawmakers question the intelligence",

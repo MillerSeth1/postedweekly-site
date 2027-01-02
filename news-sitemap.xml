@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://postedweekly.com/news/2027-01-01-iran-irgc-bans-tankers-gulf-oil-terminals.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Posted Weekly</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T23:00:25-07:00</news:publication_date>
+      <news:title>Iran&#x27;s Revolutionary Guard threatens to strike Gulf oil terminals that load tankers after Saturday afternoon</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://postedweekly.com/news/2027-01-01-iran-fentanyl-weapon-claim-trump-reuters-himes.html</loc>
     <news:news>
       <news:publication>
