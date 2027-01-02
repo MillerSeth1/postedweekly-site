@@ -2,6 +2,63 @@
   "date": "2027-01-01",
   "articles": [
     {
+      "slug": "2027-01-01-iran-moab-bomb-jordan-bahrain-travel-warnings",
+      "beat": "defense-aviation",
+      "headline": "U.S. drops its largest non-nuclear bomb on Iran as travel warnings expand to Jordan, Bahrain",
+      "deck": "A U.S. official told CNN that B-1 bombers dropped a 'Mother of All Bombs' for the first time in the war. Five Middle East countries are now on the State Department's Do Not Travel list.",
+      "summary": "U.S. B-1 bombers dropped the GBU-43/B, known as the MOAB, on Iranian sites Friday night, a U.S. official told CNN, the first use of the weapon in the war. The State Department added Jordan and Bahrain to its Do Not Travel warnings, and Iranian media reported the first deaths from the new strikes.",
+      "date": "2027-01-01",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "The biggest conventional bomb in the American arsenal has now been used against Iran. B-1 bombers flying from U.S. bases dropped several large weapons, including a GBU-43/B Massive Ordnance Air Blast bomb, on Iranian sites Friday night, a U.S. official told CNN. The official did not say which targets the bombers struck.",
+            "U.S. Central Command said on X that the strikes \"are ongoing,\" NBC News reported, and it told Iranian civilians to stay indoors and keep away from the Islamic Revolutionary Guard Corps."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "The list of places Americans are told to avoid grew again. Jordan and Bahrain joined Saudi Arabia, the UAE and Qatar at Level 4: Do Not Travel, CNN reported. The Bahrain notice, like the one for Qatar, points to armed conflict.",
+            "Jordan's Minister of Government Communication, Mohammad Al-Momani, said the country was trying to shoot down missiles that entered its airspace, CNN reported. He did not say where they came from. Americans in the region should watch embassy alerts closely, since Iran has struck U.S. bases earlier in this war."
+          ]
+        },
+        {
+          "heading": "First reported deaths inside Iran",
+          "paragraphs": [
+            "A reporter for Iran's semi-official Fars News Agency, speaking from the scene in Mashhad, said at least two people were killed and 20 hurt, with rescuers still digging for others trapped under rubble, according to CNN and NBC News. Those figures come from Iranian media and have not been independently confirmed.",
+            "A source familiar with the planning told CNN the United States is deliberately avoiding Iran's energy facilities to limit escalation. A U.S. official has said the targets include suspected chemical weapons and nuclear sites and parts of Iran's missile and drone network."
+          ]
+        },
+        {
+          "heading": "Leaders in Washington and Jerusalem explain the operation",
+          "paragraphs": [
+            "Defense Secretary Pete Hegseth wrote on X that U.S. forces carried out \"precision missile, aerial, and drone strikes\" against the Revolutionary Guard on President Trump's orders, NBC News reported.",
+            "Israeli Prime Minister Gadi Eisenkot said in a video statement that the joint campaign aims to inflict lasting harm on Iran's nuclear and military programs and that it could become a \"prolonged effort,\" according to CNN. He said President Trump had concluded that diplomacy with Tehran was exhausted for now.",
+            "Iran's mission to the United Nations in Geneva called the attack a \"flagrant violation of international law\" and promised a response, CNN reported. In Congress, outgoing Senate Majority Leader John Thune backed President Trump, saying on X that Iran's \"reign of terror\" must end, while incoming Democratic leaders have pledged to move legislation to stop the war. Italy's Deputy Prime Minister Antonio Tajani urged all sides to avoid further escalation."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Officials expect the strikes to continue for days. Watch for official casualty figures, any Iranian fire toward U.S. bases in Jordan and the Gulf, further State Department warnings, and the reaction when oil trading reopens Sunday night, the same day the new Congress is sworn in."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNN",
+          "title": "US and Israel launch airstrikes against Iran in major, multi-day operation: Live updates",
+          "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+        },
+        {
+          "name": "NBC News",
+          "title": "Live updates: U.S. and Israel launch major new attack on Iran",
+          "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-01-iran-strikes-gulf-travel-warnings-congress",
       "beat": "defense-aviation",
       "headline": "Americans told not to travel to Saudi Arabia, Qatar, UAE as Iran strikes may last days",
