@@ -925,3 +925,30 @@ footer .brand{color:var(--ink);font-size:19px}
   .home-sec-head .home-sec-meta{grid-column:1/-1;grid-row:2;white-space:normal}
   .home-news .home-sec-head .more-link{grid-column:1/-1;grid-row:3;justify-self:start;margin-top:6px}
 }
+
+/* Search-engine improvements: breadcrumbs, topic links, topic pages (seo_enhance.py) */
+.seo-crumb{margin:0 0 22px;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+.seo-crumb ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 8px}
+.seo-crumb li+li::before{content:"\203A";margin-right:8px;color:var(--muted,#575A56)}
+.seo-crumb a{color:var(--green,#1F5143);text-decoration:none}
+.seo-crumb a:hover{text-decoration:underline}
+.seo-crumb [aria-current]{color:var(--muted,#575A56)}
+.news-meta a.beat-link{text-decoration:none}
+.news-meta a.beat-link:hover .beat{text-decoration:underline}
+.seo-related .news-meta time{margin-left:8px;color:var(--muted,#575A56)}
+.seo-topics{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:28px 0 8px;font-size:14.5px}
+.seo-topics span{font-weight:700;color:var(--muted,#575A56)}
+.seo-topics a{color:var(--green,#1F5143);text-decoration:none;font-weight:600}
+.seo-topics a:hover{text-decoration:underline}
+.seo-topic-page{padding-top:32px;padding-bottom:40px;max-width:860px}
+.seo-topic-page h1{font-family:var(--serif,Georgia,serif);font-size:clamp(32px,4.5vw,46px);line-height:1.08;margin:8px 0 14px}
+.seo-topic-intro{font-size:18px;line-height:1.55;margin:0 0 10px}
+.seo-topic-intro a{color:var(--green,#1F5143)}
+.seo-topic-count{font-size:14px;color:var(--muted,#575A56);margin:0 0 18px}
+.seo-topic-list{list-style:none;margin:0 0 24px;padding:0}
+.seo-topic-list li{border-top:1px solid var(--line,#E6E0D5);padding:16px 0}
+.seo-topic-list li a{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--ink,#181A18)}
+.seo-topic-list li a:hover .more-title{color:var(--green,#1F5143);text-decoration:underline}
+.seo-topic-list .news-meta{margin:0;display:flex;gap:8px;align-items:center}
+.seo-topic-list .more-title{font-family:var(--serif,Georgia,serif);font-size:22px;line-height:1.25}
+.seo-topic-list .seo-deck{font-size:15.5px;line-height:1.5;color:var(--muted,#575A56)}

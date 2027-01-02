@@ -320,7 +320,17 @@ def refresh():
         build()
     except Exception as exc:  # pragma: no cover
         print(f"homepage not rebuilt: {exc}")
+    try:
+        import seo_enhance
+        seo_enhance.run(quiet=True)
+    except Exception as exc:  # pragma: no cover
+        print(f"seo improvements not applied: {exc}")
 
 
 if __name__ == "__main__":
     build()
+    try:
+        import seo_enhance
+        seo_enhance.run(quiet=True)
+    except Exception as exc:  # pragma: no cover
+        print(f"seo improvements not applied: {exc}")

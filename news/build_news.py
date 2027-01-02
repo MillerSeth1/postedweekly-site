@@ -561,7 +561,8 @@ def render_article(a, ed, editions, edition_all=None):
         for s in a["sources"])
     body = []
     for s in a["sections"]:
-        body.append(f'    <h2>{E(s["heading"])}</h2>')
+        if s["heading"].strip():  # some sections have no heading; skip the empty <h2>
+            body.append(f'    <h2>{E(s["heading"])}</h2>')
         for p in s["paragraphs"]:
             if p.startswith("Bottom line:"):
                 body.append(f'    <p class="bottom-line"><strong>Bottom line:</strong>{inline(p[len("Bottom line:"):])}</p>')

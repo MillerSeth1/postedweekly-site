@@ -399,6 +399,13 @@ def refresh_after_build():
         print(f"preview images: {stale} article page(s) updated" if stale else "preview images: up to date")
     except Exception as exc:  # noqa: BLE001
         print(f"preview images not updated: {exc}")
+    # Search-engine improvements (seo_enhance.py): robots hints, breadcrumbs, topic
+    # pages, related coverage, sitemap lastmod and the Google News sitemap.
+    try:
+        import seo_enhance
+        seo_enhance.run()
+    except Exception as exc:  # noqa: BLE001
+        print(f"seo improvements not applied: {exc}")
 
 
 def main():
@@ -410,6 +417,12 @@ def main():
         update_paths(files, quiet=False)
         return
     stale = update_all(force=force, check=check)
+    if not check:
+        try:
+            import seo_enhance
+            seo_enhance.run()
+        except Exception as exc:  # noqa: BLE001
+            print(f"seo improvements not applied: {exc}")
     if check:
         print(f"{stale} article page(s) not up to date")
         sys.exit(1 if stale else 0)

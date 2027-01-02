@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://postedweekly.com/sitemap.xml
+Sitemap: https://postedweekly.com/news-sitemap.xml
