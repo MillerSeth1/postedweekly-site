@@ -104,6 +104,18 @@
           "title": "How Iran chooses a new supreme leader under its constitution",
           "url": "https://www.rudaw.net/english/middleeast/iran/01032026"
         }
+      ],
+      "embeds": [
+        {
+          "url": "https://x.com/FoxNews/status/2139142692416197092",
+          "credit": "Video: Fox News (@FoxNews) on X",
+          "caption": "Fox News correspondent Jennifer Griffin covers a report, attributed to a senior official source, that an attack in northeastern Iran sought to kill Supreme Leader Mojtaba Khamenei."
+        },
+        {
+          "url": "https://x.com/AJEnglish/status/2139217553633247449",
+          "credit": "Video: Al Jazeera English (@AJEnglish) on X",
+          "caption": "Al Jazeera English says this eyewitness video captures people reacting to explosions during the U.S. and Israeli strikes in Mashhad."
+        }
       ]
     },
     {
@@ -161,6 +173,18 @@
           "name": "NBC News",
           "title": "Live updates: U.S. and Israel launch major new attack on Iran",
           "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414"
+        }
+      ],
+      "embeds": [
+        {
+          "url": "https://x.com/FoxNews/status/2139184987316343167",
+          "credit": "Video: Fox News (@FoxNews) on X",
+          "caption": "Fox News reports on President Trump's remarks to the network that the strikes are far from finished."
+        },
+        {
+          "url": "https://x.com/SkyNews/status/2139218067377074389",
+          "credit": "Video: Sky News (@SkyNews) on X",
+          "caption": "Sky News says the video shows missiles and aircraft being launched during the joint U.S.-Israeli operation."
         }
       ]
     },
@@ -576,6 +600,18 @@
           "name": "The Defense Post",
           "title": "US, Israel Resume Major Strikes on Iran in Joint Operation 'True Alliance'",
           "url": "https://thedefensepost.com/?p=151592"
+        }
+      ],
+      "embeds": [
+        {
+          "url": "https://x.com/CENTCOM/status/2139185991051067856",
+          "credit": "Video: U.S. Central Command (@CENTCOM) on X",
+          "caption": "U.S. Central Command says the video shows Navy destroyers firing Tomahawk missiles as the operation resumed."
+        },
+        {
+          "url": "https://x.com/IDF/status/2139203232157036747",
+          "credit": "Video: Israel Defense Forces (@IDF) on X",
+          "caption": "The Israel Defense Forces describe this as their first footage from the strikes inside Iran."
         }
       ]
     },

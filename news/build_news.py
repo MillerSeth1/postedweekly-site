@@ -8,6 +8,7 @@ Edition data format (news/data/<date>.json):
   articles  full original Posted Weekly articles:
             slug, beat, headline, deck, summary, date, sections [{heading, paragraphs[]}],
             sources [{name, title, url}]
+            optional embeds [{url, credit, caption}] for X posts
   briefs    compact Daily U.S. Brief items: beat, title, summary, date, source, url
             Optional full article for a brief item (required for every brief from
             the Dec 24, 2026 edition on): slug, headline (defaults to title), deck,
@@ -509,8 +510,10 @@ TIMES_PATH = os.path.join(HERE, "article_times.json")
 
 def _content_sha1(a):
     import hashlib
-    key = json.dumps({k: a.get(k) for k in ("headline", "deck", "summary", "sections", "sources", "title")},
-                     sort_keys=True, ensure_ascii=False)
+    content = {k: a.get(k) for k in ("headline", "deck", "summary", "sections", "sources", "title")}
+    if a.get("embeds"):
+        content["embeds"] = a["embeds"]
+    key = json.dumps(content, sort_keys=True, ensure_ascii=False)
     return hashlib.sha1(key.encode("utf-8")).hexdigest()
 
 
@@ -553,6 +556,54 @@ def article_times(articles):
     return out
 
 
+X_POST_RE = re.compile(
+    r"https://(?:www\.)?(?:x\.com|twitter\.com)/[A-Za-z0-9_]{1,15}/status/[0-9]+/?(?:\?[^\s#]*)?"
+)
+X_EMBED_ASSETS = """<style>
+.news-article-body .x-embed{box-sizing:border-box;width:100%;max-width:560px;min-width:0;margin:28px auto;overflow-wrap:anywhere}
+.news-article-body .x-embed blockquote.twitter-tweet{box-sizing:border-box;max-width:100%;margin:0;padding:16px;border:1px solid #ccd3ce;border-radius:12px;background:#f7f8f6;font-family:var(--sans,sans-serif);font-size:16px;line-height:1.5}
+.news-article-body .x-embed .twitter-tweet-rendered,.news-article-body .x-embed iframe{max-width:100%!important}
+.news-article-body .x-embed figcaption{margin:8px 0 0;color:#4b514c;font-family:var(--sans,sans-serif);font-size:14px;line-height:1.5;text-align:center;overflow-wrap:anywhere}
+.news-article-body .x-embed .x-embed-credit{display:block;font-weight:600}
+</style>
+"""
+X_WIDGETS_SCRIPT = '<script async src="https://platform.twitter.com/widgets.js"></script>'
+
+
+def render_embeds(a):
+    embeds = a.get("embeds") or []
+    if not isinstance(embeds, list):
+        raise ValueError(f'{a["slug"]}: embeds must be a list')
+    out = []
+    for i, e in enumerate(embeds):
+        if not isinstance(e, dict):
+            raise ValueError(f'{a["slug"]}: embeds[{i}] must be an object')
+        url, credit, caption = e.get("url"), e.get("credit"), e.get("caption", "")
+        if not isinstance(url, str) or not X_POST_RE.fullmatch(url):
+            raise ValueError(f'{a["slug"]}: embeds[{i}].url must be an https X post URL')
+        if not isinstance(credit, str) or not credit.strip() or not isinstance(caption, str):
+            raise ValueError(f'{a["slug"]}: embeds[{i}] needs a credit and a text caption')
+        caption_html = f'{E(caption.strip())} ' if caption.strip() else ""
+        out.extend([
+            '    <figure class="x-embed">',
+            f'      <blockquote class="twitter-tweet" data-media-max-width="560"><a href="{E(url)}">{E(credit.strip())}</a></blockquote>',
+            f'      <figcaption>{caption_html}<span class="x-embed-credit">{E(credit.strip())}</span></figcaption>',
+            '    </figure>',
+        ])
+    return out
+
+
+def embed_position(sections):
+    """Insert after "What it means for you", otherwise after the first subtitled section."""
+    for i, s in enumerate(sections):
+        if s["heading"].strip().lower().rstrip(":") == "what it means for you":
+            return i
+    for i, s in enumerate(sections):
+        if s["heading"].strip():
+            return i
+    return len(sections) - 1
+
+
 def render_article(a, ed, editions, edition_all=None):
     d = ed["date"]
     canon = f"{BASE}/news/{a['slug']}.html"
@@ -561,7 +612,9 @@ def render_article(a, ed, editions, edition_all=None):
         f'      <li><a href="{E(s["url"])}" target="_blank" rel="noopener">{E(s["title"])}</a> <span class="src-name">{E(s["name"])}</span></li>'
         for s in a["sources"])
     body = []
-    for s in a["sections"]:
+    embeds = render_embeds(a)
+    embed_at = embed_position(a["sections"])
+    for section_index, s in enumerate(a["sections"]):
         if s["heading"].strip():  # some sections have no heading; skip the empty <h2>
             body.append(f'    <h2>{E(s["heading"])}</h2>')
         for p in s["paragraphs"]:
@@ -569,6 +622,10 @@ def render_article(a, ed, editions, edition_all=None):
                 body.append(f'    <p class="bottom-line"><strong>Bottom line:</strong>{inline(p[len("Bottom line:"):])}</p>')
             else:
                 body.append(f"    <p>{inline(p)}</p>")
+        if embeds and section_index == embed_at:
+            body.extend(embeds)
+    if embeds and not a["sections"]:
+        body.extend(embeds)
     pool = edition_all if edition_all is not None else ed["articles"]
     others = [o for o in pool if o["slug"] != a["slug"]]
     if edition_all is not None:
@@ -595,6 +652,9 @@ def render_article(a, ed, editions, edition_all=None):
         "</head>",
         f'<meta property="article:published_time" content="{pub_ts}">\n'
         f'<meta property="article:modified_time" content="{mod_ts}">\n</head>', 1)
+    if embeds:
+        page_head = page_head.replace("</head>", X_EMBED_ASSETS + "</head>", 1)
+    x_script = X_WIDGETS_SCRIPT + "\n" if embeds else ""
     page = f"""{page_head}
 <body class="news-page news-article-page">
 <a class="skip" href="#main">Skip to content</a>
@@ -633,7 +693,7 @@ def render_article(a, ed, editions, edition_all=None):
 {FOOTER}
 {SIGNUP_SCRIPT}
 {share_script()}
-</body>
+{x_script}</body>
 </html>
 """
     return add_follow(page, f"news/{a['slug']}.html")

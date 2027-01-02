@@ -163,6 +163,9 @@ def article_fields(a):
         parts.append(("subhead", s.get("heading", "")))
         for p in s.get("paragraphs", []):
             parts.append(("body", p))
+    for e in a.get("embeds") or []:
+        if isinstance(e, dict) and isinstance(e.get("caption"), str):
+            parts.append(("embed caption", e["caption"]))
     return parts
 
 
