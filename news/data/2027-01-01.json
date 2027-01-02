@@ -2,6 +2,61 @@
   "date": "2027-01-01",
   "articles": [
     {
+      "slug": "2027-01-01-iran-fentanyl-weapon-claim-trump-reuters-himes",
+      "beat": "defense-aviation",
+      "headline": "President Trump says Iran sought to spray fentanyl over U.S. cities as lawmakers question the intelligence",
+      "deck": "Two people familiar with U.S. intelligence told Reuters that Iran began trying to turn the opioid into an airborne weapon after the war started in February. The top House intelligence Democrat says he saw no imminent threat.",
+      "summary": "President Trump cited an Iranian effort to aerosolize fentanyl as one reason for the renewed strikes. Reuters reported the effort began after February's U.S.-Israeli attacks and has not succeeded, while Representative Jim Himes said he saw no evidence of an imminent threat.",
+      "date": "2027-01-01",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "President Trump has added a new allegation to his case for the renewed attacks on Iran: that Tehran planned to \"disperse aerosolized fentanyl over large population centers.\" He made the claim in a statement on social media Friday and did not offer evidence, Reuters reported.",
+            "According to two people who know of U.S. intelligence reports, Reuters said, Iran started looking for a way to release the synthetic opioid from the air only after the United States and Israel began the war on Feb. 28, 2026. One of them said Iran has not yet managed to do it. According to those people, the intended targets were U.S. troops in the Middle East and possibly in Europe. Reuters said neither the CIA nor the White House responded right away to questions."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "No U.S. agency has warned the public about a specific fentanyl or chemical attack at home, and the sources quoted by Reuters described a program that had not succeeded. The claim matters mainly because it is part of the administration's legal and political case for the strikes, which Congress is now weighing."
+          ]
+        },
+        {
+          "heading": "Administration widens its list of threats",
+          "paragraphs": [
+            "On Saturday morning, Defense Secretary Pete Hegseth joined President Trump in warning of possible chemical attacks in American cities, The Jerusalem Post reported. President Trump has also pointed to alleged plots to kill him, members of his Cabinet, members of Congress and their relatives, and to what he called a \"renewed drive\" by Iran to build a nuclear weapon, according to Reuters.",
+            "Iran says its nuclear work is peaceful. U.S. intelligence and the International Atomic Energy Agency have previously concluded that Iran ended an organized nuclear weapons program in 2003."
+          ]
+        },
+        {
+          "heading": "Lawmakers and experts push back",
+          "paragraphs": [
+            "Representative Jim Himes, a Connecticut Democrat who is set to lead the House Intelligence Committee, wrote on social media that he had examined the intelligence and found nothing showing an imminent Iranian threat that would justify Friday's operation, Reuters reported.",
+            "Former U.N. nuclear inspector David Albright told Reuters the nuclear allegation is hard to check. \"The situation inside Iran on nuclear weapons is foggy,\" he said, adding that damage from past strikes makes a reliable Iranian bomb unlikely."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Watch for whether the administration releases more of the intelligence behind the fentanyl claim, for briefings to Congress next week, and for President Trump's news conference Saturday at 9 a.m. Eastern (7 a.m. in Arizona)."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters (via The Lufkin Daily News)",
+          "title": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say",
+          "url": "https://lufkindailynews.com/news_reuters/top_news/irans-effort-to-weaponize-fentanyl-started-after-february-us-israeli-attacks-sources-say/article_f156ff57-b5a1-5241-9a75-88239235301e.html"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "title": "Trump, Hegseth claim Iran planned chemical attacks on US, sources point to weaponized fentanyl",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-920087"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-01-iran-dubai-interception-debris-death-israel-missile-waves",
       "beat": "defense-aviation",
       "headline": "Falling air-defense debris kills a man in Dubai as Iran fires new missile waves at Israel",
