@@ -2,6 +2,77 @@
   "date": "2027-01-02",
   "articles": [
     {
+      "slug": "2027-01-02-us-embassy-riyadh-hit-hormuz-shipping-support-suspended",
+      "beat": "defense-aviation",
+      "headline": "U.S. Embassy in Riyadh hit as Iran retaliates, and the U.S. military suspends Strait of Hormuz shipping support",
+      "deck": "Two U.S. officials told The Associated Press the embassy in Saudi Arabia's capital was struck at least twice Saturday, and a fire was reported at the compound. Separately, shipowners say the U.S. military has stopped its security support for vessels crossing the Strait of Hormuz.",
+      "summary": "The U.S. Embassy in Riyadh was struck at least twice on Saturday as Iran fired missiles and drones across the Gulf in response to new U.S. and Israeli strikes, according to U.S. officials quoted by The Associated Press. Qatari authorities said a drone hit the U.S. Embassy in Doha, and Bloomberg reported that the U.S. military has halted security support for ships in the Strait of Hormuz.",
+      "date": "2027-01-02",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Iran's answer to the renewed U.S. and Israeli strikes has reached American diplomatic posts. Two U.S. officials told The Associated Press that two strikes, possibly more, landed on the American embassy compound in the Saudi capital on Saturday, and witnesses reported smoke rising from the city's Diplomatic Quarter. The New York Times also reported the strike, citing two officials briefed on it.",
+            "No casualties have been confirmed, and the extent of the damage is not yet known. Accounts of the weapon differ: Western diplomats speaking to Agence France-Presse counted three drone hits, whereas Anadolu Agency quoted witnesses who described a pair of missile impacts. Some reports said it was not immediately clear whether Iran or the Iran-aligned Houthi movement in Yemen carried out the attack. The U.S. government has not publicly described the damage."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Americans in the Gulf should follow embassy alerts closely and limit travel. The U.S. Embassy in Riyadh urged heightened vigilance, warning that Iran is trying to go after American diplomats, officials and government buildings across the region. Shipping disruption in the Gulf could also push fuel prices higher in the coming days. U.S. citizens abroad who need help can call 1-888-407-4747 from the U.S. or Canada, or +1-202-501-4444 from overseas."
+          ]
+        },
+        {
+          "heading": "Doha embassy and Gulf states targeted",
+          "paragraphs": [
+            "Qatari authorities said a drone struck the U.S. Embassy in Doha, causing material damage but no injuries, Hindustan Times reported. Iran said its missiles were aimed at eight countries, among them Israel, Saudi Arabia, Kuwait, Bahrain, Qatar and the United Arab Emirates, according to Stars and Stripes. In Kuwait, falling shrapnel killed three Egyptian nationals and injured three other people, and a Stars and Stripes reporter in Bahrain, home of the U.S. Navy's Fifth Fleet, heard explosions and interceptions over Manama."
+          ]
+        },
+        {
+          "heading": "Hormuz shipping support halted",
+          "paragraphs": [
+            "American forces have stopped providing protection for commercial vessels heading through the Strait of Hormuz, Bloomberg News reported, citing people in the shipping industry. Shipowners were told the United States advises against transiting the strait and cannot guarantee the safety of vessels or crews, with no date for resuming support. Several shipowners canceled sailings, and QatarEnergy halted port operations, according to the report. The Pentagon has not commented publicly.",
+            "U.S. Central Command said Saturday that U.S. forces are striking threats posed by Iran's Islamic Revolutionary Guard Corps as Operation Epic Fury resumes."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "President Trump holds a news conference on Iran at 9 a.m. Eastern time, 7 a.m. in Arizona. Watch for a State Department statement on the Riyadh and Doha embassies, any change to staffing or travel advisories, and whether tanker traffic through Hormuz resumes."
+          ]
+        }
+      ],
+      "embeds": [
+        {
+          "url": "https://x.com/CENTCOM/status/2139322837689126939",
+          "credit": "Video: U.S. Central Command (@CENTCOM) on X",
+          "caption": "U.S. Central Command posted this video Saturday of U.S. forces striking Revolutionary Guard targets as Operation Epic Fury resumed."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Stars and Stripes",
+          "title": "Countries hosting US troops report incoming fire as Iran retaliates",
+          "url": "https://www.stripes.com/theaters/middle_east/2027-01-02/iran-retaliation-strikes-us-forces-23925253.html"
+        },
+        {
+          "name": "Business Today",
+          "title": "US Embassy in Riyadh on fire after Iranian strikes; no casualties confirmed",
+          "url": "https://www.businesstoday.in/world/middle-east/story/us-embassy-in-riyadh-on-fire-after-iranian-strikes-no-casualties-confirmed-576822-2027-01-02"
+        },
+        {
+          "name": "Hindustan Times",
+          "title": "US embassy in Riyadh, Qatar hit as Iran ups retaliation",
+          "url": "https://www.hindustantimes.com/world-news/us-news/us-embassy-in-riyadh-hit-as-iran-ups-retaliation-following-fresh-strikes-by-trump-israel-101798878828484.html"
+        },
+        {
+          "name": "LB.ua",
+          "title": "Bloomberg: US suspends security support for ships in Strait of Hormuz",
+          "url": "https://en.lb.ua/news/2027/01/02/57264_bloomberg_us_suspends_security.html"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-02-israel-strikes-natanz-iran-confirms-fordow-hit",
       "beat": "defense-aviation",
       "headline": "Israel strikes Iran's largest uranium enrichment site at Natanz as Iran confirms Fordow was hit",
