@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://postedweekly.com/news/2027-01-01-iran-us-diplomats-shelter-seven-countries-level-4.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Posted Weekly</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T20:00:00-07:00</news:publication_date>
+      <news:title>U.S. diplomats across the Middle East told to shelter in place as Iran strikes continue</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://postedweekly.com/news/2027-01-01-iran-missiles-gulf-states-jalili-killed.html</loc>
     <news:news>
       <news:publication>
