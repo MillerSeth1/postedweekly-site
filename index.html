@@ -30,6 +30,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/follow.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -207,8 +208,34 @@
     </a>
   </div>
 </div></section>
+  <!-- pw-follow:home --><div class="wrap pw-follow-home-wrap"><section class="pw-follow pw-follow-home" aria-labelledby="pw-follow-home-title">
+    <div class="pw-follow-intro">
+      <h2 id="pw-follow-home-title">Follow Posted Weekly</h2>
+      <p>Get clear, neutral U.S. news every morning, plus breaking news updates.</p>
+      <div class="pw-follow-social"><a class="pw-follow-btn" href="https://www.facebook.com/profile.php?id=61597882386554" target="_blank" rel="noopener">Follow on Facebook</a><a class="pw-follow-btn" href="https://x.com/PostedWeekly" target="_blank" rel="noopener">Follow on X</a></div>
+    </div>
+    <div class="pw-follow-email">
+      <p class="pw-follow-email-title">Get the free morning brief by email</p>
+      <form class="brief-signup-form signup-bar-form" action="https://formsubmit.co/ajax/74b4c137e1f6a2fa906029097512ca05" method="post" novalidate>
+      <div class="signup-bar-row">
+        <label class="signup-bar-label" for="pw-home-signup-email">Email address</label>
+        <input class="brief-signup-input signup-bar-input" type="email" id="pw-home-signup-email" name="email" placeholder="you@example.com" autocomplete="email" inputmode="email" required aria-describedby="pw-home-signup-status">
+        <button class="brief-signup-btn signup-bar-btn" type="submit">Subscribe</button>
+      </div>
+      <fieldset class="signup-bar-lists">
+        <legend>Send me:</legend>
+        <label class="brief-signup-check"><input type="checkbox" name="list_news" value="news" checked> <span>News</span></label>
+        <label class="brief-signup-check"><input type="checkbox" name="list_bible" value="bible"> <span>Bible</span></label>
+      </fieldset>
+      <input type="hidden" name="lists" value="news">
+      <div class="brief-signup-hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+      <p class="brief-signup-status" id="pw-home-signup-status" role="status" aria-live="polite"></p>
+      <noscript><p class="brief-signup-status">Please turn on JavaScript to subscribe, or email <a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a>.</p></noscript>
+    </form>
+    </div>
+  </section></div><!-- /pw-follow:home -->
 </main>
-<footer><div class="wrap">
+<footer><!-- pw-follow:footer --><div class="wrap pw-follow-footer-wrap"><div class="pw-follow-footer"><p class="pw-follow-footer-title">Follow Posted Weekly</p><div class="pw-follow-social"><a class="pw-follow-btn" href="https://www.facebook.com/profile.php?id=61597882386554" target="_blank" rel="noopener">Follow on Facebook</a><a class="pw-follow-btn" href="https://x.com/PostedWeekly" target="_blank" rel="noopener">Follow on X</a><a class="pw-follow-btn pw-follow-mail" href="#home-bar-signup-email">Free morning brief by email</a></div></div></div><!-- /pw-follow:footer --><div class="wrap">
   <span class="brand">Posted Weekly</span>
   <nav class="footer-nav" aria-label="Footer"><a href="/news/">News</a><a href="/bible/">Bible</a><a href="/articles/">Articles</a><a href="/about/">About</a></nav>
   <span>&copy; 2026 Posted Weekly &middot; <a href="mailto:hello@postedweekly.com">hello@postedweekly.com</a></span>

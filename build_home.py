@@ -309,6 +309,11 @@ def build():
 </body>
 </html>
 '''
+    import sys
+    if SITE not in sys.path:
+        sys.path.insert(0, SITE)
+    from follow_cta import add_follow
+    page = add_follow(page, "index.html")
     with open(os.path.join(SITE, "index.html"), "w", encoding="utf-8") as f:
         f.write(page)
     print(f"built index.html (homepage); news edition {d}; bible {cur['slug'] if cur else None}; articles {len(arts)}")

@@ -31,6 +31,7 @@ import html, json, os, re, sys, datetime
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from share import share_row, share_script  # noqa: E402
+from follow_cta import add_follow  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(HERE)
@@ -594,7 +595,7 @@ def render_article(a, ed, editions, edition_all=None):
         "</head>",
         f'<meta property="article:published_time" content="{pub_ts}">\n'
         f'<meta property="article:modified_time" content="{mod_ts}">\n</head>', 1)
-    return f"""{page_head}
+    page = f"""{page_head}
 <body class="news-page news-article-page">
 <a class="skip" href="#main">Skip to content</a>
 {NAV}
@@ -635,6 +636,7 @@ def render_article(a, ed, editions, edition_all=None):
 </body>
 </html>
 """
+    return add_follow(page, f"news/{a['slug']}.html")
 
 
 # ---------------- Legacy layout (underreported / major) ----------------
@@ -918,6 +920,15 @@ def main():
         json.dump(index, f, indent=2)
         f.write("\n")
     build_feed()
+    # Add follow calls to action to newly generated edition pages, including older editions.
+    for fn in [f"{d}.html"] + (["index.html"] if index["latest"] == d else []):
+        fp = os.path.join(HERE, fn)
+        with open(fp, encoding="utf-8") as f:
+            ep = f.read()
+        en = add_follow(ep, "news/" + fn)
+        if en != ep:
+            with open(fp, "w", encoding="utf-8") as f:
+                f.write(en)
     extra = f" and {len(edition_articles(ed))} articles" if v2 else ""
     print(f"built news/{d}.html" + extra + f"; latest={index['latest']}")
     if index["latest"] == d:

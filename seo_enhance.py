@@ -39,6 +39,9 @@ import re
 import sys
 
 SITE = os.path.dirname(os.path.abspath(__file__))
+if SITE not in sys.path:
+    sys.path.insert(0, SITE)
+from follow_cta import add_follow  # noqa: E402
 BASE = "https://postedweekly.com"
 AZ = datetime.timezone(datetime.timedelta(hours=-7), "MST")
 E = html.escape
@@ -489,7 +492,7 @@ def build_topic_pages(pool, check=False):
         }
         crumb = breadcrumb_ld([("Home", "/"), ("News", "/news/"), (name, path)])
         out = os.path.join(SITE, "news", "topic", key, "index.html")
-        if write_if_changed(out, page_shell(title, desc, canon, [ld, crumb], body), check):
+        if write_if_changed(out, add_follow(page_shell(title, desc, canon, [ld, crumb], body), os.path.relpath(out, SITE)), check):
             changed.append(os.path.relpath(out, SITE))
     # All topics
     canon = BASE + "/news/topics/"
@@ -510,9 +513,9 @@ def build_topic_pages(pool, check=False):
           "publisher": {"@type": "Organization", "name": "Posted Weekly", "url": BASE + "/"}}
     crumb = breadcrumb_ld([("Home", "/"), ("News", "/news/"), ("Topics", "/news/topics/")])
     out = os.path.join(SITE, "news", "topics", "index.html")
-    if write_if_changed(out, page_shell("News Topics | Posted Weekly",
+    if write_if_changed(out, add_follow(page_shell("News Topics | Posted Weekly",
                                         "Browse Posted Weekly news by topic: National, Economy, Defense & Aviation, Science & Tech, and Arizona & Southwest.",
-                                        canon, [ld, crumb], body), check):
+                                        canon, [ld, crumb], body), os.path.relpath(out, SITE)), check):
         changed.append(os.path.relpath(out, SITE))
     return changed
 
@@ -633,6 +636,16 @@ def run(check=False, quiet=False):
             if enhance_generic(p, check):
                 changed.append(rel)
     changed += build_topic_pages(pool, check)
+    for path in sorted(glob.glob(os.path.join(SITE, "**", "*.html"), recursive=True)):
+        rel = os.path.relpath(path, SITE).replace(os.sep, "/")
+        if rel.startswith("."):
+            continue
+        page = read(path)
+        new = add_follow(page, rel)
+        if new != page:
+            write_if_changed(path, new, check)
+            if rel not in changed:
+                changed.append(rel)
     if update_sitemap(pool, check):
         changed.append("sitemap.xml")
     ns, n = build_news_sitemap(pool, check)
