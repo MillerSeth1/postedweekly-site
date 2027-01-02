@@ -2,6 +2,65 @@
   "date": "2027-01-01",
   "articles": [
     {
+      "slug": "2027-01-01-iraq-airspace-closed-pmf-strikes-us-embassy-alert",
+      "beat": "defense-aviation",
+      "headline": "Iraq closes its airspace as overnight strikes kill 10 Iraqi militia fighters and U.S. Embassy urges Americans to shelter",
+      "deck": "The Iran war has spread into Iraq, where unclaimed strikes hit sites used by the Popular Mobilization Forces, including one inside Baghdad's Green Zone. Iraq's prime minister called the attacks a violation of Iraqi sovereignty.",
+      "summary": "Iraq's civil aviation authority shut the country's airspace Saturday, and the U.S. Embassy in Baghdad told Americans to consider sheltering in place. The Popular Mobilization Forces said overnight strikes killed 10 of its fighters; no one has claimed responsibility.",
+      "date": "2027-01-01",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Iraq is being pulled further into the fighting between Iran and the United States and Israel. Iraq's Civil Aviation Authority closed the country's airspace on Saturday, the U.S. Embassy in Baghdad said in a security alert, and the embassy told Americans in Iraq to consider staying where they are and limiting time outdoors.",
+            "Overnight, strikes hit positions of the Popular Mobilization Forces, an Iraqi state-sanctioned umbrella of mostly Shiite armed groups that includes factions backed by Iran. The group said 10 of its fighters died and 10 more were wounded, according to Rudaw. Nobody has taken responsibility for the strikes."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Americans in Iraq should check flight status with their airline, since commercial flights cannot operate while the airspace is closed. The embassy advises staying away from windows and glass doors and any fallen debris if an aerial attack happens. The embassy and the consulate in Erbil are closed Jan. 2 and 3 for the holiday, with routine services for U.S. citizens resuming in Baghdad on Jan. 4. Americans who need help can call the State Department at 1-888-407-4747 from the U.S. or Canada, or +1-202-501-4444 from abroad."
+          ]
+        },
+        {
+          "heading": "Where the strikes landed",
+          "paragraphs": [
+            "The group's early casualty count lists four fighters killed at its headquarters in Baghdad's heavily guarded Green Zone, three at a Shiite hall of worship in the city of Karbala, and three more in Anbar province to the west, Rudaw reported. The report said other sites belonging to the group were struck as well, including locations in Nasiriyah, Suwayra, Tuz Khurmatu and Jurf al-Sakhr."
+          ]
+        },
+        {
+          "heading": "Iraq's prime minister condemns the attacks",
+          "paragraphs": [
+            "Iraqi Prime Minister Ali al-Zaidi, who is also commander in chief of Iraq's armed forces, ordered an investigation and visited the headquarters and the wounded. \"Iraq will not be an arena for settling scores or a launching pad for aggression against any country,\" his office said, according to Rudaw.",
+            "Iran-backed Iraqi factions have attacked the Kurdistan Region and Gulf states at times since the war began on Feb. 28, 2026, and their bases have been hit repeatedly."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Watch for whether any government claims the Iraq strikes, whether Iran-aligned factions answer with attacks on U.S. forces or diplomatic sites in Iraq, and when Iraqi airspace reopens."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "U.S. Embassy & Consulate in Iraq",
+          "title": "Security Alert: U.S. Mission Iraq – January 2, 2027",
+          "url": "https://iq.usembassy.gov/security-alert-u-s-mission-iraq-january-2-2027/"
+        },
+        {
+          "name": "Rudaw",
+          "title": "Iraq's PMF says 10 fighters killed, 10 wounded in overnight strikes",
+          "url": "https://www.rudaw.net/english/categories/iraq/1080877/iraq-s-pmf-says-10-fighters-killed-10-wounded-in-overnight-strikes"
+        },
+        {
+          "name": "Rudaw",
+          "title": "Iraqi PM condemns deadly strikes, vows Iraq will not become battleground for settling scores",
+          "url": "https://www.rudaw.net/english/categories/iraq/1080875/iraqi-pm-condemns-deadly-strikes-vows-iraq-will-not-become-battleground-for-settling"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-01-iran-irgc-bans-tankers-gulf-oil-terminals",
       "beat": "defense-aviation",
       "headline": "Iran's Revolutionary Guard threatens to strike Gulf oil terminals that load tankers after Saturday afternoon",

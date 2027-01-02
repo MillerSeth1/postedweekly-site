@@ -190,10 +190,11 @@
       "date": "2027-01-01",
       "file": "news/2027-01-01.html",
       "data": "news/data/2027-01-01.json",
-      "article_count": 18,
+      "article_count": 19,
       "brief_count": 4,
-      "headline_count": 22,
+      "headline_count": 23,
       "articles": [
+        "news/2027-01-01-iraq-airspace-closed-pmf-strikes-us-embassy-alert.html",
         "news/2027-01-01-iran-irgc-bans-tankers-gulf-oil-terminals.html",
         "news/2027-01-01-iran-fentanyl-weapon-claim-trump-reuters-himes.html",
         "news/2027-01-01-iran-dubai-interception-debris-death-israel-missile-waves.html",
