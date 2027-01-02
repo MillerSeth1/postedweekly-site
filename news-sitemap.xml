@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://postedweekly.com/news/2027-01-02-riyadh-missile-debris-kills-12-saudi-civil-defense.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Posted Weekly</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T05:20:24-07:00</news:publication_date>
+      <news:title>Debris from intercepted Iranian missiles kills 12 people in Riyadh, Saudi Civil Defense says</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://postedweekly.com/news/2027-01-02-iran-health-ministry-97-killed-iraq-28-killed.html</loc>
     <news:news>
       <news:publication>

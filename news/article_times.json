@@ -551,8 +551,8 @@
   },
   "2027-01-02-idf-confirms-strike-khamenei-mashhad": {
     "published": "2027-01-02T02:32:45-07:00",
-    "modified": "2027-01-02T02:38:28-07:00",
-    "content_sha1": "5cbc8dd26fddbb0c11452283c30a093287878d9d"
+    "modified": "2027-01-02T05:20:24-07:00",
+    "content_sha1": "123c4958890d3e95225559fb89a9fd57fa1615be"
   },
   "2027-01-02-israel-strikes-natanz-iran-confirms-fordow-hit": {
     "published": "2027-01-02T04:17:48-07:00",
@@ -573,5 +573,10 @@
     "published": "2027-01-02T05:09:11-07:00",
     "modified": "2027-01-02T05:09:11-07:00",
     "content_sha1": "a1a3ec28aa8bcd8eea61b6a8172063d167334292"
+  },
+  "2027-01-02-riyadh-missile-debris-kills-12-saudi-civil-defense": {
+    "published": "2027-01-02T05:20:24-07:00",
+    "modified": "2027-01-02T05:20:24-07:00",
+    "content_sha1": "76193d66d23db142d3dfb18d4982b8ecef937da1"
   }
 }

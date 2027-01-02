@@ -2,6 +2,71 @@
   "date": "2027-01-02",
   "articles": [
     {
+      "slug": "2027-01-02-riyadh-missile-debris-kills-12-saudi-civil-defense",
+      "beat": "defense-aviation",
+      "headline": "Debris from intercepted Iranian missiles kills 12 people in Riyadh, Saudi Civil Defense says",
+      "deck": "Saudi authorities say shrapnel from two ballistic missiles fired from Iran and shot down over the Riyadh region fell on workshops south of the capital, killing 12 and injuring 13. Saudi Arabia's Defense Ministry also blamed Iran for the drone attack on the U.S. Embassy.",
+      "summary": "Saudi Arabia's Civil Defense said Saturday that falling debris from two intercepted Iranian ballistic missiles killed 12 people and injured 13 south of Riyadh. The Saudi Defense Ministry said two drones launched from Iran struck the U.S. Embassy, causing a limited fire and minor damage with no injuries.",
+      "date": "2027-01-02",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Iran's retaliation has now caused its deadliest toll yet inside Saudi Arabia. The official spokesman for Saudi Arabia's Civil Defense said Saturday that debris from two ballistic missiles fired from Iran toward the Riyadh region came down after the missiles were intercepted, killing 12 people and injuring 13, according to the Saudi Press Agency.",
+            "The spokesman said crews responded at 10:54 a.m. local time, 12:54 a.m. in Arizona, to workshops that make furniture and household fittings in the southern part of the city. The statement did not give the nationalities of the victims. Iran has not commented on the deaths."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Even missiles that are shot down can kill people on the ground, so Americans in Saudi Arabia and across the Gulf should take shelter when alerts sound and stay there until authorities say it is safe. The State Department lists Saudi Arabia at Level 4, Do Not Travel. U.S. citizens abroad who need help can call 1-888-407-4747 from the U.S. or Canada, or +1-202-501-4444 from overseas."
+          ]
+        },
+        {
+          "heading": "Saudi Arabia blames Iran for embassy attack",
+          "paragraphs": [
+            "Saudi Arabia's Defense Ministry said two drones launched from Iran hit the U.S. Embassy in Riyadh on Saturday morning, and that evidence showed Iran was responsible. The ministry said the attack started a limited fire and caused minor damage, with no one hurt, according to the Saudi Press Agency and Arab News.",
+            "The Saudi Foreign Ministry condemned the attack on the U.S. diplomatic mission as a flagrant violation of international law, state broadcaster Al Ekhbariya reported. Earlier accounts from U.S. officials described the embassy as being hit at least twice."
+          ]
+        },
+        {
+          "heading": "Missiles head toward Cyprus",
+          "paragraphs": [
+            "Cypriot Defense Minister Vasilis Palmas said Saturday that radar picked up three westbound Iranian ballistic missiles in the region around the island. According to Minister Palmas, one was shot down and the other two came down at sea, and officials stressed that it was not confirmed Cyprus was the target. British military facilities at Akrotiri sounded an air raid alert, and residents of Limassol were told to take cover for about 20 minutes, the Cyprus Mail reported."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "President Trump holds a news conference on Iran at 9 a.m. Eastern time, 7 a.m. in Arizona. Watch for any Saudi response to the deaths, further missile fire at Gulf capitals, and whether the State Department orders departures of embassy staff."
+          ]
+        }
+      ],
+      "embeds": [],
+      "sources": [
+        {
+          "name": "Saudi Press Agency",
+          "title": "Civil Defense: debris from interception of two ballistic missiles launched from Iran toward Riyadh region results in 12 deaths and 13 injuries (Arabic)",
+          "url": "https://www.spa.gov.sa/N2770416"
+        },
+        {
+          "name": "Arab News",
+          "title": "Saudi Arabia says US Embassy in Riyadh attacked by drones launched from Iran",
+          "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-says-us-embassy-in-riyadh-attacked-by-drones-launched-from-iran-3018571"
+        },
+        {
+          "name": "Cyprus Mail",
+          "title": "Palmas: Three ballistic missiles were 'in general area' near Cyprus",
+          "url": "https://cyprus-mail.com/2027/01/02/palmas-three-ballistic-missiles-were-in-general-area-near-cyprus"
+        },
+        {
+          "name": "Politis",
+          "title": "Cyprus CY-Alert: Defence Ministry source reveals what radar detected over Syria",
+          "url": "https://www.en.politis.com.cy/news/1091794/cyprus-cy-alert-defence-ministry-source-reveals-what-radar-detected-over-syria"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-02-iran-health-ministry-97-killed-iraq-28-killed",
       "beat": "defense-aviation",
       "headline": "Iran says at least 97 people were killed in the new U.S. and Israeli strikes, and Iraq reports 28 dead",
@@ -280,7 +345,7 @@
           "heading": "",
           "paragraphs": [
             "Correction (Jan. 2, 2027): An earlier version of this article said Israel's military confirmed it struck Supreme Leader Mojtaba Khamenei. Israel's military confirmed it targeted Supreme Leader Khamenei in a strike; it has not confirmed that he was hit, killed or wounded.",
-            "For the first time, Israel has said on the record that Iran's top leader was a target. Brig. Gen. Effie Defrin, the chief spokesman for the Israel Defense Forces, confirmed Saturday morning, Israel time, that the overnight wave of strikes included a strike aimed at Supreme Leader Mojtaba Khamenei in the northeastern Iranian city of Mashhad.",
+            "For the first time, Israel has said on the record that Iran's top leader was a target. Brig. Gen. Effie Defrin, the chief spokesman for the Israel Defense Forces, confirmed Saturday morning, Israel time, that the overnight wave of strikes included a strike aimed at Supreme Leader Mojtaba Khamenei in Mashhad, a city in Iran's northeast.",
             "Brig. Gen. Defrin did not say whether Supreme Leader Khamenei was killed or wounded. He said the military was tracking the outcome and would give an update later, according to Report.az and Türkiye Today. Until Saturday, the Mashhad target had been described only by unnamed officials and Iranian media."
           ]
         },
