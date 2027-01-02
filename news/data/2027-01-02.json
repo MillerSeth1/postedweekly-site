@@ -2,6 +2,117 @@
   "date": "2027-01-02",
   "articles": [
     {
+      "slug": "2027-01-02-caine-1000-targets-iran-hegseth-negotiations-closed",
+      "beat": "defense-aviation",
+      "headline": "Gen. Caine says U.S. struck over 1,000 Iran targets; Secretary Hegseth rules out talks",
+      "deck": "The Joint Chiefs chairman said the ongoing campaign began with cyber and space operations, while CIA Director John Ratcliffe made a new allegation about Iranian chemical weapons.",
+      "summary": "Joint Chiefs Chairman Gen. Dan Caine said Saturday that U.S. forces had struck more than 1,000 targets in Iran and that operations were continuing. Secretary of War Pete Hegseth said the time for negotiations with Iran had ended.",
+      "date": "2027-01-02",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "More than 1,000 targets in Iran have been struck by U.S. forces, Joint Chiefs Chairman Gen. Dan Caine said Saturday at President Trump's Mar-a-Lago news conference, according to Al Arabiya English on X. Al Arabiya English reported that Gen. Dan Caine counted more than 350 missions and sorties, a term for individual aircraft flights, and said nearly 1,000 munitions were used.",
+            "Earlier in the news conference, President Trump alleged that Iran had plotted assassinations and vowed to continue the strikes, while Secretary of State Marco Rubio linked Iran to attacks by allied militant groups."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Together, the remarks mean U.S. service members in the region and their families should expect the military campaign to continue without a negotiated settlement in prospect. CNN reported that Iranian retaliation has left dozens dead across Iraq, Qatar and Saudi Arabia and has interfered with important infrastructure."
+          ]
+        },
+        {
+          "heading": "Cyber and space operations preceded bombing runs",
+          "paragraphs": [
+            "Cyber and space attacks came before any missiles or bombs were fired, disrupting Iranian communications, port operations and defense manufacturing, Gen. Dan Caine said, according to reporter Caitlin Doornbos on X.",
+            "BBC News reported that Gen. Dan Caine described the opening two waves as a joint operation involving U.S. forces on land, in the air and at sea, with initial attacks aimed at Iran's air defenses and ballistic missiles.",
+            "Al Arabiya English wrote on X that Gen. Dan Caine said the strikes hit entrances to underground facilities and surface-to-surface missile sites. Gen. Dan Caine added that U.S. Central Command was continuing its attacks and American drones remained over Iran, Al Arabiya English reported."
+          ]
+        },
+        {
+          "heading": "Secretary of War Pete Hegseth says negotiations are over",
+          "paragraphs": [
+            "Secretary of War Pete Hegseth said President Trump had offered negotiations to end the war diplomatically, but also said \"that chapter is closed,\" according to CBS News on X. \"Now, we negotiate with bombs,\" Secretary of War Pete Hegseth added, CBS News reported.",
+            "Secretary of War Pete Hegseth said the new strikes have \"no modern comparison,\" describing the force as \"Twice the air power, twice the sea power, twice the ISR, two and a half times the aerial refueling, 70 percent more air defenses,\" ABC News wrote on X. ISR stands for intelligence, surveillance and reconnaissance.",
+            "Secretary of War Pete Hegseth also said the United States \"controls the clock\" and \"holds all the cards,\" according to Al Arabiya English on X.",
+            "Iranian Foreign Minister Abbas Araghchi told CNN that Iran was reacting to U.S. threats and would continue to defend itself."
+          ]
+        },
+        {
+          "heading": "CIA Director John Ratcliffe alleges faster chemical weapons work",
+          "paragraphs": [
+            "CIA Director John Ratcliffe claimed that over the past two months Iran had accelerated development of warheads containing chemical weapons, including carfentanil, a powerful synthetic opioid, reporter Caitlin Doornbos wrote on X. Reporter Caitlin Doornbos did not describe any evidence supporting the allegation. Iran has denied developing biological or chemical weapons, CBS News reported."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Further updates from Gen. Dan Caine will show whether U.S. Central Command is expanding or ending its attacks. Another development to watch is whether the United States turns to Iran's energy sector: BBC News reported that Secretary of War Pete Hegseth threatened to damage it if Iran makes poor choices."
+          ]
+        }
+      ],
+      "embeds": [
+        {
+          "url": "https://x.com/CBSNews/status/2139381255003087058",
+          "credit": "Video: CBS News (@CBSNews) on X",
+          "caption": "Secretary of War Pete Hegseth says negotiations with Iran are over and outlines U.S. and Israeli military objectives."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "US-Israel strikes on Iran live: Trump giving update after US-Israeli strikes",
+          "url": "https://www.bbc.com/news/live/cm9wwgg2vnk9t"
+        },
+        {
+          "name": "Al Arabiya English on X",
+          "title": "Gen. Dan Caine says CENTCOM continues to attack Iran",
+          "url": "https://x.com/AlArabiya_Eng/status/2139380773429858371"
+        },
+        {
+          "name": "Al Arabiya English on X",
+          "title": "Gen. Dan Caine says American drones remain over Iran",
+          "url": "https://x.com/AlArabiya_Eng/status/2139380400384344503"
+        },
+        {
+          "name": "Al Arabiya English on X",
+          "title": "Secretary of War Pete Hegseth says the U.S. controls the clock",
+          "url": "https://x.com/AlArabiya_Eng/status/2139379125806616682"
+        },
+        {
+          "name": "Caitlin Doornbos on X",
+          "title": "Gen. Dan Caine says cyber and space attacks opened the U.S. offensive",
+          "url": "https://x.com/CaitlinDoornbos/status/2139379312222429254"
+        },
+        {
+          "name": "Caitlin Doornbos on X",
+          "title": "CIA Director John Ratcliffe claims Iran accelerated chemical weapons work",
+          "url": "https://x.com/CaitlinDoornbos/status/2139380957429805435"
+        },
+        {
+          "name": "CBS News",
+          "title": "Watch Live: Trump gives update as U.S. and Israel resume strikes on Iran",
+          "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+        },
+        {
+          "name": "CBS News on X",
+          "title": "Secretary of War Pete Hegseth says negotiations with Iran are over",
+          "url": "https://x.com/CBSNews/status/2139381255003087058"
+        },
+        {
+          "name": "ABC News on X",
+          "title": "Secretary of War Pete Hegseth describes the scale of the new strikes",
+          "url": "https://x.com/ABC/status/2139379896078000428"
+        },
+        {
+          "name": "CNN",
+          "title": "Live updates: Trump touts US-Israeli strikes as Iran retaliates across region",
+          "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-02-trump-says-iran-plotted-assassinations-strikes-continue",
       "beat": "defense-aviation",
       "headline": "President Trump says Iran plotted to kill him and other officials as strikes continue",

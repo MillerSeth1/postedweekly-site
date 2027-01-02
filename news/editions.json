@@ -224,10 +224,11 @@
       "date": "2027-01-02",
       "file": "news/2027-01-02.html",
       "data": "news/data/2027-01-02.json",
-      "article_count": 16,
+      "article_count": 17,
       "brief_count": 5,
-      "headline_count": 21,
+      "headline_count": 22,
       "articles": [
+        "news/2027-01-02-caine-1000-targets-iran-hegseth-negotiations-closed.html",
         "news/2027-01-02-trump-says-iran-plotted-assassinations-strikes-continue.html",
         "news/2027-01-02-iran-toll-161-doha-school-hit.html",
         "news/2027-01-02-trump-news-conference-iran-strikes-dwarfed.html",
