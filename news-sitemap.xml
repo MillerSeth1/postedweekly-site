@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://postedweekly.com/news/2027-01-01-iran-supreme-leader-mojtaba-khamenei-mashhad-status.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Posted Weekly</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T21:55:50-07:00</news:publication_date>
+      <news:title>Iran&#x27;s leadership uncertain after U.S. and Israel target Supreme Leader Mojtaba Khamenei</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://postedweekly.com/news/2027-01-01-iran-trump-no-time-limit-fordow-emirates-dubai.html</loc>
     <news:news>
       <news:publication>
@@ -296,17 +307,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T05:33:07-07:00</news:publication_date>
       <news:title>Illinois shoppers and renters gain upfront pricing and new fee limits on Jan. 1</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://postedweekly.com/news/2026-12-30-cuba-cia-drone-assessment-congress-notified.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Posted Weekly</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T21:00:09-07:00</news:publication_date>
-      <news:title>Lawmakers consider limits on Cuba strikes amid differing accounts of drone threat</news:title>
     </news:news>
   </url>
 </urlset>

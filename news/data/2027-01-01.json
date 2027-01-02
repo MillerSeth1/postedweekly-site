@@ -2,6 +2,111 @@
   "date": "2027-01-01",
   "articles": [
     {
+      "slug": "2027-01-01-iran-supreme-leader-mojtaba-khamenei-mashhad-status",
+      "beat": "defense-aviation",
+      "headline": "Iran's leadership uncertain after U.S. and Israel target Supreme Leader Mojtaba Khamenei",
+      "deck": "President Trump told The New York Times the Iranian leader and the head of the Revolutionary Guard may have been killed. The outcome of the reported strike in Mashhad has not been confirmed.",
+      "summary": "President Trump said a renewed U.S. attack targeted Supreme Leader Mojtaba Khamenei and Revolutionary Guard commander Maj. Gen. Ahmad Vahidi, whose conditions remain unconfirmed. President Trump is scheduled to hold a news conference Saturday at 9 a.m. Eastern.",
+      "date": "2027-01-01",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Iranians do not yet know whether Supreme Leader Mojtaba Khamenei, who holds the country's highest office, survived the renewed U.S.-Israeli attacks that began Friday. President Trump said officials could have an answer within a day or two. U.S. and Israeli accounts say the attacks targeted a site in Mashhad, in northeastern Iran, linked to Supreme Leader Mojtaba Khamenei.",
+            "The United States and Israel have announced the renewed attacks, and Iranian news agencies reported explosions in Mashhad. So far, U.S. and Israeli authorities have not officially said whether Supreme Leader Mojtaba Khamenei survived."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Iran's constitution names the supreme leader as commander in chief of the armed forces and gives that office the power to declare war or a ceasefire. A change in leadership could therefore affect Iran's response to the strikes, at a time when both Iran and Israel have closed their airspace and further disrupted regional travel. Anyone planning a trip through the region should check flight status with their airline."
+          ]
+        },
+        {
+          "heading": "U.S. officials give differing assessments of the strike",
+          "paragraphs": [
+            "President Trump told The New York Times that U.S. forces had struck what they believed was a meeting between Supreme Leader Mojtaba Khamenei and Maj. Gen. Ahmad Vahidi, commander of Iran's Islamic Revolutionary Guard Corps. President Trump estimated a \"50-50, maybe 70-30\" chance that both men were killed, according to multiple outlets quoting the interview.",
+            "\"We'll know maybe within 24 or 48 hours,\" President Trump told the newspaper.",
+            "Israeli sources told The Jerusalem Post that the Mashhad strikes were meant to target Supreme Leader Mojtaba Khamenei. Israel later told Washington the Iranian leader was likely inside the compound, the newspaper reported, while Israeli officials were still trying to establish the result.",
+            "A senior U.S. official told Axios, \"If he was in that building, he's dead.\" Earlier, in a call with reporters, a senior U.S. official declined to say what had happened. \"I don't have anything to announce at this time,\" the official said, according to the New York Post."
+          ]
+        },
+        {
+          "heading": "Iranian foreign minister condemns the renewed attacks",
+          "paragraphs": [
+            "CNN reported that there had been no update on Supreme Leader Mojtaba Khamenei's condition since the renewed attacks began.",
+            "Iranian Foreign Minister Abbas Araghchi said on Iranian television that the U.S. and Israeli attacks violated international law. Iranian state media separately reported the death of Saeed Jalili, a senior adviser to Supreme Leader Mojtaba Khamenei."
+          ]
+        },
+        {
+          "heading": "Iran's leader has stayed out of public view for 10 months",
+          "paragraphs": [
+            "Supreme Leader Mojtaba Khamenei took office in March 2026 after earlier U.S.-Israeli strikes killed his father, former Supreme Leader Ali Khamenei. Since then, Supreme Leader Mojtaba Khamenei has not appeared publicly and has communicated with Iranians only in writing, Reuters reported.",
+            "Senior sources told Reuters that Supreme Leader Mojtaba Khamenei was badly wounded in the attack that killed his father. Iranian officials have maintained that the leader remains active in governing."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "President Trump and other senior U.S. officials plan a news conference on Saturday, Jan. 2, at 9 a.m. Eastern (7 a.m. in Arizona) at Mar-a-Lago in Florida. A statement from Iran, or confirmation from the United States or Israel within the 24 to 48 hours President Trump described, would clarify the status of both Iranian officials.",
+            "If Supreme Leader Mojtaba Khamenei's death is confirmed, Iran's constitution transfers those duties to a temporary council. Its members would be Iran's president, the country's chief judicial official and a Guardian Council jurist. The Assembly of Experts, a body of 88 elected clerics, would then choose a new supreme leader as soon as possible."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNN",
+          "title": "US-Israeli attacks on Iran: Live updates",
+          "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "title": "Joint US-Israel strikes on Iran's Mashhad target Supreme Leader Mojtaba Khamenei",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-920072"
+        },
+        {
+          "name": "New York Post",
+          "title": "Trump says there's a '50-50, maybe 70-30' chance Khamenei is dead",
+          "url": "https://nypost.com/2027/01/01/world-news/trump-says-theres-a-50-50-maybe-70-30-chance-khamenei-is-dead/"
+        },
+        {
+          "name": "New York Post",
+          "title": "Senior US official dodges questions about Iran leader Mojtaba Khamenei's fate",
+          "url": "https://nypost.com/2027/01/01/us-news/senior-us-official-dodges-questions-about-iran-leader-mojtaba-khameneis-fate/"
+        },
+        {
+          "name": "Reuters via The Lufkin Daily News",
+          "title": "US-Israel attacks raise question over fate of Iran's new supreme leader",
+          "url": "https://lufkindailynews.com/news_reuters/top_news/us-israel-attacks-raise-question-over-fate-of-iran-s-new-supreme-leader/article_8c264d68-e5ad-542a-84cb-9a783728a13d.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "US-Israel strikes target Iran's supreme leader and other officials: Reports",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports"
+        },
+        {
+          "name": "NEWS.am",
+          "title": "Araghchi: US and Israel will achieve nothing with new strikes on Iran",
+          "url": "https://news.am/en/news/1084853"
+        },
+        {
+          "name": "Hindustan Times",
+          "title": "'70-30 chance' US strikes on Iran killed Supreme Leader Mojtaba Khamenei, Trump says",
+          "url": "https://www.hindustantimes.com/world-news/7030-chance-us-strikes-on-iran-killed-supreme-leader-mojtaba-khamenei-donald-trump-says-101798859156027.html"
+        },
+        {
+          "name": "NBC News",
+          "title": "Live updates: U.S. and Israel launch major new attack on Iran",
+          "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414"
+        },
+        {
+          "name": "Rudaw",
+          "title": "How Iran chooses a new supreme leader under its constitution",
+          "url": "https://www.rudaw.net/english/middleeast/iran/01032026"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-01-iran-trump-no-time-limit-fordow-emirates-dubai",
       "beat": "defense-aviation",
       "headline": "President Trump says Iran strikes have 'no time limit' as Emirates halts Dubai check-ins",
