@@ -2,6 +2,64 @@
   "date": "2027-01-01",
   "articles": [
     {
+      "slug": "2027-01-01-iran-trump-no-time-limit-fordow-emirates-dubai",
+      "beat": "defense-aviation",
+      "headline": "President Trump says Iran strikes have 'no time limit' as Emirates halts Dubai check-ins",
+      "deck": "President Trump told The New York Times he is not seeking a deal with Tehran. Iranian state media say the Fordow nuclear site was hit, and Dubai's largest airline paused departures check-in.",
+      "summary": "President Trump told The New York Times the strikes on Iran will go on as long as needed and that he is not looking for a deal, CNN reported. Emirates suspended check-in for flights leaving Dubai, and Iranian media said the Fordow nuclear site was targeted.",
+      "date": "2027-01-01",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "President Trump set no end date for the new U.S.-Israeli campaign against Iran. Speaking by phone to The New York Times late Friday, he said the strikes will continue \"as long as it takes,\" adding, \"There's no time limit,\" according to CNN.",
+            "He also said he no longer wants talks with Tehran. \"We're not looking for a deal,\" President Trump told the newspaper, and he argued that relying on tighter economic sanctions would drag the war out because, in his words, Iran has \"always been a barter state.\"",
+            "\"I'm more of a kinetic person,\" President Trump said, according to CNN, and he predicted Iran could hold out \"longer than anticipated\" if Washington waited for financial pressure to work."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Travel through the Gulf is getting harder. Emirates, one of the UAE's two flag carriers, said on X that it has temporarily stopped check-in for departures from Dubai \"due to the ongoing situation,\" CNN reported. Travelers with Emirates tickets or connections through Dubai should check with the airline before heading to an airport.",
+            "The comments from President Trump also point to a longer fight than the two to three days U.S. officials had earlier described to NBC News, which could keep pressure on oil and gasoline prices when markets reopen Sunday evening."
+          ]
+        },
+        {
+          "heading": "Fordow reported hit",
+          "paragraphs": [
+            "Iranian state media, citing the Atomic Energy Organization of Iran, said the strikes targeted Fordow, the heavily fortified underground enrichment plant near the city of Qom, CNN reported. The agency said residents face no danger of radioactive contamination, according to the state-affiliated Mehr news agency. The United States first bombed Fordow in June 2025.",
+            "The site is buried deep inside a mountain and has long been at the center of international worries about Iran's nuclear goals; before the 2025 strike, analysts had suggested it could be where Iran would turn enriched uranium into weapons material, CNN reported. Tehran has always said its nuclear work is peaceful. The Fordow report follows President Trump's remark to Fox News that a strike on Pickaxe Mountain, another underground site near Natanz, was \"highly likely.\"",
+            "Iranian Foreign Minister Abbas Araghchi wrote on Telegram that Iran \"will defend itself with all its might\" and that the attack would \"yield no results,\" CNN reported."
+          ]
+        },
+        {
+          "heading": "Congress divides ahead of Sunday's handover",
+          "paragraphs": [
+            "Incoming House Speaker Hakeem Jeffries repeated on X that House Democrats will bring binding legislation to end the war \"Early. Next. Week.\" Representative Ro Khanna of California said on X that he is working with incoming Representative Angela Gonzales-Torres of California, who plans to file articles of impeachment against President Trump on Jan. 3, NBC News reported.",
+            "Many Republican lawmakers have defended the strikes as a matter of national security, CNN reported, and outgoing Senate Majority Leader John Thune has voiced support for President Trump's decision."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "President Trump's news conference at 9 a.m. Eastern on Saturday (7 a.m. in Arizona), any damage assessment at Fordow, whether other Gulf airlines follow Emirates, and the first House vote on the war once the new Congress is sworn in Sunday."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNN",
+          "title": "US-Israeli attacks on Iran: Live updates",
+          "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+        },
+        {
+          "name": "NBC News",
+          "title": "Live updates: U.S. and Israel launch major new attack on Iran",
+          "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-01-iran-us-diplomats-shelter-seven-countries-level-4",
       "beat": "defense-aviation",
       "headline": "U.S. diplomats across the Middle East told to shelter in place as Iran strikes continue",
