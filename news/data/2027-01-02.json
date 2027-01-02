@@ -2,6 +2,71 @@
   "date": "2027-01-02",
   "articles": [
     {
+      "slug": "2027-01-02-irgc-vahidi-state-tv-call-denies-death-reports",
+      "beat": "defense-aviation",
+      "headline": "Iran's Revolutionary Guard commander Maj. Gen. Ahmad Vahidi speaks on state TV, rejecting Israeli reports that he was killed",
+      "deck": "Iranian state television aired what it said was a live phone call with the Revolutionary Guard's top commander on Saturday, hours after Israeli media reported he had likely died in the Mashhad strike. He called reports about himself and Supreme Leader Mojtaba Khamenei enemy lies but gave no details on the Supreme Leader's condition.",
+      "summary": "Iranian state television broadcast what it described as a live telephone interview with Revolutionary Guard commander Maj. Gen. Ahmad Vahidi on Saturday. He brushed aside claims that the strike killed him and Supreme Leader Mojtaba Khamenei, and warned of a firm response to strikes on Iranian refineries. The call has not been independently verified, and he was not shown on camera.",
+      "date": "2027-01-02",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "One of the two men Israel and the United States hoped to kill in Mashhad says he is alive. Iran's state news channel IRINN aired a telephone call on Saturday afternoon, Tehran time, that it presented as a live conversation with Maj. Gen. Ahmad Vahidi, commander in chief of the Islamic Revolutionary Guard Corps, according to Clash Report, which cited Iranian outlets including Tasnim News and Mashregh News.",
+            "Maj. Gen. Vahidi was heard but not seen. The broadcast showed the presenter next to a still photo of him in uniform, and his voice has not been independently verified. Israel's Channel 12 had reported earlier Saturday, citing Israeli sources, that he very likely died alongside Supreme Leader Khamenei in the strike on a Mashhad compound."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "If Iran's military leadership is intact, a fast end to the fighting looks less likely, and Iranian attacks on Gulf states, U.S. bases and embassies may continue. Americans in the region should keep following embassy alerts. U.S. citizens abroad who need help can call 1-888-407-4747 from the U.S. or Canada, or +1-202-501-4444 from overseas."
+          ]
+        },
+        {
+          "heading": "What he said",
+          "paragraphs": [
+            "When the interviewer raised the claims that both men died in the strike, Maj. Gen. Vahidi called them an enemy effort to stir unrest inside Iran. \"This very interview with you shows the extent to which the enemy lies,\" he said, according to a translation published by Clash Report. The excerpts released so far do not describe Supreme Leader Khamenei's condition or location, and the Supreme Leader has not appeared in public since the strike.",
+            "Maj. Gen. Vahidi also said Iran had not meant to begin striking infrastructure, but that attacks on Iranian refineries were a big mistake that would bring a firm response, Press TV and other state media reported."
+          ]
+        },
+        {
+          "heading": "Where things stand",
+          "paragraphs": [
+            "The Israel Defense Forces has said only that it targeted the Supreme Leader in Mashhad and is still assessing the result. President Trump has put the odds that both men were killed at \"50-50, maybe 70-30.\" Iranian Foreign Minister Abbas Araghchi has told regional leaders the Supreme Leader survived, The Guardian reported."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "President Trump holds a news conference on Iran at 9 a.m. Eastern time, 7 a.m. in Arizona. Watch for on-camera video of Maj. Gen. Vahidi or Supreme Leader Khamenei, any U.S. or Israeli assessment of the Mashhad strike, and Iranian strikes on Gulf energy sites."
+          ]
+        }
+      ],
+      "embeds": [],
+      "sources": [
+        {
+          "name": "Clash Report",
+          "title": "Ahmad Vahidi speaks on Iranian TV and rejects reports of his death",
+          "url": "https://clashreport.com/world/articles/ahmad-vahidi-speaks-on-iranian-tv-and-rejects-reports-of-his-death-lyapjevnrva"
+        },
+        {
+          "name": "Press TV on X",
+          "title": "IRGC chief Maj. Gen. Vahidi on strikes on refineries and infrastructure",
+          "url": "https://x.com/PressTV/status/2139335169681056104"
+        },
+        {
+          "name": "Kurdistan24",
+          "title": "Israeli TV reports Mojtaba Khamenei, Ahmad Vahidi killed in Mashhad; Iran silent",
+          "url": "https://www.kurdistan24.net/en/story/964509"
+        },
+        {
+          "name": "Gulf Today",
+          "title": "Channel 12 reports Mojtaba Khamenei and IRGC chief killed in Mashhad strike",
+          "url": "https://www.gulftoday.ae/news/2027/01/02/channel-12-reports-mojtaba-khamenei-and-irgc-chief-killed-in-mashhad-strike"
+        }
+      ]
+    },
+    {
       "slug": "2027-01-02-canada-auto-tariffs-35-percent",
       "beat": "economy",
       "headline": "Canadian cars and auto parts face 35% U.S. tariff as new vehicles top $51,000",
