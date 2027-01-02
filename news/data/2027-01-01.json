@@ -190,14 +190,16 @@
       "slug": "2027-01-01-iran-moab-bomb-jordan-bahrain-travel-warnings",
       "beat": "defense-aviation",
       "headline": "U.S. drops its largest non-nuclear bomb on Iran as travel warnings expand to Jordan, Bahrain",
-      "deck": "A U.S. official told CNN that B-1 bombers dropped a 'Mother of All Bombs' for the first time in the war. Five Middle East countries are now on the State Department's Do Not Travel list.",
-      "summary": "U.S. B-1 bombers dropped the GBU-43/B, known as the MOAB, on Iranian sites Friday night, a U.S. official told CNN, the first use of the weapon in the war. The State Department added Jordan and Bahrain to its Do Not Travel warnings, and Iranian media reported the first deaths from the new strikes.",
+      "deck": "U.S. officials say a C-130-type aircraft dropped the 'Mother of All Bombs' for the first time in the war. Five Middle East countries are now on the State Department's Do Not Travel list.",
+      "summary": "A C-130-type aircraft dropped the GBU-43/B, known as the MOAB, U.S. officials said, the first use of the weapon in the war. U.S. Central Command confirmed the weapon struck an Iranian island used by forces of the Islamic Revolutionary Guard Corps. The State Department added Jordan and Bahrain to its Do Not Travel warnings, and Iranian media reported the first deaths from the new strikes.",
       "date": "2027-01-01",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "The biggest conventional bomb in the American arsenal has now been used against Iran. B-1 bombers flying from U.S. bases dropped several large weapons, including a GBU-43/B Massive Ordnance Air Blast bomb, on Iranian sites Friday night, a U.S. official told CNN. The official did not say which targets the bombers struck.",
+            "The biggest conventional bomb in the American arsenal has now been used against Iran. A C-130-type aircraft dropped a GBU-43/B Massive Ordnance Air Blast bomb on Friday night, U.S. officials said.",
+            "U.S. Central Command confirmed the use of the bomb, saying U.S. forces released it within the opening hour after the operation resumed. According to the command, the target was an Iranian island from which the Islamic Revolutionary Guard Corps has threatened nearby nations and merchant vessels passing through the Strait of Hormuz. The command said it was aiming at the Guard's presence there but did not identify the island or give an assessment of the damage.",
+            "A C-130 carried the bomb to Farsi Island, which the Revolutionary Guard controls, U.S. officials told Fox News correspondent Jennifer Griffin. CNN's Zachary Cohen later clarified his earlier report: a C-130 cargo plane released the MOAB. Separately, U.S. B-1 bombers flying from bases in the United States dropped other large bombs against Iranian sites. It was not immediately clear what those bombers had targeted, CNN reported.",
             "U.S. Central Command said on X that the strikes \"are ongoing,\" NBC News reported, and it told Iranian civilians to stay indoors and keep away from the Islamic Revolutionary Guard Corps."
           ]
         },
@@ -211,7 +213,7 @@
         {
           "heading": "First reported deaths inside Iran",
           "paragraphs": [
-            "A reporter for Iran's semi-official Fars News Agency, speaking from the scene in Mashhad, said at least two people were killed and 20 hurt, with rescuers still digging for others trapped under rubble, according to CNN and NBC News. Those figures come from Iranian media and have not been independently confirmed.",
+            "Speaking from the scene in Mashhad, a correspondent with Fars News Agency, a semi-official Iranian outlet, said at least two people were killed and 20 hurt, with rescuers still digging for others trapped under rubble, according to CNN and NBC News. Those figures come from Iranian media and have not been independently confirmed.",
             "A source familiar with the planning told CNN the United States is deliberately avoiding Iran's energy facilities to limit escalation. A U.S. official has said the targets include suspected chemical weapons and nuclear sites and parts of Iran's missile and drone network."
           ]
         },
@@ -228,6 +230,12 @@
           "paragraphs": [
             "Officials expect the strikes to continue for days. Watch for official casualty figures, any Iranian fire toward U.S. bases in Jordan and the Gulf, further State Department warnings, and the reaction when oil trading reopens Sunday night, the same day the new Congress is sworn in."
           ]
+        },
+        {
+          "heading": "",
+          "paragraphs": [
+            "Correction (Jan. 1, 2027): An earlier version of this article said B-1 bombers dropped the MOAB. U.S. officials say it was dropped from a C-130-type aircraft."
+          ]
         }
       ],
       "sources": [
@@ -240,6 +248,21 @@
           "name": "NBC News",
           "title": "Live updates: U.S. and Israel launch major new attack on Iran",
           "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414"
+        },
+        {
+          "name": "U.S. Central Command",
+          "title": "Statement on the use of a GBU-43 Massive Ordnance Air Blast munition on an Iranian island",
+          "url": "https://x.com/CENTCOM/status/2139186972681785378"
+        },
+        {
+          "name": "Fox News",
+          "title": "US drops MOAB 'mother of all bombs' on Iran as Trump says campaign not over",
+          "url": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over"
+        },
+        {
+          "name": "The Federal Examiner",
+          "title": "Trump Drops 'Mother of All Bombs' on Iran",
+          "url": "https://thefederalexaminer.com/world/trump-moab-mother-of-all-bombs-iran-jan-1"
         }
       ]
     },
